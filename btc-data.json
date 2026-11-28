@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-11-28T15:25:27.782Z",
+  "fetchedAt": "2026-11-28T23:37:49.126Z",
   "price": {
-    "usd": 59341,
-    "time": 1795879208
+    "usd": 59374,
+    "time": 1795908907
   },
   "moves": {
-    "d1": -0.8863442718872516,
-    "d7": -1.2978789008905145,
-    "d30": -23.76425523569833
+    "d1": -0.8312263830915212,
+    "d7": -1.2429898697607578,
+    "d30": -23.721859934351507
   },
   "history90d": [
     {
@@ -372,60 +372,70 @@
     },
     {
       "date": "2026-11-28",
-      "close": 59327.43617702637
+      "close": 59389.8225676317
     }
   ],
   "blocks": [
     {
-      "height": 977951,
-      "id": "00000000000000000001c9ab5e89feedf966cbdfbb3f89502993749a34fc25ac",
-      "timestamp": 1795879409,
-      "txCount": 2849
+      "height": 977996,
+      "id": "0000000000000000000083d5ea4321609f69d14f4f2785d060e049ef34700508",
+      "timestamp": 1795908401,
+      "txCount": 3099
     },
     {
-      "height": 977950,
-      "id": "00000000000000000000d8f46bc10a429544b5d6ac4ef3e20103081b52c2b7c8",
-      "timestamp": 1795879370,
-      "txCount": 3843
+      "height": 977995,
+      "id": "00000000000000000001c71ccc5ebe00e6693ce10d7672267aa87450ebefec60",
+      "timestamp": 1795907003,
+      "txCount": 5086
     },
     {
-      "height": 977949,
-      "id": "00000000000000000000496d24e7f55da8b67a81c4a648be983c3fb3fcdedc19",
-      "timestamp": 1795877614,
-      "txCount": 4157
+      "height": 977994,
+      "id": "00000000000000000001c79461ea5516f81602a3bb1139551f433273c0deb131",
+      "timestamp": 1795906715,
+      "txCount": 4257
     },
     {
-      "height": 977948,
-      "id": "000000000000000000001b2c1a2819d6047a112eb0a22d134c6457f728807b3c",
-      "timestamp": 1795877560,
-      "txCount": 4105
+      "height": 977993,
+      "id": "00000000000000000001bf2508ccf20a21296633a6a9acbc5e2877cdda0d3116",
+      "timestamp": 1795906365,
+      "txCount": 3058
     },
     {
-      "height": 977947,
-      "id": "00000000000000000001bfccd360d8ac66d5ea0092406f464da5afba498e2b29",
-      "timestamp": 1795871781,
-      "txCount": 7191
+      "height": 977992,
+      "id": "00000000000000000000ba77c249b738c0f2badcbb347c943f5b0c998c11a44c",
+      "timestamp": 1795904901,
+      "txCount": 4556
     },
     {
-      "height": 977946,
-      "id": "00000000000000000001a20d1356bf8130f1b99d14fd59fbdd48c9a5d5c4dceb",
-      "timestamp": 1795871750,
-      "txCount": 2674
+      "height": 977991,
+      "id": "0000000000000000000013abc93e8c1c3e47a2146645043c606c2687bf54421c",
+      "timestamp": 1795904806,
+      "txCount": 3466
     },
     {
-      "height": 977945,
-      "id": "000000000000000000004aa79c2cec6da27b69ef73a812bccb825eb52877c599",
-      "timestamp": 1795871533,
-      "txCount": 3463
+      "height": 977990,
+      "id": "00000000000000000001b4720054585aa749bbeee5117f14fec0c01a6a13cc80",
+      "timestamp": 1795902815,
+      "txCount": 2962
     },
     {
-      "height": 977944,
-      "id": "00000000000000000000b9e4c388917a8db6dba4052b8369c3fdd050ecb0792a",
-      "timestamp": 1795870593,
-      "txCount": 7629
+      "height": 977989,
+      "id": "0000000000000000000117e1e02fb27ee77458a66ac510a4ef6bc1f6705db9ac",
+      "timestamp": 1795901883,
+      "txCount": 3476
     }
   ],
   "news": [
+    {
+      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+      "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+      "pubDate": "Sat, 28 Nov 2026 19:06:11 +0000"
+    },
+    {
+      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+      "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+      "pubDate": "Sat, 28 Nov 2026 16:01:54 +0000"
+    },
     {
       "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
       "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
@@ -475,16 +485,6 @@
       "title": "Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin",
       "link": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
       "pubDate": "Fri, 27 Nov 2026 10:51:27 +0000"
-    },
-    {
-      "title": "Tether can freeze stolen crypto in minutes. Getting it back can take years.",
-      "link": "https://www.coindesk.com/business/2026/11/27/tether-can-freeze-stolen-crypto-in-minutes-getting-it-back-can-take-years",
-      "pubDate": "Fri, 27 Nov 2026 10:00:00 +0000"
-    },
-    {
-      "title": "Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound",
-      "link": "https://www.coindesk.com/markets/2026/11/27/bitcoin-tops-usd61-000-as-nasdaq-futures-extend-wednesday-s-rebound",
-      "pubDate": "Fri, 27 Nov 2026 09:49:55 +0000"
     }
   ]
 }
