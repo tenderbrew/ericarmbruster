@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-11-30T00:03:33.871Z",
+  "fetchedAt": "2026-11-30T08:03:40.832Z",
   "price": {
-    "usd": 59937,
-    "time": 1795996507
+    "usd": 59635,
+    "time": 1796025606
   },
   "moves": {
-    "d1": 1.0206251469698557,
-    "d7": -2.0189228524832625,
-    "d30": -22.436804281367206
+    "d1": -0.5462390087723423,
+    "d7": -2.6010308216748768,
+    "d30": -23.0723449851747
   },
   "history90d": [
-    {
-      "date": "2026-09-01",
-      "close": 78552.77932895812
-    },
     {
       "date": "2026-09-02",
       "close": 77416.44110979848
@@ -372,60 +368,74 @@
     },
     {
       "date": "2026-11-30",
-      "close": 59893.98536069916
+      "close": 59962.53877745269
+    },
+    {
+      "date": "2026-11-30",
+      "close": 59673.44714535909
     }
   ],
   "blocks": [
     {
-      "height": 978128,
-      "id": "00000000000000000000215df6e6fe1868cffa7ef1b0c3a431ad63808441402a",
-      "timestamp": 1795995528,
-      "txCount": 3192
+      "height": 978168,
+      "id": "00000000000000000000f9ea19809ab51fb494c095aba9da4c2ef83353469a84",
+      "timestamp": 1796025512,
+      "txCount": 3494
     },
     {
-      "height": 978127,
-      "id": "00000000000000000001220582fc84433b7912902f3af49b3ef78c1c2c1e0fee",
-      "timestamp": 1795994107,
-      "txCount": 960
+      "height": 978167,
+      "id": "0000000000000000000124f6833a6c2a59a1d60e92090710e1dc0f9f270778ac",
+      "timestamp": 1796023892,
+      "txCount": 6519
     },
     {
-      "height": 978126,
-      "id": "000000000000000000009feac3f6b7b317c54156bd6b757e96ad13c9749eae7f",
-      "timestamp": 1795993987,
-      "txCount": 2884
+      "height": 978166,
+      "id": "000000000000000000018248b89f9007398004473eb161fa159a54c5d94762a4",
+      "timestamp": 1796023752,
+      "txCount": 3159
     },
     {
-      "height": 978125,
-      "id": "0000000000000000000182f49550574efe987c4ad77d0d86e5fdca979d851ba9",
-      "timestamp": 1795993115,
-      "txCount": 3219
+      "height": 978165,
+      "id": "0000000000000000000161bf7f38f6a7f397ecd88a6e4b2eb2e9d928b8c59009",
+      "timestamp": 1796022627,
+      "txCount": 2553
     },
     {
-      "height": 978124,
-      "id": "000000000000000000011c1d121b2c432b9db699f3a9c4e8faf3f47ea004f91a",
-      "timestamp": 1795991442,
-      "txCount": 7792
+      "height": 978164,
+      "id": "00000000000000000000f7aebcb3855f89ce7ffe924060b149061d6094097332",
+      "timestamp": 1796021677,
+      "txCount": 3807
     },
     {
-      "height": 978123,
-      "id": "000000000000000000000b4346edc3a2a1cc90a425347dfff6d178f63ef92b36",
-      "timestamp": 1795991325,
-      "txCount": 7514
+      "height": 978163,
+      "id": "00000000000000000000a6d23bb9590d3ec8b9644ab7c8ff6f10be0d6795927c",
+      "timestamp": 1796021180,
+      "txCount": 3053
     },
     {
-      "height": 978122,
-      "id": "000000000000000000005de0f214f147bf5e4eed5f40a267910348800345a3ba",
-      "timestamp": 1795991286,
-      "txCount": 9050
+      "height": 978162,
+      "id": "00000000000000000001aed05426575e4dd85b15a84a65c98e37150afe5d94ec",
+      "timestamp": 1796019825,
+      "txCount": 5187
     },
     {
-      "height": 978121,
-      "id": "00000000000000000001164c22fc53cbbba2a2828603579a93589e1437f16daf",
-      "timestamp": 1795991127,
-      "txCount": 3517
+      "height": 978161,
+      "id": "000000000000000000018d484d5dc45db73824f15e597a55ac322aa628d3194c",
+      "timestamp": 1796019112,
+      "txCount": 3104
     }
   ],
   "news": [
+    {
+      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+      "link": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+      "pubDate": "Mon, 30 Nov 2026 05:13:26 +0000"
+    },
+    {
+      "title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+      "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
+      "pubDate": "Mon, 30 Nov 2026 04:15:23 +0000"
+    },
     {
       "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
       "link": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
@@ -475,16 +485,6 @@
       "title": "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
       "link": "https://www.coindesk.com/business/2026/11/27/kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports",
       "pubDate": "Fri, 27 Nov 2026 13:19:10 +0000"
-    },
-    {
-      "title": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
-      "link": "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13",
-      "pubDate": "Fri, 27 Nov 2026 12:16:07 +0000"
-    },
-    {
-      "title": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
-      "link": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound",
-      "pubDate": "Fri, 27 Nov 2026 11:45:47 +0000"
     }
   ]
 }
