@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-11-29T17:44:15.477Z",
+  "fetchedAt": "2026-11-30T00:03:33.871Z",
   "price": {
-    "usd": 59870,
-    "time": 1795973706
+    "usd": 59937,
+    "time": 1795996507
   },
   "moves": {
-    "d1": 0.9077002110396748,
-    "d7": -2.128450058864695,
-    "d30": -22.52350755502369
+    "d1": 1.0206251469698557,
+    "d7": -2.0189228524832625,
+    "d30": -22.436804281367206
   },
   "history90d": [
     {
@@ -371,61 +371,76 @@
       "close": 59331.44831840097
     },
     {
-      "date": "2026-11-29",
-      "close": 59908.54191484932
+      "date": "2026-11-30",
+      "close": 59893.98536069916
     }
   ],
   "blocks": [
     {
-      "height": 978100,
-      "id": "0000000000000000000047941a14024a2c954472c381a7c4278c3e6d9785e5c4",
-      "timestamp": 1795974117,
-      "txCount": 8537
+      "height": 978128,
+      "id": "00000000000000000000215df6e6fe1868cffa7ef1b0c3a431ad63808441402a",
+      "timestamp": 1795995528,
+      "txCount": 3192
     },
     {
-      "height": 978099,
-      "id": "0000000000000000000152766c054a81962bc23f5e2c495f684f03701255b4df",
-      "timestamp": 1795974128,
-      "txCount": 6048
+      "height": 978127,
+      "id": "00000000000000000001220582fc84433b7912902f3af49b3ef78c1c2c1e0fee",
+      "timestamp": 1795994107,
+      "txCount": 960
     },
     {
-      "height": 978098,
-      "id": "00000000000000000000831929df5d7fc01194fe0baaf723a59af3e105dc8bfe",
-      "timestamp": 1795973875,
-      "txCount": 4430
+      "height": 978126,
+      "id": "000000000000000000009feac3f6b7b317c54156bd6b757e96ad13c9749eae7f",
+      "timestamp": 1795993987,
+      "txCount": 2884
     },
     {
-      "height": 978097,
-      "id": "00000000000000000001749f83b141cc61ddef34964c82de46984cfd8182c0ed",
-      "timestamp": 1795972898,
-      "txCount": 2706
+      "height": 978125,
+      "id": "0000000000000000000182f49550574efe987c4ad77d0d86e5fdca979d851ba9",
+      "timestamp": 1795993115,
+      "txCount": 3219
     },
     {
-      "height": 978096,
-      "id": "0000000000000000000183887c23caeedcd837716cf711fb8cf010f785f63847",
-      "timestamp": 1795972467,
-      "txCount": 3139
+      "height": 978124,
+      "id": "000000000000000000011c1d121b2c432b9db699f3a9c4e8faf3f47ea004f91a",
+      "timestamp": 1795991442,
+      "txCount": 7792
     },
     {
-      "height": 978095,
-      "id": "00000000000000000000f6b4a962f77e4aaef0d85104253786be9fb939282c57",
-      "timestamp": 1795971505,
-      "txCount": 5523
+      "height": 978123,
+      "id": "000000000000000000000b4346edc3a2a1cc90a425347dfff6d178f63ef92b36",
+      "timestamp": 1795991325,
+      "txCount": 7514
     },
     {
-      "height": 978094,
-      "id": "00000000000000000000fe9df3f65748cbe420f1da67f7e3b08cae6bb8c8aa4e",
-      "timestamp": 1795970949,
-      "txCount": 6719
+      "height": 978122,
+      "id": "000000000000000000005de0f214f147bf5e4eed5f40a267910348800345a3ba",
+      "timestamp": 1795991286,
+      "txCount": 9050
     },
     {
-      "height": 978093,
-      "id": "00000000000000000000e1c3bcd9164e7f725a6612410f0bba1fbbfdab5a1fbb",
-      "timestamp": 1795970843,
-      "txCount": 2780
+      "height": 978121,
+      "id": "00000000000000000001164c22fc53cbbba2a2828603579a93589e1437f16daf",
+      "timestamp": 1795991127,
+      "txCount": 3517
     }
   ],
   "news": [
+    {
+      "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+      "link": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+      "pubDate": "Sun, 29 Nov 2026 22:37:00 +0000"
+    },
+    {
+      "title": "Prediction market court moves will take some time: State of Crypto",
+      "link": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+      "pubDate": "Sun, 29 Nov 2026 22:22:44 +0000"
+    },
+    {
+      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+      "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+      "pubDate": "Sun, 29 Nov 2026 18:27:05 +0000"
+    },
     {
       "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
       "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
@@ -470,21 +485,6 @@
       "title": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
       "link": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound",
       "pubDate": "Fri, 27 Nov 2026 11:45:47 +0000"
-    },
-    {
-      "title": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
-      "link": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
-      "pubDate": "Fri, 27 Nov 2026 11:34:37 +0000"
-    },
-    {
-      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "link": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
-      "pubDate": "Fri, 27 Nov 2026 11:22:42 +0000"
-    },
-    {
-      "title": "Injective asks SEC to allow order books for tokenized stock trading",
-      "link": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
-      "pubDate": "Fri, 27 Nov 2026 11:07:17 +0000"
     }
   ]
 }
