@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T07:33:05.788Z",
+  "fetchedAt": "2026-12-01T01:47:26.047Z",
   "indicators": {
     "UNRATE": {
       "latest": {
@@ -63,12 +63,12 @@
     },
     "T10YIE": {
       "latest": {
-        "date": "2026-11-27",
+        "date": "2026-11-30",
         "value": 2.15
       },
       "previous": {
-        "date": "2026-11-26",
-        "value": 0
+        "date": "2026-11-27",
+        "value": 2.15
       }
     },
     "PCE": {
@@ -123,51 +123,51 @@
     },
     "DGS2": {
       "latest": {
-        "date": "2026-11-25",
-        "value": 4.61
-      },
-      "previous": {
-        "date": "2026-11-24",
-        "value": 4.63
-      }
-    },
-    "DGS10": {
-      "latest": {
-        "date": "2026-11-25",
-        "value": 4.85
-      },
-      "previous": {
-        "date": "2026-11-24",
-        "value": 4.91
-      }
-    },
-    "T10Y2Y": {
-      "latest": {
         "date": "2026-11-27",
-        "value": 0.25
+        "value": 4.69
       },
       "previous": {
         "date": "2026-11-26",
         "value": 0
       }
     },
-    "DFII10": {
+    "DGS10": {
       "latest": {
-        "date": "2026-11-25",
-        "value": 2.73
+        "date": "2026-11-27",
+        "value": 4.94
       },
       "previous": {
-        "date": "2026-11-24",
+        "date": "2026-11-26",
+        "value": 0
+      }
+    },
+    "T10Y2Y": {
+      "latest": {
+        "date": "2026-11-30",
+        "value": 0.19
+      },
+      "previous": {
+        "date": "2026-11-27",
+        "value": 0.25
+      }
+    },
+    "DFII10": {
+      "latest": {
+        "date": "2026-11-27",
         "value": 2.79
+      },
+      "previous": {
+        "date": "2026-11-26",
+        "value": 0
       }
     },
     "BAMLH0A0HYM2": {
       "latest": {
-        "date": "2026-11-26",
-        "value": 3.77
+        "date": "2026-11-27",
+        "value": 3.68
       },
       "previous": {
-        "date": "2026-11-25",
+        "date": "2026-11-26",
         "value": 3.77
       }
     },
@@ -233,12 +233,12 @@
     },
     "DTWEXBGS": {
       "latest": {
-        "date": "2026-11-20",
-        "value": 123.5978
+        "date": "2026-11-27",
+        "value": 123.9881
       },
       "previous": {
-        "date": "2026-11-19",
-        "value": 123.5253
+        "date": "2026-11-26",
+        "value": 0
       }
     },
     "PERMIT": {
@@ -263,12 +263,12 @@
     },
     "VIXCLS": {
       "latest": {
-        "date": "2026-11-26",
-        "value": 26.8
+        "date": "2026-11-27",
+        "value": 23.81
       },
       "previous": {
-        "date": "2026-11-25",
-        "value": 28.29
+        "date": "2026-11-26",
+        "value": 26.8
       }
     },
     "BOPGSTB": {
