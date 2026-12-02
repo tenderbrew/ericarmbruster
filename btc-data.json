@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-12-01T15:57:19.422Z",
+  "fetchedAt": "2026-12-02T15:04:07.121Z",
   "price": {
-    "usd": 60920,
-    "time": 1796140508
+    "usd": 59524,
+    "time": 1796223614
   },
   "moves": {
-    "d1": 2.297620010329804,
-    "d7": 1.942939149512446,
-    "d30": -22.190557134178025
+    "d1": -0.18249003426051846,
+    "d7": -1.4081321456402285,
+    "d30": -22.403257157567758
   },
   "history90d": [
-    {
-      "date": "2026-09-03",
-      "close": 77297.13347191992
-    },
     {
       "date": "2026-09-04",
       "close": 81264.70153038795
@@ -371,120 +367,124 @@
       "close": 59551.72759038619
     },
     {
-      "date": "2026-12-01",
-      "close": 60919.83935751174
+      "date": "2026-12-02",
+      "close": 59632.82396087672
+    },
+    {
+      "date": "2026-12-02",
+      "close": 59447.02211615463
     }
   ],
   "blocks": [
     {
-      "height": 978348,
-      "id": "00000000000000000001d66d4e5f3deefbd4918689f4741ac87220e5043dd5ec",
-      "timestamp": 1796140331,
-      "txCount": 2449
+      "height": 978485,
+      "id": "00000000000000000001919d473b909289ada9eb6509e984010a20e36180f110",
+      "timestamp": 1796223013,
+      "txCount": 2945
     },
     {
-      "height": 978347,
-      "id": "000000000000000000011ed27675610fafbff31f60a5a1afacc6a378b8178fd6",
-      "timestamp": 1796139517,
-      "txCount": 3645
+      "height": 978484,
+      "id": "00000000000000000001980045181397ba82ea1f06f2e7cb3a024a4bcd6f3790",
+      "timestamp": 1796222856,
+      "txCount": 3136
     },
     {
-      "height": 978346,
-      "id": "000000000000000000010ffa2d5522e2343f9813ecd63c389ddbd3602dce4e28",
-      "timestamp": 1796139421,
-      "txCount": 3625
+      "height": 978483,
+      "id": "00000000000000000001a4ce587cdea4fac9f5f7d4410608244b92ce72410193",
+      "timestamp": 1796221668,
+      "txCount": 3017
     },
     {
-      "height": 978345,
-      "id": "000000000000000000005968112c36bffa7daa2e6acca43788cb80d98ecfc643",
-      "timestamp": 1796136819,
-      "txCount": 2761
+      "height": 978482,
+      "id": "000000000000000000013a3772408588e723dc427c975adf68671c3ec6ed7437",
+      "timestamp": 1796220901,
+      "txCount": 3567
     },
     {
-      "height": 978344,
-      "id": "00000000000000000001a4114197a0fcfe51092ed511facc612f772e2f6e61a6",
-      "timestamp": 1796135881,
-      "txCount": 7473
+      "height": 978481,
+      "id": "00000000000000000001ea55b16ead75f448f73ae159db5824c3b3726b1e2007",
+      "timestamp": 1796220307,
+      "txCount": 6048
     },
     {
-      "height": 978343,
-      "id": "00000000000000000000dc7536e7e4558e67965707296fafce3ec2f375ef8136",
-      "timestamp": 1796135742,
-      "txCount": 5756
+      "height": 978480,
+      "id": "000000000000000000012b89c7151ac75d954a8f8ae9074dc8402328e3ae9731",
+      "timestamp": 1796220147,
+      "txCount": 5109
     },
     {
-      "height": 978342,
-      "id": "00000000000000000001e184512a28a7d3b17700ffd02bd552ac905ac81e0494",
-      "timestamp": 1796135466,
-      "txCount": 5643
+      "height": 978479,
+      "id": "000000000000000000018e1eab2aca2f8dde26c953112b57dad4173b398208af",
+      "timestamp": 1796220031,
+      "txCount": 3400
     },
     {
-      "height": 978341,
-      "id": "000000000000000000008b70a96f674a25be15839020ed54d5e3a4452b59aa93",
-      "timestamp": 1796135405,
-      "txCount": 2221
+      "height": 978478,
+      "id": "000000000000000000013276192c74b40e626175788c81ea961dc8f116380115",
+      "timestamp": 1796219058,
+      "txCount": 10133
     }
   ],
   "news": [
     {
-      "title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
-      "link": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
-      "pubDate": "Tue, 01 Dec 2026 15:38:03 +0000"
+      "title": "Why crypto companies are rushing to get national bank status",
+      "link": "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status",
+      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000"
     },
     {
-      "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
-      "link": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
-      "pubDate": "Tue, 01 Dec 2026 15:06:18 +0000"
+      "title": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
+      "link": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
+      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000"
     },
     {
-      "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
-      "link": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
-      "pubDate": "Tue, 01 Dec 2026 14:05:47 +0000"
+      "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
+      "link": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
+      "pubDate": "Wed, 02 Dec 2026 13:45:23 +0000"
     },
     {
-      "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
-      "link": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
-      "pubDate": "Tue, 01 Dec 2026 13:00:00 +0000"
+      "title": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
+      "link": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
+      "pubDate": "Wed, 02 Dec 2026 13:09:40 +0000"
     },
     {
-      "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
-      "link": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
-      "pubDate": "Tue, 01 Dec 2026 12:55:42 +0000"
+      "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
+      "pubDate": "Wed, 02 Dec 2026 12:33:53 +0000"
     },
     {
-      "title": "Live updates: Bitcoin bounces after disastrous November",
-      "link": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
-      "pubDate": "Tue, 01 Dec 2026 12:51:11 +0000"
+      "title": "Russia's top stock exchange logs only 50 crypto trades on first day",
+      "link": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
+      "pubDate": "Wed, 02 Dec 2026 12:09:21 +0000"
     },
     {
-      "title": "Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks",
-      "link": "https://www.coindesk.com/business/2026/12/01/bitcoin-investor-s-caribbean-enclave-would-allow-only-crypto-focused-banks",
-      "pubDate": "Tue, 01 Dec 2026 12:29:12 +0000"
+      "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
+      "link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+      "pubDate": "Wed, 02 Dec 2026 11:45:51 +0000"
     },
     {
-      "title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
-      "pubDate": "Tue, 01 Dec 2026 12:22:36 +0000"
+      "title": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
+      "link": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
+      "pubDate": "Wed, 02 Dec 2026 11:22:38 +0000"
     },
     {
-      "title": "OpenAI struggles to close $20 billion round after cutting valuation",
-      "link": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
-      "pubDate": "Tue, 01 Dec 2026 12:11:49 +0000"
+      "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
+      "link": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
+      "pubDate": "Wed, 02 Dec 2026 08:14:35 +0000"
     },
     {
-      "title": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day",
-      "link": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
-      "pubDate": "Tue, 01 Dec 2026 11:43:15 +0000"
+      "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
+      "link": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
+      "pubDate": "Wed, 02 Dec 2026 07:13:47 +0000"
     },
     {
-      "title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
-      "link": "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
-      "pubDate": "Tue, 01 Dec 2026 10:46:47 +0000"
+      "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+      "link": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
+      "pubDate": "Wed, 02 Dec 2026 07:03:17 +0000"
     },
     {
-      "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
-      "link": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
-      "pubDate": "Tue, 01 Dec 2026 09:56:03 +0000"
+      "title": "Hedge funds have dumped their bitcoin shorts and it's not necessarily bullish",
+      "link": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
+      "pubDate": "Wed, 02 Dec 2026 05:16:57 +0000"
     }
   ]
 }
