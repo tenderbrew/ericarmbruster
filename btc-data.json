@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-12-02T15:04:07.121Z",
+  "fetchedAt": "2026-12-03T17:14:33.975Z",
   "price": {
-    "usd": 59524,
-    "time": 1796223614
+    "usd": 53931,
+    "time": 1796317808
   },
   "moves": {
-    "d1": -0.18249003426051846,
-    "d7": -1.4081321456402285,
-    "d30": -22.403257157567758
+    "d1": -8.421542580437036,
+    "d7": -10.873169184179854,
+    "d30": -30.307829572672816
   },
   "history90d": [
-    {
-      "date": "2026-09-04",
-      "close": 81264.70153038795
-    },
     {
       "date": "2026-09-05",
       "close": 79671.25767420157
@@ -371,120 +367,124 @@
       "close": 59632.82396087672
     },
     {
-      "date": "2026-12-02",
-      "close": 59447.02211615463
+      "date": "2026-12-03",
+      "close": 58890.48747885905
+    },
+    {
+      "date": "2026-12-03",
+      "close": 53960.39852282997
     }
   ],
   "blocks": [
     {
-      "height": 978485,
-      "id": "00000000000000000001919d473b909289ada9eb6509e984010a20e36180f110",
-      "timestamp": 1796223013,
-      "txCount": 2945
+      "height": 978647,
+      "id": "00000000000000000001e96f70d932bdc9b850acc9a6dd666570e1a12a1a9949",
+      "timestamp": 1796316572,
+      "txCount": 2374
     },
     {
-      "height": 978484,
-      "id": "00000000000000000001980045181397ba82ea1f06f2e7cb3a024a4bcd6f3790",
-      "timestamp": 1796222856,
-      "txCount": 3136
+      "height": 978646,
+      "id": "00000000000000000000424dd5245c98d4582b85002d283f8bd8a515fb95acfe",
+      "timestamp": 1796316223,
+      "txCount": 2461
     },
     {
-      "height": 978483,
-      "id": "00000000000000000001a4ce587cdea4fac9f5f7d4410608244b92ce72410193",
-      "timestamp": 1796221668,
-      "txCount": 3017
+      "height": 978645,
+      "id": "00000000000000000000fc9e529ca1789c9a7618467891f0f738224cfd45d48b",
+      "timestamp": 1796315815,
+      "txCount": 1897
     },
     {
-      "height": 978482,
-      "id": "000000000000000000013a3772408588e723dc427c975adf68671c3ec6ed7437",
-      "timestamp": 1796220901,
-      "txCount": 3567
+      "height": 978644,
+      "id": "00000000000000000000dfffd841582545603bd30b8a9d5d7bf9b85b963cc9dc",
+      "timestamp": 1796315683,
+      "txCount": 2512
     },
     {
-      "height": 978481,
-      "id": "00000000000000000001ea55b16ead75f448f73ae159db5824c3b3726b1e2007",
-      "timestamp": 1796220307,
-      "txCount": 6048
+      "height": 978643,
+      "id": "00000000000000000000200eeb1847267bf3c4e056893abd9a944bc2c71fe8b7",
+      "timestamp": 1796315294,
+      "txCount": 2826
     },
     {
-      "height": 978480,
-      "id": "000000000000000000012b89c7151ac75d954a8f8ae9074dc8402328e3ae9731",
-      "timestamp": 1796220147,
-      "txCount": 5109
+      "height": 978642,
+      "id": "000000000000000000011a6175ecb4af0e2419894e384405a5992527d2a913f3",
+      "timestamp": 1796314916,
+      "txCount": 3440
     },
     {
-      "height": 978479,
-      "id": "000000000000000000018e1eab2aca2f8dde26c953112b57dad4173b398208af",
-      "timestamp": 1796220031,
-      "txCount": 3400
+      "height": 978641,
+      "id": "0000000000000000000146ebf63699b0a2e377000f71f996d912efb17b2b6372",
+      "timestamp": 1796314050,
+      "txCount": 2892
     },
     {
-      "height": 978478,
-      "id": "000000000000000000013276192c74b40e626175788c81ea961dc8f116380115",
-      "timestamp": 1796219058,
-      "txCount": 10133
+      "height": 978640,
+      "id": "00000000000000000001811faf244d7da3bb069982c61a0c76606e91b26ed27f",
+      "timestamp": 1796313360,
+      "txCount": 1460
     }
   ],
   "news": [
     {
-      "title": "Why crypto companies are rushing to get national bank status",
-      "link": "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status",
-      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000"
+      "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+      "link": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+      "pubDate": "Thu, 03 Dec 2026 17:03:38 +0000"
     },
     {
-      "title": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
-      "link": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
-      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000"
+      "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
+      "link": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
+      "pubDate": "Thu, 03 Dec 2026 16:00:00 +0000"
     },
     {
-      "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
-      "link": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
-      "pubDate": "Wed, 02 Dec 2026 13:45:23 +0000"
+      "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
+      "link": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
+      "pubDate": "Thu, 03 Dec 2026 15:26:36 +0000"
     },
     {
-      "title": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
-      "link": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
-      "pubDate": "Wed, 02 Dec 2026 13:09:40 +0000"
+      "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+      "link": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
+      "pubDate": "Thu, 03 Dec 2026 14:32:11 +0000"
     },
     {
-      "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
-      "pubDate": "Wed, 02 Dec 2026 12:33:53 +0000"
+      "title": "Sequoia backs new crypto trading tech platform Twilight",
+      "link": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
+      "pubDate": "Thu, 03 Dec 2026 14:00:00 +0000"
     },
     {
-      "title": "Russia's top stock exchange logs only 50 crypto trades on first day",
-      "link": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
-      "pubDate": "Wed, 02 Dec 2026 12:09:21 +0000"
+      "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
+      "link": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+      "pubDate": "Thu, 03 Dec 2026 13:45:02 +0000"
     },
     {
-      "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
-      "link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
-      "pubDate": "Wed, 02 Dec 2026 11:45:51 +0000"
+      "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
+      "pubDate": "Thu, 03 Dec 2026 12:38:49 +0000"
     },
     {
-      "title": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
-      "link": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
-      "pubDate": "Wed, 02 Dec 2026 11:22:38 +0000"
+      "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
+      "link": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
+      "pubDate": "Thu, 03 Dec 2026 12:10:56 +0000"
     },
     {
-      "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
-      "link": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
-      "pubDate": "Wed, 02 Dec 2026 08:14:35 +0000"
+      "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+      "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+      "pubDate": "Thu, 03 Dec 2026 11:48:26 +0000"
     },
     {
-      "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
-      "link": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
-      "pubDate": "Wed, 02 Dec 2026 07:13:47 +0000"
+      "title": "South Korea delays crypto income tax for fourth time",
+      "link": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
+      "pubDate": "Thu, 03 Dec 2026 11:18:48 +0000"
     },
     {
-      "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-      "link": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
-      "pubDate": "Wed, 02 Dec 2026 07:03:17 +0000"
+      "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
+      "link": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+      "pubDate": "Thu, 03 Dec 2026 10:27:34 +0000"
     },
     {
-      "title": "Hedge funds have dumped their bitcoin shorts and it's not necessarily bullish",
-      "link": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
-      "pubDate": "Wed, 02 Dec 2026 05:16:57 +0000"
+      "title": "Live updates: Bitcoin sharply lower on AI/quantum fears, as experts debate what is and what isn't fud",
+      "link": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+      "pubDate": "Thu, 03 Dec 2026 10:00:49 +0000"
     }
   ]
 }
