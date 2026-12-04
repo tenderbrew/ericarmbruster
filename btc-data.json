@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-12-03T17:14:33.975Z",
+  "fetchedAt": "2026-12-04T09:37:57.661Z",
   "price": {
-    "usd": 53931,
-    "time": 1796317808
+    "usd": 50832,
+    "time": 1796376911
   },
   "moves": {
-    "d1": -8.421542580437036,
-    "d7": -10.873169184179854,
-    "d30": -30.307829572672816
+    "d1": -3.883067494844905,
+    "d7": -15.09840838591484,
+    "d30": -36.80968897839057
   },
   "history90d": [
-    {
-      "date": "2026-09-05",
-      "close": 79671.25767420157
-    },
     {
       "date": "2026-09-06",
       "close": 79821.69873179746
@@ -371,61 +367,95 @@
       "close": 58890.48747885905
     },
     {
-      "date": "2026-12-03",
-      "close": 53960.39852282997
+      "date": "2026-12-04",
+      "close": 52885.58287820275
+    },
+    {
+      "date": "2026-12-04",
+      "close": 50846.65917050214
     }
   ],
   "blocks": [
     {
-      "height": 978647,
-      "id": "00000000000000000001e96f70d932bdc9b850acc9a6dd666570e1a12a1a9949",
-      "timestamp": 1796316572,
-      "txCount": 2374
+      "height": 978735,
+      "id": "000000000000000000018384427d8fdc012dbd5b431f45f91cf009b69913c020",
+      "timestamp": 1796376245,
+      "txCount": 2615
     },
     {
-      "height": 978646,
-      "id": "00000000000000000000424dd5245c98d4582b85002d283f8bd8a515fb95acfe",
-      "timestamp": 1796316223,
-      "txCount": 2461
+      "height": 978734,
+      "id": "00000000000000000001b9d2b2c7ef555301846aea5b313d49ac01180a258b84",
+      "timestamp": 1796376021,
+      "txCount": 3640
     },
     {
-      "height": 978645,
-      "id": "00000000000000000000fc9e529ca1789c9a7618467891f0f738224cfd45d48b",
-      "timestamp": 1796315815,
-      "txCount": 1897
+      "height": 978733,
+      "id": "00000000000000000000952966e80f1396f4f67309b7424f503d764d8ec5c2ff",
+      "timestamp": 1796375293,
+      "txCount": 2975
     },
     {
-      "height": 978644,
-      "id": "00000000000000000000dfffd841582545603bd30b8a9d5d7bf9b85b963cc9dc",
-      "timestamp": 1796315683,
-      "txCount": 2512
+      "height": 978732,
+      "id": "000000000000000000003a8d9a7739063ea23860f3c574d17474cc2808fce4bf",
+      "timestamp": 1796374612,
+      "txCount": 3499
     },
     {
-      "height": 978643,
-      "id": "00000000000000000000200eeb1847267bf3c4e056893abd9a944bc2c71fe8b7",
-      "timestamp": 1796315294,
-      "txCount": 2826
+      "height": 978731,
+      "id": "0000000000000000000083358dba187ee230a2803ae8c279d0e9fc426eeefa50",
+      "timestamp": 1796371409,
+      "txCount": 2534
     },
     {
-      "height": 978642,
-      "id": "000000000000000000011a6175ecb4af0e2419894e384405a5992527d2a913f3",
-      "timestamp": 1796314916,
-      "txCount": 3440
+      "height": 978730,
+      "id": "0000000000000000000028d20e118bd2f950e06b8001342b2d9bda889aca019a",
+      "timestamp": 1796370545,
+      "txCount": 8637
     },
     {
-      "height": 978641,
-      "id": "0000000000000000000146ebf63699b0a2e377000f71f996d912efb17b2b6372",
-      "timestamp": 1796314050,
-      "txCount": 2892
+      "height": 978729,
+      "id": "000000000000000000012084bd26106fa92d1d739db734e0a9cf1c82e85cbd27",
+      "timestamp": 1796370423,
+      "txCount": 4480
     },
     {
-      "height": 978640,
-      "id": "00000000000000000001811faf244d7da3bb069982c61a0c76606e91b26ed27f",
-      "timestamp": 1796313360,
-      "txCount": 1460
+      "height": 978728,
+      "id": "00000000000000000001221edecfb5ac71a3d1628079dd344aa3c3f07b2a9146",
+      "timestamp": 1796370384,
+      "txCount": 2387
     }
   ],
   "news": [
+    {
+      "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+      "link": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
+      "pubDate": "Fri, 04 Dec 2026 06:48:07 +0000"
+    },
+    {
+      "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
+      "link": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
+      "pubDate": "Fri, 04 Dec 2026 06:05:43 +0000"
+    },
+    {
+      "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
+      "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+      "pubDate": "Fri, 04 Dec 2026 04:53:55 +0000"
+    },
+    {
+      "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+      "link": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+      "pubDate": "Fri, 04 Dec 2026 04:16:22 +0000"
+    },
+    {
+      "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+      "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+      "pubDate": "Thu, 03 Dec 2026 21:42:27 +0000"
+    },
+    {
+      "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
+      "link": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+      "pubDate": "Thu, 03 Dec 2026 18:27:37 +0000"
+    },
     {
       "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
       "link": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
@@ -455,36 +485,6 @@
       "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
       "link": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
       "pubDate": "Thu, 03 Dec 2026 13:45:02 +0000"
-    },
-    {
-      "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
-      "pubDate": "Thu, 03 Dec 2026 12:38:49 +0000"
-    },
-    {
-      "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
-      "link": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
-      "pubDate": "Thu, 03 Dec 2026 12:10:56 +0000"
-    },
-    {
-      "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
-      "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
-      "pubDate": "Thu, 03 Dec 2026 11:48:26 +0000"
-    },
-    {
-      "title": "South Korea delays crypto income tax for fourth time",
-      "link": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
-      "pubDate": "Thu, 03 Dec 2026 11:18:48 +0000"
-    },
-    {
-      "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
-      "link": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
-      "pubDate": "Thu, 03 Dec 2026 10:27:34 +0000"
-    },
-    {
-      "title": "Live updates: Bitcoin sharply lower on AI/quantum fears, as experts debate what is and what isn't fud",
-      "link": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
-      "pubDate": "Thu, 03 Dec 2026 10:00:49 +0000"
     }
   ]
 }
