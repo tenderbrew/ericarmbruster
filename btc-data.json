@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-05T02:52:18.105Z",
+  "fetchedAt": "2026-12-05T11:48:17.248Z",
   "price": {
-    "usd": 43836,
-    "time": 1796439007
+    "usd": 43764,
+    "time": 1796471110
   },
   "moves": {
-    "d1": -3.370634968580788,
-    "d7": -26.116753859175958,
-    "d30": -42.3252334132665
+    "d1": -3.52934731191189,
+    "d7": -26.23810602913077,
+    "d30": -42.41996338849794
   },
   "history90d": [
     {
@@ -372,60 +372,65 @@
     },
     {
       "date": "2026-12-05",
-      "close": 43795.183940999275
+      "close": 43818.92627145364
     }
   ],
   "blocks": [
     {
-      "height": 978828,
-      "id": "0000000000000000000103152e8449be45e54e2e357276d55cda41a7ff870f7d",
-      "timestamp": 1796438928,
-      "txCount": 1867
+      "height": 978877,
+      "id": "00000000000000000000b8883c2631a1fd091d6b0b9872d3266876190444d5bd",
+      "timestamp": 1796470937,
+      "txCount": 3715
     },
     {
-      "height": 978827,
-      "id": "00000000000000000000a743aff74dcb315efa034e5a40143f435b336e37c088",
-      "timestamp": 1796438500,
-      "txCount": 2020
+      "height": 978876,
+      "id": "000000000000000000003dc24fb84193b0debd0c7328c2454a8dfe42a3342a1a",
+      "timestamp": 1796469495,
+      "txCount": 7082
     },
     {
-      "height": 978826,
-      "id": "000000000000000000013525812aa4c65b58f4bf8182aac41bc3bd29a4986adf",
-      "timestamp": 1796437995,
-      "txCount": 1767
+      "height": 978875,
+      "id": "000000000000000000005eb92ad2ef76ed4bfe1bde0ace614012dc916690ff6e",
+      "timestamp": 1796469448,
+      "txCount": 3401
     },
     {
-      "height": 978825,
-      "id": "000000000000000000017daa14e1feaa3356f7546f4bf3be1270ead4dc384de4",
-      "timestamp": 1796437642,
-      "txCount": 2610
+      "height": 978874,
+      "id": "00000000000000000000a177c1aa8b5e74364c50da5b8673a8c1f56de4776564",
+      "timestamp": 1796468588,
+      "txCount": 4974
     },
     {
-      "height": 978824,
-      "id": "000000000000000000011fe26553abe05dd667c6347749e02f9b0f3cb99ba664",
-      "timestamp": 1796437494,
-      "txCount": 2737
+      "height": 978873,
+      "id": "000000000000000000002936606440be7df17de6ff212e96a419ba3c624ceb4e",
+      "timestamp": 1796468353,
+      "txCount": 5431
     },
     {
-      "height": 978823,
-      "id": "0000000000000000000158a77913b41272cdad4828f38957cc5122b710bd8270",
-      "timestamp": 1796436924,
-      "txCount": 1796
+      "height": 978872,
+      "id": "00000000000000000000ae64c2d50bf588432580d2111e57a3772466a16f3b92",
+      "timestamp": 1796468068,
+      "txCount": 5008
     },
     {
-      "height": 978822,
-      "id": "00000000000000000000f8485f47824292e635ca085b6b4dbf6c634df493e388",
-      "timestamp": 1796436860,
-      "txCount": 3448
+      "height": 978871,
+      "id": "0000000000000000000165fe23f5b8908ee0dbc39fc2a445b1d6ee521012e06e",
+      "timestamp": 1796468031,
+      "txCount": 3031
     },
     {
-      "height": 978821,
-      "id": "00000000000000000001dd152ef79df17cdd5c1bf09388f1b61bf9a13ce1d10f",
-      "timestamp": 1796436588,
-      "txCount": 3258
+      "height": 978870,
+      "id": "000000000000000000004d2f50456fd1ae5c164429a65a43a33d43639a50b286",
+      "timestamp": 1796467780,
+      "txCount": 3414
     }
   ],
   "news": [
+    {
+      "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+      "link": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
+      "pubDate": "Sat, 05 Dec 2026 09:00:00 +0000"
+    },
     {
       "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
       "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
@@ -480,11 +485,6 @@
       "title": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
       "link": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
       "pubDate": "Fri, 04 Dec 2026 12:17:26 +0000"
-    },
-    {
-      "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-      "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
-      "pubDate": "Fri, 04 Dec 2026 11:55:07 +0000"
     }
   ]
 }
