@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-05T11:48:17.248Z",
+  "fetchedAt": "2026-12-05T20:22:19.932Z",
   "price": {
-    "usd": 43764,
-    "time": 1796471110
+    "usd": 43241,
+    "time": 1796501708
   },
   "moves": {
-    "d1": -3.52934731191189,
-    "d7": -26.23810602913077,
-    "d30": -42.41996338849794
+    "d1": -4.682216139164208,
+    "d7": -27.119594708108117,
+    "d30": -43.108071403026216
   },
   "history90d": [
     {
@@ -372,60 +372,80 @@
     },
     {
       "date": "2026-12-05",
-      "close": 43818.92627145364
+      "close": 43308.33134257027
     }
   ],
   "blocks": [
     {
-      "height": 978877,
-      "id": "00000000000000000000b8883c2631a1fd091d6b0b9872d3266876190444d5bd",
-      "timestamp": 1796470937,
-      "txCount": 3715
+      "height": 978929,
+      "id": "00000000000000000001a95c850803a07786c86ef90cd4201339063091865527",
+      "timestamp": 1796501764,
+      "txCount": 6674
     },
     {
-      "height": 978876,
-      "id": "000000000000000000003dc24fb84193b0debd0c7328c2454a8dfe42a3342a1a",
-      "timestamp": 1796469495,
-      "txCount": 7082
+      "height": 978928,
+      "id": "000000000000000000018057c35318e7a1b76ed86ceb36e46233b0c5cdc76016",
+      "timestamp": 1796501400,
+      "txCount": 4034
     },
     {
-      "height": 978875,
-      "id": "000000000000000000005eb92ad2ef76ed4bfe1bde0ace614012dc916690ff6e",
-      "timestamp": 1796469448,
-      "txCount": 3401
+      "height": 978927,
+      "id": "000000000000000000012637097665ec7e054a0ece73390e117021947e2dd204",
+      "timestamp": 1796501234,
+      "txCount": 1544
     },
     {
-      "height": 978874,
-      "id": "00000000000000000000a177c1aa8b5e74364c50da5b8673a8c1f56de4776564",
-      "timestamp": 1796468588,
-      "txCount": 4974
+      "height": 978926,
+      "id": "000000000000000000013098a66f2f91c9f5bfacc376f8b09f5e35dada8dc213",
+      "timestamp": 1796501166,
+      "txCount": 2384
     },
     {
-      "height": 978873,
-      "id": "000000000000000000002936606440be7df17de6ff212e96a419ba3c624ceb4e",
-      "timestamp": 1796468353,
-      "txCount": 5431
+      "height": 978925,
+      "id": "00000000000000000001dcdb8d15b1e0d8b6c92600b0ac7ecfca994328caca48",
+      "timestamp": 1796500750,
+      "txCount": 3390
     },
     {
-      "height": 978872,
-      "id": "00000000000000000000ae64c2d50bf588432580d2111e57a3772466a16f3b92",
-      "timestamp": 1796468068,
-      "txCount": 5008
+      "height": 978924,
+      "id": "00000000000000000000ac311c7ebade9f99de705040d9c6ba9567159896c077",
+      "timestamp": 1796499651,
+      "txCount": 3002
     },
     {
-      "height": 978871,
-      "id": "0000000000000000000165fe23f5b8908ee0dbc39fc2a445b1d6ee521012e06e",
-      "timestamp": 1796468031,
-      "txCount": 3031
+      "height": 978923,
+      "id": "00000000000000000000fa76bbc065c209da2196a9c650c521f2df8dbadc3c82",
+      "timestamp": 1796499409,
+      "txCount": 2565
     },
     {
-      "height": 978870,
-      "id": "000000000000000000004d2f50456fd1ae5c164429a65a43a33d43639a50b286",
-      "timestamp": 1796467780,
-      "txCount": 3414
+      "height": 978922,
+      "id": "00000000000000000001e6c7f8cc032dc86841ea8302242012ac6b27b75d636c",
+      "timestamp": 1796498681,
+      "txCount": 2905
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+      "pubDate": "Sat, 05 Dec 2026 17:56:00 +0000"
+    },
+    {
+      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+      "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+      "pubDate": "Sat, 05 Dec 2026 16:10:48 +0000"
+    },
+    {
+      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+      "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+      "pubDate": "Sat, 05 Dec 2026 14:28:51 +0000"
+    },
+    {
+      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+      "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+      "pubDate": "Sat, 05 Dec 2026 13:00:00 +0000"
+    },
     {
       "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
       "link": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
@@ -465,26 +485,6 @@
       "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
       "link": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
       "pubDate": "Fri, 04 Dec 2026 17:11:04 +0000"
-    },
-    {
-      "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
-      "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
-      "pubDate": "Fri, 04 Dec 2026 16:40:07 +0000"
-    },
-    {
-      "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-      "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-      "pubDate": "Fri, 04 Dec 2026 15:10:31 +0000"
-    },
-    {
-      "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
-      "link": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
-      "pubDate": "Fri, 04 Dec 2026 13:32:32 +0000"
-    },
-    {
-      "title": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
-      "pubDate": "Fri, 04 Dec 2026 12:17:26 +0000"
     }
   ]
 }
