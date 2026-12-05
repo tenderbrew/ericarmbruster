@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-12-04T20:43:17.554Z",
+  "fetchedAt": "2026-12-05T02:52:18.105Z",
   "price": {
-    "usd": 48487,
-    "time": 1796416808
+    "usd": 43836,
+    "time": 1796439007
   },
   "moves": {
-    "d1": -8.317168193707602,
-    "d7": -19.015118968520873,
-    "d30": -39.72480700140115
+    "d1": -3.370634968580788,
+    "d7": -26.116753859175958,
+    "d30": -42.3252334132665
   },
   "history90d": [
-    {
-      "date": "2026-09-06",
-      "close": 79821.69873179746
-    },
     {
       "date": "2026-09-07",
       "close": 80329.3478460037
@@ -371,61 +367,90 @@
       "close": 52885.58287820275
     },
     {
-      "date": "2026-12-04",
-      "close": 48315.82004537547
+      "date": "2026-12-05",
+      "close": 45365.091642428415
+    },
+    {
+      "date": "2026-12-05",
+      "close": 43795.183940999275
     }
   ],
   "blocks": [
     {
-      "height": 978791,
-      "id": "000000000000000000008f2f558a3bc2ff0fbedfca42a27b9fd38bd26e740134",
-      "timestamp": 1796416766,
-      "txCount": 3083
+      "height": 978828,
+      "id": "0000000000000000000103152e8449be45e54e2e357276d55cda41a7ff870f7d",
+      "timestamp": 1796438928,
+      "txCount": 1867
     },
     {
-      "height": 978790,
-      "id": "00000000000000000000962aa691ef3cb65c5ec9ea9b097aad7cd457d69efb71",
-      "timestamp": 1796416696,
-      "txCount": 3161
+      "height": 978827,
+      "id": "00000000000000000000a743aff74dcb315efa034e5a40143f435b336e37c088",
+      "timestamp": 1796438500,
+      "txCount": 2020
     },
     {
-      "height": 978789,
-      "id": "000000000000000000000d7c8aa565eef6de1dd07f9b1ebfc612d182d1848260",
-      "timestamp": 1796416138,
-      "txCount": 3121
+      "height": 978826,
+      "id": "000000000000000000013525812aa4c65b58f4bf8182aac41bc3bd29a4986adf",
+      "timestamp": 1796437995,
+      "txCount": 1767
     },
     {
-      "height": 978788,
-      "id": "00000000000000000000709fee700afd06618a8f785417cdedca3a664778234c",
-      "timestamp": 1796415301,
-      "txCount": 3050
+      "height": 978825,
+      "id": "000000000000000000017daa14e1feaa3356f7546f4bf3be1270ead4dc384de4",
+      "timestamp": 1796437642,
+      "txCount": 2610
     },
     {
-      "height": 978787,
-      "id": "0000000000000000000096722b9f340567ab45ed7dd3fbf6055b1887dff85855",
-      "timestamp": 1796414853,
-      "txCount": 3267
+      "height": 978824,
+      "id": "000000000000000000011fe26553abe05dd667c6347749e02f9b0f3cb99ba664",
+      "timestamp": 1796437494,
+      "txCount": 2737
     },
     {
-      "height": 978786,
-      "id": "00000000000000000000657059b7bc67df704951dfc9113cbe19fe20b3ff3dee",
-      "timestamp": 1796414024,
-      "txCount": 2707
+      "height": 978823,
+      "id": "0000000000000000000158a77913b41272cdad4828f38957cc5122b710bd8270",
+      "timestamp": 1796436924,
+      "txCount": 1796
     },
     {
-      "height": 978785,
-      "id": "0000000000000000000044e6b07a4632f7f3fee677dec580606ceacfa0d83755",
-      "timestamp": 1796413679,
-      "txCount": 3117
+      "height": 978822,
+      "id": "00000000000000000000f8485f47824292e635ca085b6b4dbf6c634df493e388",
+      "timestamp": 1796436860,
+      "txCount": 3448
     },
     {
-      "height": 978784,
-      "id": "00000000000000000000a180b49c6f02219362786ded09565c9c5b2a40d3abbf",
-      "timestamp": 1796413178,
-      "txCount": 2623
+      "height": 978821,
+      "id": "00000000000000000001dd152ef79df17cdd5c1bf09388f1b61bf9a13ce1d10f",
+      "timestamp": 1796436588,
+      "txCount": 3258
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+      "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+      "pubDate": "Sat, 05 Dec 2026 02:11:09 +0000"
+    },
+    {
+      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+      "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+      "pubDate": "Sat, 05 Dec 2026 01:33:03 +0000"
+    },
+    {
+      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+      "link": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+      "pubDate": "Fri, 04 Dec 2026 23:59:34 +0000"
+    },
+    {
+      "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+      "link": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+      "pubDate": "Fri, 04 Dec 2026 23:51:40 +0000"
+    },
+    {
+      "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+      "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+      "pubDate": "Fri, 04 Dec 2026 23:08:22 +0000"
+    },
     {
       "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
       "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
@@ -437,7 +462,7 @@
       "pubDate": "Fri, 04 Dec 2026 17:11:04 +0000"
     },
     {
-      "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+      "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
       "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
       "pubDate": "Fri, 04 Dec 2026 16:40:07 +0000"
     },
@@ -460,31 +485,6 @@
       "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
       "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
       "pubDate": "Fri, 04 Dec 2026 11:55:07 +0000"
-    },
-    {
-      "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-      "link": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
-      "pubDate": "Fri, 04 Dec 2026 11:20:46 +0000"
-    },
-    {
-      "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
-      "link": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
-      "pubDate": "Fri, 04 Dec 2026 11:01:10 +0000"
-    },
-    {
-      "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
-      "link": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
-      "pubDate": "Fri, 04 Dec 2026 11:00:12 +0000"
-    },
-    {
-      "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
-      "link": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
-      "pubDate": "Fri, 04 Dec 2026 10:45:01 +0000"
-    },
-    {
-      "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
-      "link": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
-      "pubDate": "Fri, 04 Dec 2026 10:27:10 +0000"
     }
   ]
 }
