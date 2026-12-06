@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-06T11:44:59.466Z",
+  "fetchedAt": "2026-12-06T20:23:58.445Z",
   "price": {
-    "usd": 44936,
-    "time": 1796557212
+    "usd": 46588,
+    "time": 1796588408
   },
   "moves": {
-    "d1": 4.399417276852957,
-    "d7": -25.059877523236253,
-    "d30": -40.698339725116064
+    "d1": 8.237494483132135,
+    "d7": -22.304824062055605,
+    "d30": -38.51820925569047
   },
   "history90d": [
     {
@@ -372,62 +372,72 @@
     },
     {
       "date": "2026-12-06",
-      "close": 45067.51000722624
+      "close": 46626.501874833055
     }
   ],
   "blocks": [
     {
-      "height": 979007,
-      "id": "000000000000000000016f4c821d36f0a216dfe957fa4c27c624956cd3de598b",
-      "timestamp": 1796557222,
-      "txCount": 3290
+      "height": 979059,
+      "id": "00000000000000000000b498000bab86caca283375b7483754a1e1b43866f403",
+      "timestamp": 1796587982,
+      "txCount": 6081
     },
     {
-      "height": 979006,
-      "id": "0000000000000000000172c56a90e6e905d6f1f73f75fc490a1ead029b867932",
-      "timestamp": 1796556044,
-      "txCount": 6343
+      "height": 979058,
+      "id": "000000000000000000008f98657875f1a49398183f202c9ba63cccb95f7a4235",
+      "timestamp": 1796587708,
+      "txCount": 7698
     },
     {
-      "height": 979005,
-      "id": "000000000000000000015a523e13d450decae908c34256b59566b1ba520cd100",
-      "timestamp": 1796555776,
-      "txCount": 4442
+      "height": 979057,
+      "id": "00000000000000000000d1b01b4364a315799667f9b9d37075c393d1916a3220",
+      "timestamp": 1796587674,
+      "txCount": 2959
     },
     {
-      "height": 979004,
-      "id": "000000000000000000012140f7873f6aabb6b9bde6ae6ec382675c3a5362cc01",
-      "timestamp": 1796555262,
-      "txCount": 2608
+      "height": 979056,
+      "id": "0000000000000000000094f90f8ef1a73373e00574e3a983073d06787ff7fedc",
+      "timestamp": 1796587048,
+      "txCount": 5602
     },
     {
-      "height": 979003,
-      "id": "00000000000000000000c3aedad0b8c10c3d36e34171022e895a7ed8bbdc8321",
-      "timestamp": 1796554614,
-      "txCount": 6925
+      "height": 979055,
+      "id": "00000000000000000001b8f0658ceee4bd0ab7f98e59cb586dd6cf13a0707163",
+      "timestamp": 1796586812,
+      "txCount": 5377
     },
     {
-      "height": 979002,
-      "id": "00000000000000000001325fa3b2d5df272bab88587da0ea97cd0530c383a03b",
-      "timestamp": 1796554456,
-      "txCount": 5358
+      "height": 979054,
+      "id": "000000000000000000000721dbab3276cc63a20e3a967b9e7beb6868d98ff5a5",
+      "timestamp": 1796586251,
+      "txCount": 4168
     },
     {
-      "height": 979001,
-      "id": "000000000000000000008070a02e58ad61c1f99886d00621e34a763c10ec5b42",
-      "timestamp": 1796554134,
-      "txCount": 3286
+      "height": 979053,
+      "id": "000000000000000000002d4f48dee3e88ddba28052634c0d29d4628894fa5e9d",
+      "timestamp": 1796585607,
+      "txCount": 6362
     },
     {
-      "height": 979000,
-      "id": "00000000000000000000857132a68361a8be7753cfb5d65b38f5e6debf24fbd9",
-      "timestamp": 1796553333,
-      "txCount": 3597
+      "height": 979052,
+      "id": "0000000000000000000147a81dc0bacae2e52d7777eed78ba1d9c9e9a8c7a66d",
+      "timestamp": 1796585440,
+      "txCount": 5647
     }
   ],
   "news": [
     {
-      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+      "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+      "pubDate": "Sun, 06 Dec 2026 19:30:00 +0000"
+    },
+    {
+      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+      "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+      "pubDate": "Sun, 06 Dec 2026 16:31:23 +0000"
+    },
+    {
+      "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
       "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
       "pubDate": "Sat, 05 Dec 2026 17:56:00 +0000"
     },
@@ -475,16 +485,6 @@
       "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
       "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
       "pubDate": "Fri, 04 Dec 2026 23:08:22 +0000"
-    },
-    {
-      "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
-      "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
-      "pubDate": "Fri, 04 Dec 2026 20:22:40 +0000"
-    },
-    {
-      "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-      "link": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
-      "pubDate": "Fri, 04 Dec 2026 17:11:04 +0000"
     }
   ]
 }
