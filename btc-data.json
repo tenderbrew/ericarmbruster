@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-07T02:28:20.611Z",
+  "fetchedAt": "2026-12-07T13:07:42.211Z",
   "price": {
-    "usd": 46917,
-    "time": 1796610307
+    "usd": 46814,
+    "time": 1796648406
   },
   "moves": {
-    "d1": 1.106686651544031,
-    "d7": -21.21639136532102,
-    "d30": -38.08492602369545
+    "d1": 0.8847204404668352,
+    "d7": -21.389350243539397,
+    "d30": -38.2208522896451
   },
   "history90d": [
     {
@@ -372,119 +372,119 @@
     },
     {
       "date": "2026-12-07",
-      "close": 46974.56635836376
+      "close": 46885.78139042463
     }
   ],
   "blocks": [
     {
-      "height": 979100,
-      "id": "00000000000000000001a9ef772fae5d9f35cb6aa6a43bd630465eaa88984269",
-      "timestamp": 1796610037,
-      "txCount": 3198
+      "height": 979159,
+      "id": "000000000000000000008c5fd240abd1f8029aff651b650dc5ae1aa5c7d491e1",
+      "timestamp": 1796648675,
+      "txCount": 2533
     },
     {
-      "height": 979099,
-      "id": "0000000000000000000193bbc228f6ae52c1aa8d4df537551c3649c4101e7587",
-      "timestamp": 1796608919,
-      "txCount": 5275
+      "height": 979158,
+      "id": "00000000000000000000cfcb600d7a8f157ffa2a4e4ff2142be6a1c077f104ab",
+      "timestamp": 1796648405,
+      "txCount": 2486
     },
     {
-      "height": 979098,
-      "id": "000000000000000000006bf4ecca8c575eef7dcc6f891c2202b4756ef8eec3b9",
-      "timestamp": 1796608368,
-      "txCount": 5635
+      "height": 979157,
+      "id": "00000000000000000000a0a851779bc7fb124dd4c55220ba0fe4d7d3382e6465",
+      "timestamp": 1796648027,
+      "txCount": 3707
     },
     {
-      "height": 979097,
-      "id": "000000000000000000006653485359ddc3edf134565e1d26452c09c50b192567",
-      "timestamp": 1796608189,
-      "txCount": 6538
+      "height": 979156,
+      "id": "00000000000000000001b37b6c9a7c586b8d214b71c4bca9b2bf77c3ce3d7e15",
+      "timestamp": 1796647271,
+      "txCount": 3841
     },
     {
-      "height": 979096,
-      "id": "00000000000000000000077489c80a3d0c3a758b89dd20086de578c990400499",
-      "timestamp": 1796608025,
-      "txCount": 5306
+      "height": 979155,
+      "id": "000000000000000000002ba5cce24647eae2376ad9f6bd46962fca7b99ec03cc",
+      "timestamp": 1796644819,
+      "txCount": 3421
     },
     {
-      "height": 979095,
-      "id": "0000000000000000000142456becc51aeb684e649d96d767804eaccd18d6beb6",
-      "timestamp": 1796607476,
-      "txCount": 2396
+      "height": 979154,
+      "id": "000000000000000000001fff4623b1d09126990b8150ebf9851a722599b6877d",
+      "timestamp": 1796644625,
+      "txCount": 3306
     },
     {
-      "height": 979094,
-      "id": "00000000000000000000fc6a4fe86479d74ee1b684f03cc134d5ce9be0665cf9",
-      "timestamp": 1796606630,
-      "txCount": 3045
+      "height": 979153,
+      "id": "00000000000000000000cea04e468c43e8f9527097d5f7217c32e32a399b4a0e",
+      "timestamp": 1796642349,
+      "txCount": 2993
     },
     {
-      "height": 979093,
-      "id": "00000000000000000001ee8ffdbcd24e449bcef554d00b937fe9f9843b045c94",
-      "timestamp": 1796606535,
-      "txCount": 2713
+      "height": 979152,
+      "id": "0000000000000000000003235dde14297997843c13ea57c768eb086f6a4a4955",
+      "timestamp": 1796640996,
+      "txCount": 2685
     }
   ],
   "news": [
     {
-      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
-      "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
-      "pubDate": "Sun, 06 Dec 2026 19:30:00 +0000"
+      "title": "Coinbase to move European cash accounts to Luxembourg, uniting fiat and crypto arms",
+      "link": "https://www.coindesk.com/business/2026/12/07/coinbase-to-move-european-cash-accounts-to-luxembourg-uniting-fiat-and-crypto-arms",
+      "pubDate": "Mon, 07 Dec 2026 12:43:01 +0000"
     },
     {
-      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
-      "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
-      "pubDate": "Sun, 06 Dec 2026 16:31:23 +0000"
+      "title": "Bitcoin’s price crash may be nearing bottom as it drops through key Fibonacci level",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/07/bitcoin-s-price-crash-may-be-nearing-bottom-as-it-drops-through-key-fibonacci-level",
+      "pubDate": "Mon, 07 Dec 2026 12:27:04 +0000"
     },
     {
-      "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
-      "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-      "pubDate": "Sat, 05 Dec 2026 17:56:00 +0000"
+      "title": "Tesla ends SpaceX merger talks after failing to agree on valuation; Hyperliquid TSLA perp drops 9%",
+      "link": "https://www.coindesk.com/markets/2026/12/07/tesla-ends-spacex-merger-talks-after-failing-to-agree-on-valuation-hyperliquid-tsla-perp-drops-9",
+      "pubDate": "Mon, 07 Dec 2026 12:00:36 +0000"
     },
     {
-      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-      "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
-      "pubDate": "Sat, 05 Dec 2026 16:10:48 +0000"
+      "title": "Live updates: Modest bounce for bitcoin as markets brace for Fed rate hike",
+      "link": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
+      "pubDate": "Mon, 07 Dec 2026 11:49:40 +0000"
     },
     {
-      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-      "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
-      "pubDate": "Sat, 05 Dec 2026 14:28:51 +0000"
+      "title": "Bitcoin bounces after hitting two-year low as AI firms play down encryption threat",
+      "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
+      "pubDate": "Mon, 07 Dec 2026 11:41:50 +0000"
     },
     {
-      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-      "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
-      "pubDate": "Sat, 05 Dec 2026 13:00:00 +0000"
+      "title": "UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears",
+      "link": "https://www.coindesk.com/policy/2026/12/07/uk-regulators-set-mid-2028-target-for-tokenized-securities-rules-as-digital-gilt-nears",
+      "pubDate": "Mon, 07 Dec 2026 10:09:20 +0000"
     },
     {
-      "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
-      "link": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
-      "pubDate": "Sat, 05 Dec 2026 09:00:00 +0000"
+      "title": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead",
+      "link": "https://www.coindesk.com/markets/2026/12/07/fed-and-bank-of-canada-rate-decisions-u-s-inflation-data-crypto-week-ahead",
+      "pubDate": "Mon, 07 Dec 2026 09:53:15 +0000"
     },
     {
-      "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-      "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
-      "pubDate": "Sat, 05 Dec 2026 02:11:09 +0000"
+      "title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
+      "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
+      "pubDate": "Mon, 07 Dec 2026 05:27:16 +0000"
     },
     {
-      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-      "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
-      "pubDate": "Sat, 05 Dec 2026 01:33:03 +0000"
+      "title": "U.K.'s third-largest lender, Lloyds Bank, joins the FCA’s crypto asset register",
+      "link": "https://www.coindesk.com/business/2026/12/07/u-k-highstreet-lender-lloyds-bank-joins-the-fca-s-crypto-asset-register",
+      "pubDate": "Mon, 07 Dec 2026 05:15:43 +0000"
     },
     {
-      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-      "link": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
-      "pubDate": "Fri, 04 Dec 2026 23:59:34 +0000"
+      "title": "XRP Ledger tests quantum-safe security without restarting its network",
+      "link": "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network",
+      "pubDate": "Mon, 07 Dec 2026 05:02:08 +0000"
     },
     {
-      "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-      "link": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
-      "pubDate": "Fri, 04 Dec 2026 23:51:40 +0000"
+      "title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
+      "link": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
+      "pubDate": "Mon, 07 Dec 2026 04:54:08 +0000"
     },
     {
-      "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
-      "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
-      "pubDate": "Fri, 04 Dec 2026 23:08:22 +0000"
+      "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
+      "link": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
+      "pubDate": "Mon, 07 Dec 2026 04:39:32 +0000"
     }
   ]
 }
