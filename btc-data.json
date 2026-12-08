@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-08T04:18:07.232Z",
+  "fetchedAt": "2026-12-08T18:09:53.087Z",
   "price": {
-    "usd": 47055,
-    "time": 1796703308
+    "usd": 47183,
+    "time": 1796753112
   },
   "moves": {
-    "d1": -0.7656217290230805,
-    "d7": -21.09211525707494,
-    "d30": -37.042096653235504
+    "d1": -0.4956822875464062,
+    "d7": -20.877468370514652,
+    "d30": -36.87083724130509
   },
   "history90d": [
     {
@@ -372,119 +372,119 @@
     },
     {
       "date": "2026-12-08",
-      "close": 47070.64190897073
+      "close": 47468.23814008656
     }
   ],
   "blocks": [
     {
-      "height": 979236,
-      "id": "00000000000000000001e1493116036aed1edbe9eaea9fa17cfe1d0f8750d6c7",
-      "timestamp": 1796703416,
-      "txCount": 2965
+      "height": 979313,
+      "id": "0000000000000000000011b9b96ec7123202ef580a75a053b38a87100eb89a2d",
+      "timestamp": 1796753081,
+      "txCount": 2384
     },
     {
-      "height": 979235,
-      "id": "00000000000000000001c3ca05c577c098f7471301f28dca4ffd1a47b8b52ea3",
-      "timestamp": 1796701456,
-      "txCount": 1478
+      "height": 979312,
+      "id": "0000000000000000000129b2c43132e0f37fe7d9bee997dee710afc699a2bcff",
+      "timestamp": 1796752516,
+      "txCount": 2471
     },
     {
-      "height": 979234,
-      "id": "00000000000000000001b57c2dc6acbcf8d850182c8d6a249fa3edf6f9115000",
-      "timestamp": 1796700668,
-      "txCount": 5258
+      "height": 979311,
+      "id": "00000000000000000001a3c50dbd8f1d5c6debf538c2c02b11c55b45117237e3",
+      "timestamp": 1796752201,
+      "txCount": 2842
     },
     {
-      "height": 979233,
-      "id": "000000000000000000014a5bc36fd9c386764c52025042ebbf52b5b8f91568e5",
-      "timestamp": 1796700361,
-      "txCount": 8619
+      "height": 979310,
+      "id": "000000000000000000017b78cadf6cb2e62c8ff0b174e84d7f67c1e1ea36cae8",
+      "timestamp": 1796751223,
+      "txCount": 4613
     },
     {
-      "height": 979232,
-      "id": "000000000000000000009c2100143872cb7a98e39346c7caf0440baf168065ec",
-      "timestamp": 1796700356,
-      "txCount": 2705
+      "height": 979309,
+      "id": "00000000000000000000584b0f2296bd4b9360774d911dae2968b979ebbde654",
+      "timestamp": 1796751429,
+      "txCount": 2779
     },
     {
-      "height": 979231,
-      "id": "000000000000000000005b9021dbcc363df90cd4cdb220b8d526ae3a7defead4",
-      "timestamp": 1796699091,
-      "txCount": 7754
+      "height": 979308,
+      "id": "00000000000000000000e5b6efd435fbc8209dd0c38521d21d0f978e2ea4fe71",
+      "timestamp": 1796750432,
+      "txCount": 5571
     },
     {
-      "height": 979230,
-      "id": "00000000000000000001386b46c4f898dc4ffa466ceccda59e2426131a7eadf9",
-      "timestamp": 1796699063,
-      "txCount": 6658
+      "height": 979307,
+      "id": "0000000000000000000102126ff3c97695497cc62e62c81558f0bc897d9ad729",
+      "timestamp": 1796750149,
+      "txCount": 5028
     },
     {
-      "height": 979229,
-      "id": "00000000000000000001bd70219f77b3f7c341582615b2fddc723aaa3da2b4cf",
-      "timestamp": 1796698971,
-      "txCount": 5031
+      "height": 979306,
+      "id": "0000000000000000000026f6083460208fb27bc0264df6bc4c00fe193e58c20a",
+      "timestamp": 1796750006,
+      "txCount": 5301
     }
   ],
   "news": [
     {
-      "title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
-      "link": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains",
-      "pubDate": "Tue, 08 Dec 2026 04:02:52 +0000"
+      "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
+      "link": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
+      "pubDate": "Tue, 08 Dec 2026 17:07:13 +0000"
     },
     {
-      "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
-      "link": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
-      "pubDate": "Tue, 08 Dec 2026 01:27:08 +0000"
+      "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
+      "link": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
+      "pubDate": "Tue, 08 Dec 2026 16:30:22 +0000"
     },
     {
-      "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
-      "link": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
-      "pubDate": "Mon, 07 Dec 2026 23:21:40 +0000"
+      "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
+      "link": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
+      "pubDate": "Tue, 08 Dec 2026 15:52:56 +0000"
     },
     {
-      "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
-      "link": "https://www.coindesk.com/policy/2026/12/07/too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings",
-      "pubDate": "Mon, 07 Dec 2026 19:09:10 +0000"
+      "title": "Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027",
+      "link": "https://www.coindesk.com/business/2026/12/08/beyond-bitcoin-how-wall-street-s-biggest-firms-are-shaping-their-crypto-plans-for-2027",
+      "pubDate": "Tue, 08 Dec 2026 15:30:25 +0000"
     },
     {
-      "title": "Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt",
-      "link": "https://www.coindesk.com/business/2026/11/24/crypto-m-and-a-in-2027-will-be-a-race-for-scale-as-wall-street-joins-the-hunt",
-      "pubDate": "Mon, 07 Dec 2026 18:54:56 +0000"
+      "title": "The crypto-Congress honeymoon is over. Next up in 2027: scrutiny",
+      "link": "https://www.coindesk.com/policy/2026/12/08/the-crypto-congress-honeymoon-is-over-next-up-in-2027-scrutiny",
+      "pubDate": "Tue, 08 Dec 2026 14:21:33 +0000"
     },
     {
-      "title": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
-      "link": "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200",
-      "pubDate": "Mon, 07 Dec 2026 18:23:11 +0000"
+      "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
+      "link": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
+      "pubDate": "Tue, 08 Dec 2026 13:56:53 +0000"
     },
     {
-      "title": "NYSE owner ICE turns to Circle’s USDC for futures collateral as Wall Street embraces longer hours",
-      "link": "https://www.coindesk.com/markets/2026/12/07/nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours",
-      "pubDate": "Mon, 07 Dec 2026 17:02:30 +0000"
+      "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
+      "link": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions",
+      "pubDate": "Tue, 08 Dec 2026 13:15:42 +0000"
     },
     {
-      "title": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
-      "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
-      "pubDate": "Mon, 07 Dec 2026 16:47:27 +0000"
+      "title": "Inside Bitcoin developers' new plan to protect BTC if its signatures are broken",
+      "link": "https://www.coindesk.com/tech/2026/12/08/inside-bitcoin-developers-new-plan-to-protect-btc-if-its-signatures-are-broken",
+      "pubDate": "Tue, 08 Dec 2026 12:49:16 +0000"
     },
     {
-      "title": "From Wall Street's trading floors to collateral: 3 tokenization trends for 2027",
-      "link": "https://www.coindesk.com/business/2026/12/07/from-wall-street-s-trading-floors-to-collateral-3-tokenization-trends-for-2027",
-      "pubDate": "Mon, 07 Dec 2026 16:37:24 +0000"
+      "title": "Live updates: Bitcoin slips as quantum upgrade debated, markets brace for Fed rate hike",
+      "link": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
+      "pubDate": "Tue, 08 Dec 2026 12:44:07 +0000"
     },
     {
-      "title": "Chainalysis acquires AI-agent crypto payments startup Gen Labs in $100 million deal",
-      "link": "https://www.coindesk.com/business/2026/12/07/chainalysis-acquires-ai-agent-crypto-payments-startup-gen-labs-in-usd100-million-deal",
-      "pubDate": "Mon, 07 Dec 2026 16:32:51 +0000"
+      "title": "UBS taps Galaxy to help wealth clients shift crypto holdings into ETPs",
+      "link": "https://www.coindesk.com/business/2026/12/08/ubs-taps-galaxy-to-help-wealth-clients-shift-crypto-holdings-into-etps",
+      "pubDate": "Tue, 08 Dec 2026 12:30:00 +0000"
     },
     {
-      "title": "Bitcoin’s extreme moves probably aren't going away. Here's why it matters",
-      "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-s-volatility-is-down-but-tail-risk-isn-t-going-away-here-s-why-it-matters",
-      "pubDate": "Mon, 07 Dec 2026 16:04:35 +0000"
+      "title": "Bitcoin and the dollar are scrapping their usual fourth-quarter playbooks",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/08/bitcoin-and-the-dollar-are-scrapping-their-usual-fourth-quarter-playbooks",
+      "pubDate": "Tue, 08 Dec 2026 12:15:00 +0000"
     },
     {
-      "title": "DTCC's tokenized stocks are getting shareholder voting, with Broadridge's help",
-      "link": "https://www.coindesk.com/business/2026/12/07/dtcc-s-tokenized-stocks-are-getting-shareholder-voting-with-broadridge-s-help",
-      "pubDate": "Mon, 07 Dec 2026 16:00:01 +0000"
+      "title": "XRP Ledger's quantum-security push reaches third signature system in five days",
+      "link": "https://www.coindesk.com/tech/2026/12/08/xrp-ledger-s-quantum-security-push-reaches-third-signature-system-in-five-days",
+      "pubDate": "Tue, 08 Dec 2026 11:39:43 +0000"
     }
   ]
 }
