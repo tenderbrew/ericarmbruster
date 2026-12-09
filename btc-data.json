@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-12-08T18:09:53.087Z",
+  "fetchedAt": "2026-12-09T03:40:03.419Z",
   "price": {
-    "usd": 47183,
-    "time": 1796753112
+    "usd": 46946,
+    "time": 1796787308
   },
   "moves": {
-    "d1": -0.4956822875464062,
-    "d7": -20.877468370514652,
-    "d30": -36.87083724130509
+    "d1": -0.7489939804147583,
+    "d7": -20.282541358053752,
+    "d30": -37.627187034982846
   },
   "history90d": [
-    {
-      "date": "2026-09-10",
-      "close": 78283.06047169256
-    },
     {
       "date": "2026-09-11",
       "close": 76554.98664973286
@@ -371,61 +367,85 @@
       "close": 47418.04283945635
     },
     {
-      "date": "2026-12-08",
-      "close": 47468.23814008656
+      "date": "2026-12-09",
+      "close": 47300.27622161948
+    },
+    {
+      "date": "2026-12-09",
+      "close": 47040.11727096193
     }
   ],
   "blocks": [
     {
-      "height": 979313,
-      "id": "0000000000000000000011b9b96ec7123202ef580a75a053b38a87100eb89a2d",
-      "timestamp": 1796753081,
-      "txCount": 2384
+      "height": 979361,
+      "id": "00000000000000000001cb597f0483334c32743a36a50471e2815b21f2a15a09",
+      "timestamp": 1796786026,
+      "txCount": 2068
     },
     {
-      "height": 979312,
-      "id": "0000000000000000000129b2c43132e0f37fe7d9bee997dee710afc699a2bcff",
-      "timestamp": 1796752516,
-      "txCount": 2471
+      "height": 979360,
+      "id": "0000000000000000000179aaf335e607fbfca164ccf54f9e6f39b17d9ed3f1ce",
+      "timestamp": 1796785367,
+      "txCount": 2601
     },
     {
-      "height": 979311,
-      "id": "00000000000000000001a3c50dbd8f1d5c6debf538c2c02b11c55b45117237e3",
-      "timestamp": 1796752201,
-      "txCount": 2842
+      "height": 979359,
+      "id": "000000000000000000018272666ddfd6cc8f85f61e6edb9345d9685b2c6c50aa",
+      "timestamp": 1796784260,
+      "txCount": 2577
     },
     {
-      "height": 979310,
-      "id": "000000000000000000017b78cadf6cb2e62c8ff0b174e84d7f67c1e1ea36cae8",
-      "timestamp": 1796751223,
-      "txCount": 4613
+      "height": 979358,
+      "id": "000000000000000000006f0e198e4c88447f8783be51a54867e597bcdb1ca4da",
+      "timestamp": 1796783179,
+      "txCount": 1183
     },
     {
-      "height": 979309,
-      "id": "00000000000000000000584b0f2296bd4b9360774d911dae2968b979ebbde654",
-      "timestamp": 1796751429,
-      "txCount": 2779
+      "height": 979357,
+      "id": "00000000000000000001cb484e20337aad01159df01d9b8334eb7e54e5e745bc",
+      "timestamp": 1796782823,
+      "txCount": 3099
     },
     {
-      "height": 979308,
-      "id": "00000000000000000000e5b6efd435fbc8209dd0c38521d21d0f978e2ea4fe71",
-      "timestamp": 1796750432,
-      "txCount": 5571
+      "height": 979356,
+      "id": "00000000000000000001e8762982396e7896704e678d0ace78a81a4367776c7d",
+      "timestamp": 1796781549,
+      "txCount": 1367
     },
     {
-      "height": 979307,
-      "id": "0000000000000000000102126ff3c97695497cc62e62c81558f0bc897d9ad729",
-      "timestamp": 1796750149,
-      "txCount": 5028
+      "height": 979355,
+      "id": "000000000000000000009e3bcb0d42bd3a678a2a4a2dc3527aab601ebbed9aa0",
+      "timestamp": 1796781198,
+      "txCount": 3196
     },
     {
-      "height": 979306,
-      "id": "0000000000000000000026f6083460208fb27bc0264df6bc4c00fe193e58c20a",
-      "timestamp": 1796750006,
-      "txCount": 5301
+      "height": 979354,
+      "id": "00000000000000000000ce5c1f9113ee7d48d477cbd2cfac1363f6e883cccf20",
+      "timestamp": 1796780999,
+      "txCount": 3324
     }
   ],
   "news": [
+    {
+      "title": "U.S. derivatives agency aims to shield blockchain developers with pending proposal",
+      "link": "https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal",
+      "pubDate": "Wed, 09 Dec 2026 02:17:02 +0000"
+    },
+    {
+      "title": "Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business",
+      "link": "https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business",
+      "pubDate": "Tue, 08 Dec 2026 23:40:16 +0000"
+    },
+    {
+      "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
+      "link": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "pubDate": "Tue, 08 Dec 2026 22:50:56 +0000"
+    },
+    {
+      "title": "Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027",
+      "link": "https://www.coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027",
+      "pubDate": "Tue, 08 Dec 2026 18:29:00 +0000"
+    },
     {
       "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
       "link": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
@@ -465,26 +485,6 @@
       "title": "Inside Bitcoin developers' new plan to protect BTC if its signatures are broken",
       "link": "https://www.coindesk.com/tech/2026/12/08/inside-bitcoin-developers-new-plan-to-protect-btc-if-its-signatures-are-broken",
       "pubDate": "Tue, 08 Dec 2026 12:49:16 +0000"
-    },
-    {
-      "title": "Live updates: Bitcoin slips as quantum upgrade debated, markets brace for Fed rate hike",
-      "link": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
-      "pubDate": "Tue, 08 Dec 2026 12:44:07 +0000"
-    },
-    {
-      "title": "UBS taps Galaxy to help wealth clients shift crypto holdings into ETPs",
-      "link": "https://www.coindesk.com/business/2026/12/08/ubs-taps-galaxy-to-help-wealth-clients-shift-crypto-holdings-into-etps",
-      "pubDate": "Tue, 08 Dec 2026 12:30:00 +0000"
-    },
-    {
-      "title": "Bitcoin and the dollar are scrapping their usual fourth-quarter playbooks",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/08/bitcoin-and-the-dollar-are-scrapping-their-usual-fourth-quarter-playbooks",
-      "pubDate": "Tue, 08 Dec 2026 12:15:00 +0000"
-    },
-    {
-      "title": "XRP Ledger's quantum-security push reaches third signature system in five days",
-      "link": "https://www.coindesk.com/tech/2026/12/08/xrp-ledger-s-quantum-security-push-reaches-third-signature-system-in-five-days",
-      "pubDate": "Tue, 08 Dec 2026 11:39:43 +0000"
     }
   ]
 }
