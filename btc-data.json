@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-12-09T20:43:32.653Z",
+  "fetchedAt": "2026-12-10T09:29:25.256Z",
   "price": {
-    "usd": 49762,
-    "time": 1796848808
+    "usd": 47782,
+    "time": 1796894709
   },
   "moves": {
-    "d1": 5.2044596248157715,
-    "d7": -15.500784370542132,
-    "d30": -33.88582799886712
+    "d1": -5.24174177108534,
+    "d7": -9.650234715114081,
+    "d30": -35.18552261538894
   },
   "history90d": [
-    {
-      "date": "2026-09-11",
-      "close": 76554.98664973286
-    },
     {
       "date": "2026-09-12",
       "close": 77203.53444805603
@@ -371,61 +367,100 @@
       "close": 47300.27622161948
     },
     {
-      "date": "2026-12-09",
-      "close": 49739.175274974354
+      "date": "2026-12-10",
+      "close": 50425.15649091969
+    },
+    {
+      "date": "2026-12-10",
+      "close": 47709.611308797765
     }
   ],
   "blocks": [
     {
-      "height": 979465,
-      "id": "000000000000000000008ca3ef13ba90d5ad15e799dd29943a891bd87aef2a7b",
-      "timestamp": 1796848107,
-      "txCount": 3762
+      "height": 979527,
+      "id": "00000000000000000001943a6a19c96f2f6e56ccd0cfe03f86e95b5c6f90ab70",
+      "timestamp": 1796893049,
+      "txCount": 2923
     },
     {
-      "height": 979464,
-      "id": "0000000000000000000143088da9c092be7427ee89912b47f866c8f4398c4b06",
-      "timestamp": 1796845368,
-      "txCount": 1271
+      "height": 979526,
+      "id": "00000000000000000001ee9921c4ca40e084ebc3a6628112c7da0861382665fd",
+      "timestamp": 1796892091,
+      "txCount": 1732
     },
     {
-      "height": 979463,
-      "id": "000000000000000000015f2c9ccc69a3ee1716c5369e55f356a43a115b6fe40d",
-      "timestamp": 1796845120,
-      "txCount": 1009
+      "height": 979525,
+      "id": "000000000000000000009d8dfea8dd140b5018a9247042a90d6d090e19d27e51",
+      "timestamp": 1796891567,
+      "txCount": 1831
     },
     {
-      "height": 979462,
-      "id": "0000000000000000000139fa8d306a7c8199bd3563737ee51db9caf11f363207",
-      "timestamp": 1796845053,
-      "txCount": 3127
+      "height": 979524,
+      "id": "000000000000000000007c8ed8b52702507c3366076a499d5bccab31d80d77c1",
+      "timestamp": 1796891489,
+      "txCount": 2724
     },
     {
-      "height": 979461,
-      "id": "0000000000000000000007974c155e414b7e7254455f3a87a559f637c3f5fef1",
-      "timestamp": 1796844142,
-      "txCount": 2356
+      "height": 979523,
+      "id": "00000000000000000000efdf7218752e6449df329b8149ac77e6c77745aad724",
+      "timestamp": 1796890943,
+      "txCount": 3639
     },
     {
-      "height": 979460,
-      "id": "0000000000000000000155a6f785baee03202e82c549fc6f51080b37e27ffba2",
-      "timestamp": 1796843949,
-      "txCount": 2861
+      "height": 979522,
+      "id": "00000000000000000000e579a9c6de6c0eb610ca8edf60ae56c065e1ce8b4e49",
+      "timestamp": 1796888690,
+      "txCount": 2549
     },
     {
-      "height": 979459,
-      "id": "00000000000000000000967de0a7488be9271875fe04a816f78b0e1f66c9f5bd",
-      "timestamp": 1796843877,
-      "txCount": 3399
+      "height": 979521,
+      "id": "00000000000000000000cfacf267e45ea7c28995ee5104aaab19f6205c67bbee",
+      "timestamp": 1796887608,
+      "txCount": 2011
     },
     {
-      "height": 979458,
-      "id": "00000000000000000001918c32a740d061c35943adbee4dc7225218fbe97edf5",
-      "timestamp": 1796842898,
-      "txCount": 4376
+      "height": 979520,
+      "id": "0000000000000000000074999e937c0e98b04cff373483f2c2a03d8924c50046",
+      "timestamp": 1796887798,
+      "txCount": 2300
     }
   ],
   "news": [
+    {
+      "title": "EU announces digital Euro deal, laying groundwork for future offline payments",
+      "link": "https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments",
+      "pubDate": "Thu, 10 Dec 2026 06:15:57 +0000"
+    },
+    {
+      "title": "This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000",
+      "link": "https://www.coindesk.com/tech/2026/12/10/this-usd137-desktop-bitcoin-miner-offers-a-one-in-25-400-annual-shot-at-usd150-000",
+      "pubDate": "Thu, 10 Dec 2026 06:03:54 +0000"
+    },
+    {
+      "title": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
+      "link": "https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork",
+      "pubDate": "Thu, 10 Dec 2026 05:55:04 +0000"
+    },
+    {
+      "title": "Bitcoin falls back to $49,000 ahead of U.S. CPI inflation report",
+      "link": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report",
+      "pubDate": "Thu, 10 Dec 2026 04:48:57 +0000"
+    },
+    {
+      "title": "UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower",
+      "link": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower",
+      "pubDate": "Thu, 10 Dec 2026 02:23:51 +0000"
+    },
+    {
+      "title": "Some U.S. House Democrats think there’s still a place for next version of Clarity Act",
+      "link": "https://www.coindesk.com/policy/2026/12/09/some-u-s-house-democrats-think-there-s-still-a-place-for-next-version-of-clarity-act",
+      "pubDate": "Wed, 09 Dec 2026 23:37:07 +0000"
+    },
+    {
+      "title": "AI threat isn't immediate, but companies and networks should be moving to PQC compliance, CISA official says",
+      "link": "https://www.coindesk.com/policy/2026/12/09/ai-threat-isn-t-immediate-but-companies-and-networks-should-be-moving-to-pqc-compliance-cisa-official-says",
+      "pubDate": "Wed, 09 Dec 2026 22:19:59 +0000"
+    },
     {
       "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
       "link": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected",
@@ -437,6 +472,11 @@
       "pubDate": "Wed, 09 Dec 2026 18:35:33 +0000"
     },
     {
+      "title": "Crypto exchanges want to replace your bank. They’re building competing ‘super apps’ in 2027",
+      "link": "https://www.coindesk.com/business/2026/12/09/crypto-exchanges-want-to-replace-your-bank-they-re-building-competing-super-apps-in-2027",
+      "pubDate": "Wed, 09 Dec 2026 17:40:23 +0000"
+    },
+    {
       "title": "Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board",
       "link": "https://www.coindesk.com/business/2026/12/09/solana-aims-to-get-ahead-of-quantum-threats-with-mastercard-stripe-coinbase-on-board",
       "pubDate": "Wed, 09 Dec 2026 17:23:14 +0000"
@@ -445,46 +485,6 @@
       "title": "Stablecoins had a rough 2026. Wall Street and AI agents could drive their next wave of growth",
       "link": "https://www.coindesk.com/business/2026/12/09/stablecoins-had-a-rough-2026-wall-street-and-ai-agents-could-drive-their-next-wave-of-growth",
       "pubDate": "Wed, 09 Dec 2026 17:14:15 +0000"
-    },
-    {
-      "title": "How parody of Cloudflare's CEO's tweets spiraled into speculation of a security breach",
-      "link": "https://www.coindesk.com/business/2026/12/09/how-parody-of-cloudflare-s-ceo-s-tweets-spiraled-into-speculation-of-a-security-breach",
-      "pubDate": "Wed, 09 Dec 2026 17:09:04 +0000"
-    },
-    {
-      "title": "U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls",
-      "link": "https://www.coindesk.com/policy/2026/12/09/u-s-occ-treasury-finishing-genius-act-stablecoin-rules-on-illicit-finance-controls",
-      "pubDate": "Wed, 09 Dec 2026 17:01:14 +0000"
-    },
-    {
-      "title": "Crypto Long & Short: Crypto had a head start on last week’s security scare",
-      "link": "https://www.coindesk.com/coindesk-indices/2026/12/09/crypto-long-and-short-crypto-had-a-head-start-on-last-week-s-security-scare",
-      "pubDate": "Wed, 09 Dec 2026 16:34:25 +0000"
-    },
-    {
-      "title": "Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist",
-      "link": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist",
-      "pubDate": "Wed, 09 Dec 2026 13:13:39 +0000"
-    },
-    {
-      "title": "Live updates: Bitcoin slips below $50,000 after Fed hikes, points to further rate increases",
-      "link": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
-      "pubDate": "Wed, 09 Dec 2026 13:02:02 +0000"
-    },
-    {
-      "title": "The Economist asks if bitcoin is dead. Its record says otherwise",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/09/the-economist-asks-if-bitcoin-is-dead-its-record-says-otherwise",
-      "pubDate": "Wed, 09 Dec 2026 12:25:59 +0000"
-    },
-    {
-      "title": "Polymarket's $1 billion raise stalls as Kalshi widens lead and regulatory risks mount",
-      "link": "https://www.coindesk.com/business/2026/12/09/polymarket-s-usd1-billion-raise-stalls-as-kalshi-widens-lead-and-regulatory-risks-mount",
-      "pubDate": "Wed, 09 Dec 2026 12:24:29 +0000"
-    },
-    {
-      "title": "With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook",
-      "link": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook",
-      "pubDate": "Wed, 09 Dec 2026 11:54:09 +0000"
     }
   ]
 }
