@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-12-10T09:29:25.256Z",
+  "fetchedAt": "2026-12-11T05:47:52.043Z",
   "price": {
-    "usd": 47782,
-    "time": 1796894709
+    "usd": 46657,
+    "time": 1796967608
   },
   "moves": {
-    "d1": -5.24174177108534,
-    "d7": -9.650234715114081,
-    "d30": -35.18552261538894
+    "d1": -0.5171397594337046,
+    "d7": 2.8478028166558422,
+    "d30": -36.928174061575014
   },
   "history90d": [
-    {
-      "date": "2026-09-12",
-      "close": 77203.53444805603
-    },
     {
       "date": "2026-09-13",
       "close": 77261.62722069985
@@ -371,120 +367,124 @@
       "close": 50425.15649091969
     },
     {
-      "date": "2026-12-10",
-      "close": 47709.611308797765
+      "date": "2026-12-11",
+      "close": 46899.53614841343
+    },
+    {
+      "date": "2026-12-11",
+      "close": 46619.62910702168
     }
   ],
   "blocks": [
     {
-      "height": 979527,
-      "id": "00000000000000000001943a6a19c96f2f6e56ccd0cfe03f86e95b5c6f90ab70",
-      "timestamp": 1796893049,
-      "txCount": 2923
+      "height": 979648,
+      "id": "00000000000000000001e3b14509a6a7ccef970d3a49a2ae564868deb192a7c5",
+      "timestamp": 1796967854,
+      "txCount": 4769
     },
     {
-      "height": 979526,
-      "id": "00000000000000000001ee9921c4ca40e084ebc3a6628112c7da0861382665fd",
-      "timestamp": 1796892091,
-      "txCount": 1732
+      "height": 979647,
+      "id": "000000000000000000008decb15fa565d8018c2cd00ab6ab178a866e6c0091a0",
+      "timestamp": 1796967796,
+      "txCount": 2416
     },
     {
-      "height": 979525,
-      "id": "000000000000000000009d8dfea8dd140b5018a9247042a90d6d090e19d27e51",
-      "timestamp": 1796891567,
-      "txCount": 1831
+      "height": 979646,
+      "id": "0000000000000000000017be9077ad1e53f8821c78545c716b2e6d35066e6e2e",
+      "timestamp": 1796967122,
+      "txCount": 2816
     },
     {
-      "height": 979524,
-      "id": "000000000000000000007c8ed8b52702507c3366076a499d5bccab31d80d77c1",
-      "timestamp": 1796891489,
-      "txCount": 2724
+      "height": 979645,
+      "id": "00000000000000000000cc240af1b0f464105f36adc77a0cf04a656699ed12ff",
+      "timestamp": 1796965324,
+      "txCount": 2223
     },
     {
-      "height": 979523,
-      "id": "00000000000000000000efdf7218752e6449df329b8149ac77e6c77745aad724",
-      "timestamp": 1796890943,
-      "txCount": 3639
+      "height": 979644,
+      "id": "000000000000000000008a307d51732e98c49a61b21d5730994f117e08e41930",
+      "timestamp": 1796964826,
+      "txCount": 2117
     },
     {
-      "height": 979522,
-      "id": "00000000000000000000e579a9c6de6c0eb610ca8edf60ae56c065e1ce8b4e49",
-      "timestamp": 1796888690,
-      "txCount": 2549
+      "height": 979643,
+      "id": "0000000000000000000073853079338460ffde47b91dd282a86df65d9ba528b1",
+      "timestamp": 1796964429,
+      "txCount": 2517
     },
     {
-      "height": 979521,
-      "id": "00000000000000000000cfacf267e45ea7c28995ee5104aaab19f6205c67bbee",
-      "timestamp": 1796887608,
-      "txCount": 2011
+      "height": 979642,
+      "id": "000000000000000000013164be66127798afefeba609bb26c9005efe72c95876",
+      "timestamp": 1796963361,
+      "txCount": 2088
     },
     {
-      "height": 979520,
-      "id": "0000000000000000000074999e937c0e98b04cff373483f2c2a03d8924c50046",
-      "timestamp": 1796887798,
-      "txCount": 2300
+      "height": 979641,
+      "id": "00000000000000000001b159d31a4dd7601f9d3bea5ab7ec2f563d27570327c5",
+      "timestamp": 1796962783,
+      "txCount": 1650
     }
   ],
   "news": [
     {
-      "title": "EU announces digital Euro deal, laying groundwork for future offline payments",
-      "link": "https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments",
-      "pubDate": "Thu, 10 Dec 2026 06:15:57 +0000"
+      "title": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
+      "link": "https://www.coindesk.com/markets/2026/12/11/japan-s-sbi-faces-usd100-million-paper-loss-on-xrp-treasury-firm-evernorth",
+      "pubDate": "Fri, 11 Dec 2026 05:31:40 +0000"
     },
     {
-      "title": "This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000",
-      "link": "https://www.coindesk.com/tech/2026/12/10/this-usd137-desktop-bitcoin-miner-offers-a-one-in-25-400-annual-shot-at-usd150-000",
-      "pubDate": "Thu, 10 Dec 2026 06:03:54 +0000"
+      "title": "KuCoin calls EU sanctions plan confusing, says it was never heard",
+      "link": "https://www.coindesk.com/policy/2026/12/10/crypto-exchange-kucoin-hits-back-at-proposed-eu-russia-sanctions-slap",
+      "pubDate": "Fri, 11 Dec 2026 05:09:14 +0000"
     },
     {
-      "title": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
-      "link": "https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork",
-      "pubDate": "Thu, 10 Dec 2026 05:55:04 +0000"
+      "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
+      "link": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins",
+      "pubDate": "Fri, 11 Dec 2026 05:08:46 +0000"
     },
     {
-      "title": "Bitcoin falls back to $49,000 ahead of U.S. CPI inflation report",
-      "link": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report",
-      "pubDate": "Thu, 10 Dec 2026 04:48:57 +0000"
+      "title": "Bessent's U.S. financial-stability council boosts AI, sees government itself as top threat",
+      "link": "https://www.coindesk.com/policy/2026/12/10/bessent-s-u-s-financial-stability-council-boosts-ai-sees-government-itself-as-top-threat",
+      "pubDate": "Thu, 10 Dec 2026 23:29:41 +0000"
     },
     {
-      "title": "UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower",
-      "link": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower",
-      "pubDate": "Thu, 10 Dec 2026 02:23:51 +0000"
+      "title": "Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap",
+      "link": "https://www.coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap",
+      "pubDate": "Thu, 10 Dec 2026 20:05:47 +0000"
     },
     {
-      "title": "Some U.S. House Democrats think there’s still a place for next version of Clarity Act",
-      "link": "https://www.coindesk.com/policy/2026/12/09/some-u-s-house-democrats-think-there-s-still-a-place-for-next-version-of-clarity-act",
-      "pubDate": "Wed, 09 Dec 2026 23:37:07 +0000"
+      "title": "Crypto has more blockchains than it can pay for. 2027 might close more of them",
+      "link": "https://www.coindesk.com/tech/2026/12/10/crypto-has-more-blockchains-than-it-can-pay-for-2027-might-close-more-of-them",
+      "pubDate": "Thu, 10 Dec 2026 19:55:57 +0000"
     },
     {
-      "title": "AI threat isn't immediate, but companies and networks should be moving to PQC compliance, CISA official says",
-      "link": "https://www.coindesk.com/policy/2026/12/09/ai-threat-isn-t-immediate-but-companies-and-networks-should-be-moving-to-pqc-compliance-cisa-official-says",
-      "pubDate": "Wed, 09 Dec 2026 22:19:59 +0000"
+      "title": "How the Trump family's crypto venture became lender, borrower and depositor all at once",
+      "link": "https://www.coindesk.com/business/2026/12/10/how-the-trump-family-s-crypto-venture-became-lender-borrower-and-depositor-all-at-once",
+      "pubDate": "Thu, 10 Dec 2026 18:01:59 +0000"
     },
     {
-      "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
-      "link": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected",
-      "pubDate": "Wed, 09 Dec 2026 18:59:39 +0000"
+      "title": "Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit",
+      "link": "https://www.coindesk.com/markets/2026/11/25/bitcoin-s-2026-treasury-bust-leaves-strategy-below-nav-and-rivals-heading-for-the-exit",
+      "pubDate": "Thu, 10 Dec 2026 17:02:39 +0000"
     },
     {
-      "title": "Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect",
-      "link": "https://www.coindesk.com/tech/2026/12/09/bitcoin-and-ethereum-s-quantum-race-will-heat-up-in-2027-here-s-what-insiders-expect",
-      "pubDate": "Wed, 09 Dec 2026 18:35:33 +0000"
+      "title": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins",
+      "link": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
+      "pubDate": "Thu, 10 Dec 2026 16:25:10 +0000"
     },
     {
-      "title": "Crypto exchanges want to replace your bank. They’re building competing ‘super apps’ in 2027",
-      "link": "https://www.coindesk.com/business/2026/12/09/crypto-exchanges-want-to-replace-your-bank-they-re-building-competing-super-apps-in-2027",
-      "pubDate": "Wed, 09 Dec 2026 17:40:23 +0000"
+      "title": "Crypto for Advisors: Crypto learned the wrong lesson from one of its worst crashes",
+      "link": "https://www.coindesk.com/coindesk-indices/2026/12/10/crypto-for-advisors",
+      "pubDate": "Thu, 10 Dec 2026 16:12:47 +0000"
     },
     {
-      "title": "Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board",
-      "link": "https://www.coindesk.com/business/2026/12/09/solana-aims-to-get-ahead-of-quantum-threats-with-mastercard-stripe-coinbase-on-board",
-      "pubDate": "Wed, 09 Dec 2026 17:23:14 +0000"
+      "title": "NYSE picks Clear Street to handle tokenized stock trades in race with Nasdaq",
+      "link": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq",
+      "pubDate": "Thu, 10 Dec 2026 15:20:32 +0000"
     },
     {
-      "title": "Stablecoins had a rough 2026. Wall Street and AI agents could drive their next wave of growth",
-      "link": "https://www.coindesk.com/business/2026/12/09/stablecoins-had-a-rough-2026-wall-street-and-ai-agents-could-drive-their-next-wave-of-growth",
-      "pubDate": "Wed, 09 Dec 2026 17:14:15 +0000"
+      "title": "Selling everything is not a security plan",
+      "link": "https://www.coindesk.com/opinion/2026/12/10/selling-everything-is-not-a-security-plan",
+      "pubDate": "Thu, 10 Dec 2026 15:13:14 +0000"
     }
   ]
 }
