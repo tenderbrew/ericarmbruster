@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-12-11T23:18:39.083Z",
+  "fetchedAt": "2026-12-12T14:42:52.586Z",
   "price": {
-    "usd": 46782,
-    "time": 1797030608
+    "usd": 48064,
+    "time": 1797086107
   },
   "moves": {
-    "d1": -0.25061260316410205,
-    "d7": 3.123345079383455,
-    "d30": -36.75919666820846
+    "d1": 2.3789764612205833,
+    "d7": 11.666672422882796,
+    "d30": -32.65704722144669
   },
   "history90d": [
-    {
-      "date": "2026-09-13",
-      "close": 77261.62722069985
-    },
     {
       "date": "2026-09-14",
       "close": 76819.04496746542
@@ -371,61 +367,75 @@
       "close": 46899.53614841343
     },
     {
-      "date": "2026-12-11",
-      "close": 46837.68967330649
+      "date": "2026-12-12",
+      "close": 46947.138622943574
+    },
+    {
+      "date": "2026-12-12",
+      "close": 48124.755063695855
     }
   ],
   "blocks": [
     {
-      "height": 979731,
-      "id": "000000000000000000016369adcafa064c0dc61f234896d5f0c4edf88a3f17f7",
-      "timestamp": 1797030497,
-      "txCount": 2228
+      "height": 979831,
+      "id": "0000000000000000000035f8c2b12f4b4b2000d824c61da276d0de6647cf03d1",
+      "timestamp": 1797086379,
+      "txCount": 5843
     },
     {
-      "height": 979730,
-      "id": "00000000000000000000c7344061b0aa16b212e9ce60e1abda327bc4f90f2382",
-      "timestamp": 1797030267,
-      "txCount": 2664
+      "height": 979830,
+      "id": "000000000000000000009bd27beba23eff843cc4e4d7252ae2261cd27720e27a",
+      "timestamp": 1797086074,
+      "txCount": 5611
     },
     {
-      "height": 979729,
-      "id": "00000000000000000000a6d62afbb9e7de8b3cc52b6091e5fbc1c9204a58565b",
-      "timestamp": 1797030212,
-      "txCount": 3977
+      "height": 979829,
+      "id": "00000000000000000000a11e1e797535b6f195e7011a533108837374a36ef430",
+      "timestamp": 1797085619,
+      "txCount": 7302
     },
     {
-      "height": 979728,
-      "id": "00000000000000000001d7ca6938a0272021a9b7c29ea54741800004dac19e0d",
-      "timestamp": 1797030195,
-      "txCount": 3672
+      "height": 979828,
+      "id": "0000000000000000000035985f84acdb9c9a591e314fb2badf6d618e9cb42ab6",
+      "timestamp": 1797085522,
+      "txCount": 5127
     },
     {
-      "height": 979727,
-      "id": "00000000000000000000e724c0ac8b5c853987e8e6e90d7d0f9f3ac071456c65",
-      "timestamp": 1797028255,
-      "txCount": 3916
+      "height": 979827,
+      "id": "000000000000000000006ff75f4be3a7e45b9766f247fb5e8013588fb226e47b",
+      "timestamp": 1797084796,
+      "txCount": 5217
     },
     {
-      "height": 979726,
-      "id": "00000000000000000000f606c06f121b5e897f31b9525d7f0d91bb28dc557cab",
-      "timestamp": 1797027617,
-      "txCount": 3103
+      "height": 979826,
+      "id": "00000000000000000000796ffbbffc2faa502f2862d37844d046822dce1bb93b",
+      "timestamp": 1797084451,
+      "txCount": 7556
     },
     {
-      "height": 979725,
-      "id": "00000000000000000001a751faa90b9ac64fb8aec2db8ec417c980263ab155ca",
-      "timestamp": 1797027114,
-      "txCount": 2994
+      "height": 979825,
+      "id": "000000000000000000001bcda51aa3c207eafc7d712237a3b610e0dc7a036bc5",
+      "timestamp": 1797084361,
+      "txCount": 7107
     },
     {
-      "height": 979724,
-      "id": "00000000000000000001ccf8a4dd7e1b6a1a9159565e22ce1d874c68e3af94ad",
-      "timestamp": 1797026574,
-      "txCount": 3358
+      "height": 979824,
+      "id": "000000000000000000006799eb37eb8b963b2c2db818b9aa76d17791364b24cf",
+      "timestamp": 1797083984,
+      "txCount": 5478
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+      "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+      "pubDate": "Sat, 12 Dec 2026 13:38:00 +0000"
+    },
+    {
+      "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
+      "link": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+      "pubDate": "Fri, 11 Dec 2026 23:38:01 +0000"
+    },
     {
       "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
       "link": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
@@ -475,16 +485,6 @@
       "title": "No one is immune: New Zealand central bank pulls website offline, citing vulnerabilities",
       "link": "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
       "pubDate": "Fri, 11 Dec 2026 06:42:11 +0000"
-    },
-    {
-      "title": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches",
-      "link": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches",
-      "pubDate": "Fri, 11 Dec 2026 06:06:46 +0000"
-    },
-    {
-      "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
-      "link": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
-      "pubDate": "Fri, 11 Dec 2026 05:50:37 +0000"
     }
   ]
 }
