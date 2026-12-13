@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-12-12T14:42:52.586Z",
+  "fetchedAt": "2026-12-13T05:55:49.450Z",
   "price": {
-    "usd": 48064,
-    "time": 1797086107
+    "usd": 48504,
+    "time": 1797141009
   },
   "moves": {
-    "d1": 2.3789764612205833,
-    "d7": 11.666672422882796,
-    "d30": -32.65704722144669
+    "d1": 1.8695085155788993,
+    "d7": 4.526690311539339,
+    "d30": -28.998145919060647
   },
   "history90d": [
-    {
-      "date": "2026-09-14",
-      "close": 76819.04496746542
-    },
     {
       "date": "2026-09-15",
       "close": 78173.35158344489
@@ -371,61 +367,90 @@
       "close": 46947.138622943574
     },
     {
-      "date": "2026-12-12",
-      "close": 48124.755063695855
+      "date": "2026-12-13",
+      "close": 47613.85492753436
+    },
+    {
+      "date": "2026-12-13",
+      "close": 48471.34974302762
     }
   ],
   "blocks": [
     {
-      "height": 979831,
-      "id": "0000000000000000000035f8c2b12f4b4b2000d824c61da276d0de6647cf03d1",
-      "timestamp": 1797086379,
-      "txCount": 5843
+      "height": 979928,
+      "id": "00000000000000000001d94ef0897bf53c13059d0091da6c6d13b8c5f3fb08af",
+      "timestamp": 1797141267,
+      "txCount": 6977
     },
     {
-      "height": 979830,
-      "id": "000000000000000000009bd27beba23eff843cc4e4d7252ae2261cd27720e27a",
-      "timestamp": 1797086074,
-      "txCount": 5611
+      "height": 979927,
+      "id": "000000000000000000002391693dead6cea501852999cecb3982585058e64cee",
+      "timestamp": 1797140486,
+      "txCount": 5310
     },
     {
-      "height": 979829,
-      "id": "00000000000000000000a11e1e797535b6f195e7011a533108837374a36ef430",
-      "timestamp": 1797085619,
-      "txCount": 7302
+      "height": 979926,
+      "id": "0000000000000000000210a5f0df615314155c372df8a7eee7c36398cc1b19e2",
+      "timestamp": 1797140351,
+      "txCount": 7526
     },
     {
-      "height": 979828,
-      "id": "0000000000000000000035985f84acdb9c9a591e314fb2badf6d618e9cb42ab6",
-      "timestamp": 1797085522,
-      "txCount": 5127
+      "height": 979925,
+      "id": "0000000000000000000194d16ab586acdeabfb603fd866ecbe2cf35215a087c9",
+      "timestamp": 1797140288,
+      "txCount": 9401
     },
     {
-      "height": 979827,
-      "id": "000000000000000000006ff75f4be3a7e45b9766f247fb5e8013588fb226e47b",
-      "timestamp": 1797084796,
-      "txCount": 5217
+      "height": 979924,
+      "id": "000000000000000000010a2d43f48b391c67023d129b4ed7b028effa71e24ba1",
+      "timestamp": 1797140120,
+      "txCount": 5302
     },
     {
-      "height": 979826,
-      "id": "00000000000000000000796ffbbffc2faa502f2862d37844d046822dce1bb93b",
-      "timestamp": 1797084451,
-      "txCount": 7556
+      "height": 979923,
+      "id": "0000000000000000000021d8dfa5d6f6eba94baa62125d19b5e8d8f1c1e96ad7",
+      "timestamp": 1797139818,
+      "txCount": 2119
     },
     {
-      "height": 979825,
-      "id": "000000000000000000001bcda51aa3c207eafc7d712237a3b610e0dc7a036bc5",
-      "timestamp": 1797084361,
-      "txCount": 7107
+      "height": 979922,
+      "id": "00000000000000000000378244f078cf5bfd14ed0f8c47c6ef5db2e0924637f7",
+      "timestamp": 1797138737,
+      "txCount": 6858
     },
     {
-      "height": 979824,
-      "id": "000000000000000000006799eb37eb8b963b2c2db818b9aa76d17791364b24cf",
-      "timestamp": 1797083984,
-      "txCount": 5478
+      "height": 979921,
+      "id": "00000000000000000000104bb79ed21f48c62d129d4f26a92ab10673a4656d01",
+      "timestamp": 1797138723,
+      "txCount": 3501
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+      "link": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+      "pubDate": "Sat, 12 Dec 2026 18:55:27 +0000"
+    },
+    {
+      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+      "link": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+      "pubDate": "Sat, 12 Dec 2026 17:43:48 +0000"
+    },
+    {
+      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+      "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+      "pubDate": "Sat, 12 Dec 2026 17:16:39 +0000"
+    },
+    {
+      "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+      "link": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+      "pubDate": "Sat, 12 Dec 2026 16:55:48 +0000"
+    },
+    {
+      "title": "A 'Darwinian market' is coming, and Fed is the reason",
+      "link": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+      "pubDate": "Sat, 12 Dec 2026 15:00:00 +0000"
+    },
     {
       "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
       "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
@@ -460,31 +485,6 @@
       "title": "Reports of bitcoin's death have always been greatly exaggerated",
       "link": "https://www.coindesk.com/opinion/2026/12/11/reports-of-bitcoin-s-death-have-always-been-greatly-exaggerated",
       "pubDate": "Fri, 11 Dec 2026 14:45:41 +0000"
-    },
-    {
-      "title": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse",
-      "pubDate": "Fri, 11 Dec 2026 12:15:38 +0000"
-    },
-    {
-      "title": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
-      "link": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
-      "pubDate": "Fri, 11 Dec 2026 11:02:33 +0000"
-    },
-    {
-      "title": "Live updates: Bitcoin remains under pressure as interest rate and cryptography fears grow",
-      "link": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
-      "pubDate": "Fri, 11 Dec 2026 10:27:34 +0000"
-    },
-    {
-      "title": "Zcash’s quantum-resistant payment upgrade goes live on official testnet",
-      "link": "https://www.coindesk.com/tech/2026/12/11/zcash-s-quantum-resistant-payment-upgrade-goes-live-on-official-testnet",
-      "pubDate": "Fri, 11 Dec 2026 06:52:49 +0000"
-    },
-    {
-      "title": "No one is immune: New Zealand central bank pulls website offline, citing vulnerabilities",
-      "link": "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
-      "pubDate": "Fri, 11 Dec 2026 06:42:11 +0000"
     }
   ]
 }
