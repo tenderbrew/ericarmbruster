@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-12-13T21:22:23.573Z",
+  "fetchedAt": "2026-12-14T13:55:27.275Z",
   "price": {
-    "usd": 47938,
-    "time": 1797196808
+    "usd": 46962,
+    "time": 1797256207
   },
   "moves": {
-    "d1": 0.6807788887477573,
-    "d7": 3.3069536564937607,
-    "d30": -29.826676543541343
+    "d1": -1.2928117311500564,
+    "d7": -0.9617496044709739,
+    "d30": -26.759471537880863
   },
   "history90d": [
-    {
-      "date": "2026-09-15",
-      "close": 78173.35158344489
-    },
     {
       "date": "2026-09-16",
       "close": 75590.24471973324
@@ -371,61 +367,110 @@
       "close": 47613.85492753436
     },
     {
-      "date": "2026-12-13",
-      "close": 47947.90490839782
+      "date": "2026-12-14",
+      "close": 47577.08209871103
+    },
+    {
+      "date": "2026-12-14",
+      "close": 47028.93497564169
     }
   ],
   "blocks": [
     {
-      "height": 980034,
-      "id": "0000000000000000000196ad7cbbcef41d20ef66bd4987d883856a10e7480502",
-      "timestamp": 1797196392,
-      "txCount": 9507
+      "height": 980144,
+      "id": "00000000000000000000130705303753ead36adf66fec3a4c191173704fc0c93",
+      "timestamp": 1797256337,
+      "txCount": 5982
     },
     {
-      "height": 980033,
-      "id": "0000000000000000000131b565627ca6529e2167f0e3a0eaee65e3d561f946f5",
-      "timestamp": 1797196283,
-      "txCount": 7650
+      "height": 980143,
+      "id": "0000000000000000000068bc3c5e09f9e1ec4f540981516480417f93cba8e7cf",
+      "timestamp": 1797255935,
+      "txCount": 7700
     },
     {
-      "height": 980032,
-      "id": "00000000000000000001ff143102d2a902de4e2cdb7259d467b7a51ae44b443d",
-      "timestamp": 1797196247,
-      "txCount": 1989
+      "height": 980142,
+      "id": "00000000000000000001080aae5605af1fb5895a945bc436f0726da6023e2786",
+      "timestamp": 1797255653,
+      "txCount": 6089
     },
     {
-      "height": 980031,
-      "id": "000000000000000000001ada00143c4e427f998137fa0e15980aac21265b2ad1",
-      "timestamp": 1797195531,
-      "txCount": 5576
+      "height": 980141,
+      "id": "00000000000000000001dce0db0bdfea68e915912c571fc3c0e2c8f928c54071",
+      "timestamp": 1797255620,
+      "txCount": 5614
     },
     {
-      "height": 980030,
-      "id": "0000000000000000000186f1934d7fe5aa5e6b7c0a1e20b253b6fa9f97bd3f7a",
-      "timestamp": 1797194990,
-      "txCount": 4903
+      "height": 980140,
+      "id": "000000000000000000001022e77d5fca2ebdd05eff4958dcbe3794e319b27cee",
+      "timestamp": 1797255122,
+      "txCount": 6993
     },
     {
-      "height": 980029,
-      "id": "00000000000000000001e83f14497f8499897704f6d513aac7b4eb2ec162f87c",
-      "timestamp": 1797194505,
-      "txCount": 3506
+      "height": 980139,
+      "id": "000000000000000000019079980eed7541f97cd6d822539edf1b2a018e1fcdb1",
+      "timestamp": 1797255424,
+      "txCount": 5796
     },
     {
-      "height": 980028,
-      "id": "0000000000000000000027feb50e954b7a8e024a4287e8c1cea218d6242c5d8a",
-      "timestamp": 1797193862,
-      "txCount": 4828
+      "height": 980138,
+      "id": "00000000000000000001be0a141523efb031781457289e173777e9eb7a452385",
+      "timestamp": 1797254811,
+      "txCount": 5146
     },
     {
-      "height": 980027,
-      "id": "00000000000000000001fe49e6c584d8a1cb045208d5552777410cd433e6d0dc",
-      "timestamp": 1797193490,
-      "txCount": 4846
+      "height": 980137,
+      "id": "000000000000000000006fe8d6f66e911ebee1ac451ebd6b3bc39c8763886276",
+      "timestamp": 1797254282,
+      "txCount": 3159
     }
   ],
   "news": [
+    {
+      "title": "The bond market is trying to tell us something. Risk assets may not like it",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
+      "pubDate": "Mon, 14 Dec 2026 12:15:00 +0000"
+    },
+    {
+      "title": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
+      "link": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
+      "pubDate": "Mon, 14 Dec 2026 12:14:44 +0000"
+    },
+    {
+      "title": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
+      "link": "https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports",
+      "pubDate": "Mon, 14 Dec 2026 10:54:44 +0000"
+    },
+    {
+      "title": "Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead",
+      "link": "https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead",
+      "pubDate": "Mon, 14 Dec 2026 10:16:02 +0000"
+    },
+    {
+      "title": "Live updates: Bitcoin back on defense after snapping 9-week losing streak",
+      "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
+      "pubDate": "Mon, 14 Dec 2026 10:09:04 +0000"
+    },
+    {
+      "title": "AI chip-backed debt climbs to $232 billion as tech stocks tumble",
+      "link": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble",
+      "pubDate": "Mon, 14 Dec 2026 09:14:58 +0000"
+    },
+    {
+      "title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
+      "link": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees",
+      "pubDate": "Mon, 14 Dec 2026 07:54:15 +0000"
+    },
+    {
+      "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
+      "link": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
+      "pubDate": "Mon, 14 Dec 2026 06:29:54 +0000"
+    },
+    {
+      "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
+      "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
+      "pubDate": "Mon, 14 Dec 2026 05:16:13 +0000"
+    },
     {
       "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
       "link": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
@@ -440,51 +485,6 @@
       "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
       "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
       "pubDate": "Sun, 13 Dec 2026 17:32:11 +0000"
-    },
-    {
-      "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
-      "link": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
-      "pubDate": "Sun, 13 Dec 2026 15:31:17 +0000"
-    },
-    {
-      "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
-      "link": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
-      "pubDate": "Sun, 13 Dec 2026 15:29:42 +0000"
-    },
-    {
-      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
-      "link": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
-      "pubDate": "Sat, 12 Dec 2026 18:55:27 +0000"
-    },
-    {
-      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-      "link": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
-      "pubDate": "Sat, 12 Dec 2026 17:43:48 +0000"
-    },
-    {
-      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
-      "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
-      "pubDate": "Sat, 12 Dec 2026 17:16:39 +0000"
-    },
-    {
-      "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
-      "link": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
-      "pubDate": "Sat, 12 Dec 2026 16:55:48 +0000"
-    },
-    {
-      "title": "A 'Darwinian market' is coming, and Fed is the reason",
-      "link": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
-      "pubDate": "Sat, 12 Dec 2026 15:00:00 +0000"
-    },
-    {
-      "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-      "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
-      "pubDate": "Sat, 12 Dec 2026 13:38:00 +0000"
-    },
-    {
-      "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
-      "link": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
-      "pubDate": "Fri, 11 Dec 2026 23:38:01 +0000"
     }
   ]
 }
