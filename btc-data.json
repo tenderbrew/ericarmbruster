@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-12-15T11:58:27.110Z",
+  "fetchedAt": "2026-12-16T05:53:05.847Z",
   "price": {
-    "usd": 45335,
-    "time": 1797335708
+    "usd": 44905,
+    "time": 1797399911
   },
   "moves": {
-    "d1": -0.8210349352632207,
-    "d7": -4.154893752441168,
-    "d30": -30.5798868014846
+    "d1": 1.4750633967028914,
+    "d7": -10.947227287065997,
+    "d30": -30.745842067047647
   },
   "history90d": [
-    {
-      "date": "2026-09-17",
-      "close": 76146.81236783884
-    },
     {
       "date": "2026-09-18",
       "close": 76371.3617203135
@@ -371,63 +367,112 @@
       "close": 45710.29751158285
     },
     {
-      "date": "2026-12-15",
-      "close": 45303.36288315413
+      "date": "2026-12-16",
+      "close": 44252.251239745514
+    },
+    {
+      "date": "2026-12-16",
+      "close": 44789.02166024799
     }
   ],
   "blocks": [
     {
-      "height": 980272,
-      "id": "00000000000000000001c8601b8da9c12d82b7b6b7cbfe45dafb951a02308f1e",
-      "timestamp": 1797335824,
-      "txCount": 3807
+      "height": 980371,
+      "id": "000000000000000000011b6508a8d0bab38a4b0146bc855808b36349df3a6d00",
+      "timestamp": 1797399354,
+      "txCount": 2634
     },
     {
-      "height": 980271,
-      "id": "00000000000000000001e4181b85e0821e0b3691151c03389d26b898511f97d8",
-      "timestamp": 1797333955,
-      "txCount": 3161
+      "height": 980370,
+      "id": "000000000000000000006f92d92a7e0a14c4d6fa646655cb9f3ba3e66ddf61d6",
+      "timestamp": 1797396833,
+      "txCount": 7880
     },
     {
-      "height": 980270,
-      "id": "00000000000000000001418ea51daae25bae8e25f8c5d064f4b827870483325d",
-      "timestamp": 1797332963,
-      "txCount": 3452
+      "height": 980369,
+      "id": "00000000000000000001420a1193b32507f0b0a5de1da375e304a26393f67131",
+      "timestamp": 1797396767,
+      "txCount": 2850
     },
     {
-      "height": 980269,
-      "id": "00000000000000000001f08b66cacb11658c5657ba15daa284a7121529dc32f3",
-      "timestamp": 1797330860,
-      "txCount": 4581
+      "height": 980368,
+      "id": "00000000000000000001d7ef22afaf5c37865431aa40c2fbfcbf4a16c4540a95",
+      "timestamp": 1797396107,
+      "txCount": 6961
     },
     {
-      "height": 980268,
-      "id": "000000000000000000011d3dcd39eaf1d894efcb83516d03919d67e3e5fe4854",
-      "timestamp": 1797330394,
-      "txCount": 4181
+      "height": 980367,
+      "id": "00000000000000000001a9428fd62e0f68777a529bda9111194375fa838c6740",
+      "timestamp": 1797396244,
+      "txCount": 3377
     },
     {
-      "height": 980267,
-      "id": "00000000000000000001a1c19966eeceb62bf80c9de4aa0ef7d5d4ad9adfca1d",
-      "timestamp": 1797329636,
-      "txCount": 3504
+      "height": 980366,
+      "id": "00000000000000000000e41100505b9884f1e5d7c12dea96692e96aea98de7be",
+      "timestamp": 1797395127,
+      "txCount": 6030
     },
     {
-      "height": 980266,
-      "id": "0000000000000000000108909d05522133440176f07ab6f6698c04f4fea68223",
-      "timestamp": 1797328029,
-      "txCount": 5500
+      "height": 980365,
+      "id": "0000000000000000000191e16f4975aa8054a835faaeda7bcc0c1b23470533d5",
+      "timestamp": 1797395030,
+      "txCount": 2245
     },
     {
-      "height": 980265,
-      "id": "000000000000000000012c0b0fa0358b47e4228de8f06213bb4e297c587384e7",
-      "timestamp": 1797327715,
-      "txCount": 5272
+      "height": 980364,
+      "id": "000000000000000000019300477a3a0f7457eecee0811305bddf138fc4669b4e",
+      "timestamp": 1797394116,
+      "txCount": 7585
     }
   ],
   "news": [
     {
-      "title": "Live news: bitcoin rebounds to $45,000 as dollar eyes eighth weekly gain",
+      "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
+      "link": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks",
+      "pubDate": "Wed, 16 Dec 2026 03:20:01 +0000"
+    },
+    {
+      "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
+      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
+      "pubDate": "Tue, 15 Dec 2026 21:19:08 +0000"
+    },
+    {
+      "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
+      "link": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
+      "pubDate": "Tue, 15 Dec 2026 17:43:48 +0000"
+    },
+    {
+      "title": "U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty",
+      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty",
+      "pubDate": "Tue, 15 Dec 2026 17:35:46 +0000"
+    },
+    {
+      "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
+      "link": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
+      "pubDate": "Tue, 15 Dec 2026 17:03:53 +0000"
+    },
+    {
+      "title": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'",
+      "link": "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc",
+      "pubDate": "Tue, 15 Dec 2026 14:55:50 +0000"
+    },
+    {
+      "title": "Treasury's financial surveillance dragnet just hit a wall",
+      "link": "https://www.coindesk.com/opinion/2026/12/15/treasury-s-financial-surveillance-dragnet-just-hit-a-wall",
+      "pubDate": "Tue, 15 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "title": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections",
+      "link": "https://www.coindesk.com/business/2026/12/15/kraken-pulls-backing-from-usd345-million-spac-that-relied-on-its-crypto-industry-connections",
+      "pubDate": "Tue, 15 Dec 2026 13:03:45 +0000"
+    },
+    {
+      "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier",
+      "pubDate": "Tue, 15 Dec 2026 12:15:00 +0000"
+    },
+    {
+      "title": "Live updates: Bitcoin stays under pressure as risk assets continue to sell off",
       "link": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
       "pubDate": "Tue, 15 Dec 2026 10:46:49 +0000"
     },
@@ -440,51 +485,6 @@
       "title": "Quantum computers are prone to errors. Researchers may have a way to fix that.",
       "link": "https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that",
       "pubDate": "Tue, 15 Dec 2026 07:53:16 +0000"
-    },
-    {
-      "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
-      "link": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
-      "pubDate": "Tue, 15 Dec 2026 04:42:43 +0000"
-    },
-    {
-      "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
-      "link": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
-      "pubDate": "Mon, 14 Dec 2026 23:13:16 +0000"
-    },
-    {
-      "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
-      "link": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
-      "pubDate": "Mon, 14 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "title": "Massachusetts' top court re-opens door for state to halt Kalshi sports betting",
-      "link": "https://www.coindesk.com/policy/2026/12/14/massachusetts-top-court-re-opens-door-for-state-to-halt-kalshi-sports-betting",
-      "pubDate": "Mon, 14 Dec 2026 16:45:07 +0000"
-    },
-    {
-      "title": "In the age of AI, cryptography cannot stand still",
-      "link": "https://www.coindesk.com/opinion/2026/12/14/in-the-age-of-ai-cryptography-cannot-stand-still",
-      "pubDate": "Mon, 14 Dec 2026 16:33:08 +0000"
-    },
-    {
-      "title": "Bitcoin has bounced from its lows, but history suggests the recovery could take months",
-      "link": "https://www.coindesk.com/markets/2026/12/10/bitcoin-has-bounced-from-its-lows-but-history-suggests-the-recovery-could-take-months",
-      "pubDate": "Mon, 14 Dec 2026 15:09:46 +0000"
-    },
-    {
-      "title": "Crypto’s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says",
-      "link": "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says",
-      "pubDate": "Mon, 14 Dec 2026 14:00:00 +0000"
-    },
-    {
-      "title": "The bond market is trying to tell us something. Risk assets may not like it",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
-      "pubDate": "Mon, 14 Dec 2026 12:15:00 +0000"
-    },
-    {
-      "title": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
-      "link": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
-      "pubDate": "Mon, 14 Dec 2026 12:14:44 +0000"
     }
   ]
 }
