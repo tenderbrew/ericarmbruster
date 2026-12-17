@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-17T05:42:39.868Z",
+  "fetchedAt": "2026-12-17T12:53:24.568Z",
   "price": {
-    "usd": 45030,
-    "time": 1797485711
+    "usd": 45611,
+    "time": 1797511810
   },
   "moves": {
-    "d1": 2.346193124876561,
-    "d7": -3.9862572254388273,
-    "d30": -30.60501242880832
+    "d1": 3.6667158476292316,
+    "d7": -2.747439003097729,
+    "d30": -29.709642946710556
   },
   "history90d": [
     {
@@ -372,60 +372,75 @@
     },
     {
       "date": "2026-12-17",
-      "close": 45042.82475206849
+      "close": 45660.8072078067
     }
   ],
   "blocks": [
     {
-      "height": 980519,
-      "id": "000000000000000000004bd613d77291641361542468cc12ee1cbca186b73787",
-      "timestamp": 1797485673,
-      "txCount": 5931
+      "height": 980543,
+      "id": "00000000000000000001b58bf27a20d697c88d09b8aa57b1281811e0cdcfd551",
+      "timestamp": 1797511897,
+      "txCount": 3216
     },
     {
-      "height": 980518,
-      "id": "000000000000000000018b852851974e4fffb90386fc56514c8d06342be6d0a5",
-      "timestamp": 1797485310,
-      "txCount": 3705
+      "height": 980542,
+      "id": "0000000000000000000085573e7836538beeab714c839d8ed3c8fe2aacbd4a37",
+      "timestamp": 1797511696,
+      "txCount": 4021
     },
     {
-      "height": 980517,
-      "id": "00000000000000000000cd69cb589e4b32bf14a08330f62b6e8b213018847773",
-      "timestamp": 1797484463,
-      "txCount": 2624
+      "height": 980541,
+      "id": "00000000000000000001362e62b443fcf2bf87879943dd0c0cd3fe1f7d4f3ab5",
+      "timestamp": 1797509800,
+      "txCount": 3451
     },
     {
-      "height": 980516,
-      "id": "00000000000000000000d867a2d510aa65ea54fe6b698438e01a84fb77e72446",
-      "timestamp": 1797483544,
-      "txCount": 2107
+      "height": 980540,
+      "id": "000000000000000000003dccc91cd642165970ee3cd39e5fb9a8b54a14cef668",
+      "timestamp": 1797507173,
+      "txCount": 3731
     },
     {
-      "height": 980515,
-      "id": "00000000000000000001f8f96650e4a75c3bfd39e2a0d0866726467270f6c628",
-      "timestamp": 1797482140,
-      "txCount": 4045
+      "height": 980539,
+      "id": "00000000000000000001c722dfb5b1f20161d17fd857964114ad883cc883e760",
+      "timestamp": 1797507345,
+      "txCount": 3584
     },
     {
-      "height": 980514,
-      "id": "00000000000000000001b486f682f3d3b319cb66cf58a2809d652b28f181b6fa",
-      "timestamp": 1797481733,
-      "txCount": 2515
+      "height": 980538,
+      "id": "000000000000000000001e0a5abd559dee9339fb073aeb024237cca69bc5b7a1",
+      "timestamp": 1797502259,
+      "txCount": 3961
     },
     {
-      "height": 980513,
-      "id": "000000000000000000008782404ac96096a71f2d68725ebe94240315f91c30c7",
-      "timestamp": 1797480319,
-      "txCount": 3800
+      "height": 980537,
+      "id": "00000000000000000001e28b06e630a0e77c88c9245a60617288463151362bbc",
+      "timestamp": 1797502231,
+      "txCount": 3455
     },
     {
-      "height": 980512,
-      "id": "0000000000000000000049f55bf45501317d347dc0f546d38d378a34cf432e97",
-      "timestamp": 1797480066,
-      "txCount": 2270
+      "height": 980536,
+      "id": "00000000000000000001521f4c84361a2fec0ec8897bcd8ccb38286e6c5c9e35",
+      "timestamp": 1797500856,
+      "txCount": 2570
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin's scariest signal is here and it has a bullish history",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
+      "pubDate": "Thu, 17 Dec 2026 12:22:17 +0000"
+    },
+    {
+      "title": "Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally",
+      "link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+      "pubDate": "Thu, 17 Dec 2026 11:06:15 +0000"
+    },
+    {
+      "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
+      "link": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
+      "pubDate": "Thu, 17 Dec 2026 09:38:54 +0000"
+    },
     {
       "title": "Major privacy coin debuts quantum defenses on its mainnet",
       "link": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
@@ -470,21 +485,6 @@
       "title": "Turkey makes first known arrests over promotion of crypto prediction markets",
       "link": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
       "pubDate": "Wed, 16 Dec 2026 13:13:29 +0000"
-    },
-    {
-      "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
-      "link": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
-      "pubDate": "Wed, 16 Dec 2026 13:00:00 +0000"
-    },
-    {
-      "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
-      "pubDate": "Wed, 16 Dec 2026 12:21:44 +0000"
-    },
-    {
-      "title": "Live updates: Bitcoin recovers from worst levels as stocks post big gains",
-      "link": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
-      "pubDate": "Wed, 16 Dec 2026 12:01:03 +0000"
     }
   ]
 }
