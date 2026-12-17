@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-17T12:53:24.568Z",
+  "fetchedAt": "2026-12-17T19:41:44.228Z",
   "price": {
-    "usd": 45611,
-    "time": 1797511810
+    "usd": 45937,
+    "time": 1797536110
   },
   "moves": {
-    "d1": 3.6667158476292316,
-    "d7": -2.747439003097729,
-    "d30": -29.709642946710556
+    "d1": 4.407663192925915,
+    "d7": -2.052336179546599,
+    "d30": -29.2072497433304
   },
   "history90d": [
     {
@@ -372,67 +372,87 @@
     },
     {
       "date": "2026-12-17",
-      "close": 45660.8072078067
+      "close": 45897.484167091796
     }
   ],
   "blocks": [
     {
-      "height": 980543,
-      "id": "00000000000000000001b58bf27a20d697c88d09b8aa57b1281811e0cdcfd551",
-      "timestamp": 1797511897,
-      "txCount": 3216
+      "height": 980575,
+      "id": "000000000000000000002310a4a82122db275b88189fc354141ef8972e34cd7c",
+      "timestamp": 1797536121,
+      "txCount": 3861
     },
     {
-      "height": 980542,
-      "id": "0000000000000000000085573e7836538beeab714c839d8ed3c8fe2aacbd4a37",
-      "timestamp": 1797511696,
-      "txCount": 4021
+      "height": 980574,
+      "id": "000000000000000000011a2e3dc88f0ce4b018afed75410083bb392ac52b1933",
+      "timestamp": 1797535769,
+      "txCount": 3581
     },
     {
-      "height": 980541,
-      "id": "00000000000000000001362e62b443fcf2bf87879943dd0c0cd3fe1f7d4f3ab5",
-      "timestamp": 1797509800,
-      "txCount": 3451
+      "height": 980573,
+      "id": "00000000000000000001a344bb4971c2a9f301a190f30cfccf4a6d56feea91ea",
+      "timestamp": 1797532381,
+      "txCount": 4023
     },
     {
-      "height": 980540,
-      "id": "000000000000000000003dccc91cd642165970ee3cd39e5fb9a8b54a14cef668",
-      "timestamp": 1797507173,
-      "txCount": 3731
+      "height": 980572,
+      "id": "00000000000000000001bbb4a4d49d8d3230f4498902af62e152396b9ab46fcf",
+      "timestamp": 1797529638,
+      "txCount": 4105
     },
     {
-      "height": 980539,
-      "id": "00000000000000000001c722dfb5b1f20161d17fd857964114ad883cc883e760",
-      "timestamp": 1797507345,
-      "txCount": 3584
+      "height": 980571,
+      "id": "00000000000000000000fe8b1f8da30bd45eb0a61815f4f59df5498dbced97f7",
+      "timestamp": 1797528638,
+      "txCount": 3342
     },
     {
-      "height": 980538,
-      "id": "000000000000000000001e0a5abd559dee9339fb073aeb024237cca69bc5b7a1",
-      "timestamp": 1797502259,
-      "txCount": 3961
+      "height": 980570,
+      "id": "000000000000000000001a2081b7dcac7fd803024687ab599d68bae2caf4d5a2",
+      "timestamp": 1797527307,
+      "txCount": 3516
     },
     {
-      "height": 980537,
-      "id": "00000000000000000001e28b06e630a0e77c88c9245a60617288463151362bbc",
-      "timestamp": 1797502231,
-      "txCount": 3455
+      "height": 980569,
+      "id": "000000000000000000002ada05c274d7e333ec240bc739e443488e67f328983c",
+      "timestamp": 1797525788,
+      "txCount": 360
     },
     {
-      "height": 980536,
-      "id": "00000000000000000001521f4c84361a2fec0ec8897bcd8ccb38286e6c5c9e35",
-      "timestamp": 1797500856,
-      "txCount": 2570
+      "height": 980568,
+      "id": "00000000000000000001264aa39833a12d829f298cd2c8abdf3b5c82a3d132aa",
+      "timestamp": 1797525716,
+      "txCount": 1818
     }
   ],
   "news": [
+    {
+      "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
+      "link": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+      "pubDate": "Thu, 17 Dec 2026 18:00:00 +0000"
+    },
+    {
+      "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
+      "link": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
+      "pubDate": "Thu, 17 Dec 2026 16:11:38 +0000"
+    },
+    {
+      "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
+      "link": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
+      "pubDate": "Thu, 17 Dec 2026 16:09:17 +0000"
+    },
+    {
+      "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
+      "link": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
+      "pubDate": "Thu, 17 Dec 2026 13:00:00 +0000"
+    },
     {
       "title": "Bitcoin's scariest signal is here and it has a bullish history",
       "link": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
       "pubDate": "Thu, 17 Dec 2026 12:22:17 +0000"
     },
     {
-      "title": "Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally",
+      "title": "Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday",
       "link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
       "pubDate": "Thu, 17 Dec 2026 11:06:15 +0000"
     },
@@ -465,26 +485,6 @@
       "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
       "link": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto",
       "pubDate": "Wed, 16 Dec 2026 17:53:34 +0000"
-    },
-    {
-      "title": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
-      "link": "https://www.coindesk.com/markets/2026/12/16/2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation",
-      "pubDate": "Wed, 16 Dec 2026 16:01:47 +0000"
-    },
-    {
-      "title": "Crypto Long & Short:  Pre-IPO perpetuals called Anthropic’s open within 0.2%",
-      "link": "https://www.coindesk.com/coindesk-indices/2026/12/16/crypto-long-and-short-pre-ipo-perpetuals-called-anthropic-s-open-within-0-2",
-      "pubDate": "Wed, 16 Dec 2026 16:00:00 +0000"
-    },
-    {
-      "title": "Bitcoin's obituaries are back, and that's a good thing",
-      "link": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
-      "pubDate": "Wed, 16 Dec 2026 14:00:00 +0000"
-    },
-    {
-      "title": "Turkey makes first known arrests over promotion of crypto prediction markets",
-      "link": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
-      "pubDate": "Wed, 16 Dec 2026 13:13:29 +0000"
     }
   ]
 }
