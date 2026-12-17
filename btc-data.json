@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-12-16T23:58:35.090Z",
+  "fetchedAt": "2026-12-17T05:42:39.868Z",
   "price": {
-    "usd": 43963,
-    "time": 1797465007
+    "usd": 45030,
+    "time": 1797485711
   },
   "moves": {
-    "d1": -0.6536418637290042,
-    "d7": -12.815342461224411,
-    "d30": -32.19862943533273
+    "d1": 2.346193124876561,
+    "d7": -3.9862572254388273,
+    "d30": -30.60501242880832
   },
   "history90d": [
-    {
-      "date": "2026-09-18",
-      "close": 76371.3617203135
-    },
     {
       "date": "2026-09-19",
       "close": 80873.58287659245
@@ -371,61 +367,70 @@
       "close": 44252.251239745514
     },
     {
-      "date": "2026-12-16",
-      "close": 43995.221710057645
+      "date": "2026-12-17",
+      "close": 43997.72832298428
+    },
+    {
+      "date": "2026-12-17",
+      "close": 45042.82475206849
     }
   ],
   "blocks": [
     {
-      "height": 980480,
-      "id": "0000000000000000000115ee33eb378c2eae5930bb45995687d9b733089fbb1b",
-      "timestamp": 1797465126,
-      "txCount": 8688
+      "height": 980519,
+      "id": "000000000000000000004bd613d77291641361542468cc12ee1cbca186b73787",
+      "timestamp": 1797485673,
+      "txCount": 5931
     },
     {
-      "height": 980479,
-      "id": "00000000000000000001f753cfe87e2db16fd1a9b914bc5cc5efd444f0b7537d",
-      "timestamp": 1797465015,
-      "txCount": 7224
+      "height": 980518,
+      "id": "000000000000000000018b852851974e4fffb90386fc56514c8d06342be6d0a5",
+      "timestamp": 1797485310,
+      "txCount": 3705
     },
     {
-      "height": 980478,
-      "id": "00000000000000000001ba604f258cd8b7fd14ef0f6b03d35eff70097b9a9934",
-      "timestamp": 1797464827,
-      "txCount": 6474
+      "height": 980517,
+      "id": "00000000000000000000cd69cb589e4b32bf14a08330f62b6e8b213018847773",
+      "timestamp": 1797484463,
+      "txCount": 2624
     },
     {
-      "height": 980477,
-      "id": "000000000000000000017c4b63bb29bb10a60fa88c8c4bbdaf729b0176be3a47",
-      "timestamp": 1797464630,
-      "txCount": 7304
+      "height": 980516,
+      "id": "00000000000000000000d867a2d510aa65ea54fe6b698438e01a84fb77e72446",
+      "timestamp": 1797483544,
+      "txCount": 2107
     },
     {
-      "height": 980476,
-      "id": "000000000000000000013b19367f876f228aa7bba04aa955ed4b7cd8e35e402f",
-      "timestamp": 1797464521,
-      "txCount": 7777
+      "height": 980515,
+      "id": "00000000000000000001f8f96650e4a75c3bfd39e2a0d0866726467270f6c628",
+      "timestamp": 1797482140,
+      "txCount": 4045
     },
     {
-      "height": 980475,
-      "id": "000000000000000000010ac7bce5aeb4b5ad00b43948cc9b3368949a65ec2305",
-      "timestamp": 1797464702,
-      "txCount": 7036
+      "height": 980514,
+      "id": "00000000000000000001b486f682f3d3b319cb66cf58a2809d652b28f181b6fa",
+      "timestamp": 1797481733,
+      "txCount": 2515
     },
     {
-      "height": 980474,
-      "id": "00000000000000000001b9e85cca3bc53b772560e92c09989d7d621683f9e2f8",
-      "timestamp": 1797464351,
-      "txCount": 3878
+      "height": 980513,
+      "id": "000000000000000000008782404ac96096a71f2d68725ebe94240315f91c30c7",
+      "timestamp": 1797480319,
+      "txCount": 3800
     },
     {
-      "height": 980473,
-      "id": "00000000000000000000d55fcbba421c255d1a8a555cef9c70097266f51295d3",
-      "timestamp": 1797463792,
-      "txCount": 7200
+      "height": 980512,
+      "id": "0000000000000000000049f55bf45501317d347dc0f546d38d378a34cf432e97",
+      "timestamp": 1797480066,
+      "txCount": 2270
     }
   ],
   "news": [
+    {
+      "title": "Major privacy coin debuts quantum defenses on its mainnet",
+      "link": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
+      "pubDate": "Thu, 17 Dec 2026 05:19:56 +0000"
+    },
     {
       "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
       "link": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
@@ -480,11 +485,6 @@
       "title": "Live updates: Bitcoin recovers from worst levels as stocks post big gains",
       "link": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
       "pubDate": "Wed, 16 Dec 2026 12:01:03 +0000"
-    },
-    {
-      "title": "China's 10-year yield hits record low, and Bank of America flags recession risk",
-      "link": "https://www.coindesk.com/markets/2026/12/16/china-s-10-year-yield-hits-record-low-and-bank-of-america-flags-recession-risk",
-      "pubDate": "Wed, 16 Dec 2026 11:05:11 +0000"
     }
   ]
 }
