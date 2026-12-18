@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-12-17T19:41:44.228Z",
+  "fetchedAt": "2026-12-18T00:28:37.204Z",
   "price": {
-    "usd": 45937,
-    "time": 1797536110
+    "usd": 45307,
+    "time": 1797553210
   },
   "moves": {
-    "d1": 4.407663192925915,
-    "d7": -2.052336179546599,
-    "d30": -29.2072497433304
+    "d1": 1.1905757155498131,
+    "d7": -3.493585916101005,
+    "d30": -28.080337139715983
   },
   "history90d": [
-    {
-      "date": "2026-09-19",
-      "close": 80873.58287659245
-    },
     {
       "date": "2026-09-20",
       "close": 81236.41383660372
@@ -371,61 +367,75 @@
       "close": 43997.72832298428
     },
     {
-      "date": "2026-12-17",
-      "close": 45897.484167091796
+      "date": "2026-12-18",
+      "close": 44773.932433549475
+    },
+    {
+      "date": "2026-12-18",
+      "close": 45191.53601620816
     }
   ],
   "blocks": [
     {
-      "height": 980575,
-      "id": "000000000000000000002310a4a82122db275b88189fc354141ef8972e34cd7c",
-      "timestamp": 1797536121,
-      "txCount": 3861
+      "height": 980607,
+      "id": "0000000000000000000034a51839bc41af0d8b26ce456e4533c2a39e9b6a8dee",
+      "timestamp": 1797551693,
+      "txCount": 499
     },
     {
-      "height": 980574,
-      "id": "000000000000000000011a2e3dc88f0ce4b018afed75410083bb392ac52b1933",
-      "timestamp": 1797535769,
-      "txCount": 3581
+      "height": 980606,
+      "id": "00000000000000000001ff1c1c3ed51c8a35e50ee2e1aa92a722a0397c127834",
+      "timestamp": 1797551665,
+      "txCount": 969
     },
     {
-      "height": 980573,
-      "id": "00000000000000000001a344bb4971c2a9f301a190f30cfccf4a6d56feea91ea",
-      "timestamp": 1797532381,
-      "txCount": 4023
+      "height": 980605,
+      "id": "0000000000000000000101e1e029a5c5090b22c45469f6e53d8527076f5e1079",
+      "timestamp": 1797551475,
+      "txCount": 796
     },
     {
-      "height": 980572,
-      "id": "00000000000000000001bbb4a4d49d8d3230f4498902af62e152396b9ab46fcf",
-      "timestamp": 1797529638,
-      "txCount": 4105
+      "height": 980604,
+      "id": "000000000000000000007c9f7815a9b54624b83fb7538120e417cde605124a1a",
+      "timestamp": 1797551421,
+      "txCount": 1717
     },
     {
-      "height": 980571,
-      "id": "00000000000000000000fe8b1f8da30bd45eb0a61815f4f59df5498dbced97f7",
-      "timestamp": 1797528638,
-      "txCount": 3342
+      "height": 980603,
+      "id": "000000000000000000008b78f9fd5f1ddf7e02be4bdd30f0e06fbd87ae6ac2cb",
+      "timestamp": 1797551192,
+      "txCount": 1731
     },
     {
-      "height": 980570,
-      "id": "000000000000000000001a2081b7dcac7fd803024687ab599d68bae2caf4d5a2",
-      "timestamp": 1797527307,
-      "txCount": 3516
+      "height": 980602,
+      "id": "0000000000000000000010d77c882bfa85250ede29897762dd7422e4d56b63e1",
+      "timestamp": 1797550305,
+      "txCount": 1735
     },
     {
-      "height": 980569,
-      "id": "000000000000000000002ada05c274d7e333ec240bc739e443488e67f328983c",
-      "timestamp": 1797525788,
-      "txCount": 360
+      "height": 980601,
+      "id": "000000000000000000011a0e6d5e0edafa4b3af47adb61b0c35c9aa11fbad423",
+      "timestamp": 1797550297,
+      "txCount": 1322
     },
     {
-      "height": 980568,
-      "id": "00000000000000000001264aa39833a12d829f298cd2c8abdf3b5c82a3d132aa",
-      "timestamp": 1797525716,
-      "txCount": 1818
+      "height": 980600,
+      "id": "000000000000000000002142c61c1a8d5516512b74691f6f9c077259eee90172",
+      "timestamp": 1797549774,
+      "txCount": 2246
     }
   ],
   "news": [
+    {
+      "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+      "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+      "pubDate": "Thu, 17 Dec 2026 21:47:02 +0000"
+    },
+    {
+      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
+      "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
+      "pubDate": "Thu, 17 Dec 2026 20:44:33 +0000"
+    },
     {
       "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
       "link": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
@@ -452,7 +462,7 @@
       "pubDate": "Thu, 17 Dec 2026 12:22:17 +0000"
     },
     {
-      "title": "Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday",
+      "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
       "link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
       "pubDate": "Thu, 17 Dec 2026 11:06:15 +0000"
     },
@@ -475,16 +485,6 @@
       "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
       "link": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
       "pubDate": "Wed, 16 Dec 2026 18:50:08 +0000"
-    },
-    {
-      "title": "For the first time in three years, bitcoin is falling harder than other coins",
-      "link": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
-      "pubDate": "Wed, 16 Dec 2026 18:22:25 +0000"
-    },
-    {
-      "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
-      "link": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto",
-      "pubDate": "Wed, 16 Dec 2026 17:53:34 +0000"
     }
   ]
 }
