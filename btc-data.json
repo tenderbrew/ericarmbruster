@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-18T09:27:40.378Z",
+  "fetchedAt": "2026-12-18T17:40:06.530Z",
   "price": {
-    "usd": 44573,
-    "time": 1797585908
+    "usd": 45491,
+    "time": 1797615313
   },
   "moves": {
-    "d1": -0.44877102061045004,
-    "d7": -5.057046483730332,
-    "d30": -29.24547790249984
+    "d1": 1.601529120799805,
+    "d7": -3.101655746559051,
+    "d30": -27.788258256402308
   },
   "history90d": [
     {
@@ -372,62 +372,72 @@
     },
     {
       "date": "2026-12-18",
-      "close": 44579.365025114
+      "close": 45643.8256861138
     }
   ],
   "blocks": [
     {
-      "height": 980654,
-      "id": "0000000000000000000161bb4e1fcc625c127f4c77456a8d27ab9279a2e1db60",
-      "timestamp": 1797585413,
-      "txCount": 518
+      "height": 980694,
+      "id": "0000000000000000000047135d4558f193725f5ed761a3757d2671d57c373139",
+      "timestamp": 1797615460,
+      "txCount": 3619
     },
     {
-      "height": 980653,
-      "id": "00000000000000000001676ff4bc93901aa0c312b040a0c515e0badd604d50ab",
-      "timestamp": 1797585374,
-      "txCount": 1865
+      "height": 980693,
+      "id": "000000000000000000003aa23c86a319ccdc11ff9c334270a148cebf8d989e2e",
+      "timestamp": 1797614455,
+      "txCount": 2986
     },
     {
-      "height": 980652,
-      "id": "000000000000000000006bf770a3568ff6ac1535c46a7c4419cd188287afd77c",
-      "timestamp": 1797584796,
-      "txCount": 1509
+      "height": 980692,
+      "id": "00000000000000000001c6fccbf17d34bd8c5a8311710f5c3d065bd8fc0ad01a",
+      "timestamp": 1797613583,
+      "txCount": 3603
     },
     {
-      "height": 980651,
-      "id": "000000000000000000007f654ac1e5fb5d6001eea01a11de27d1dde94daf86de",
-      "timestamp": 1797584376,
-      "txCount": 1598
+      "height": 980691,
+      "id": "00000000000000000001e76f6f82e2db0db9eac5ddb0944d7c8d5700705e6ec2",
+      "timestamp": 1797611885,
+      "txCount": 1837
     },
     {
-      "height": 980650,
-      "id": "000000000000000000020ccc91bf676270feaafabc98dcd7cf7fb225ec214ec4",
-      "timestamp": 1797583882,
-      "txCount": 1948
+      "height": 980690,
+      "id": "000000000000000000004e1d6f763ee637011886c0547c29ac0e0d3b2332646e",
+      "timestamp": 1797611493,
+      "txCount": 954
     },
     {
-      "height": 980649,
-      "id": "0000000000000000000083ea239f18420f8fa11510f721348c55ecf2fa0cc547",
-      "timestamp": 1797583245,
-      "txCount": 493
+      "height": 980689,
+      "id": "00000000000000000000d75bee944dd7433f9028898a00c899b0a24ec648e1f1",
+      "timestamp": 1797611338,
+      "txCount": 3252
     },
     {
-      "height": 980648,
-      "id": "0000000000000000000104597b2dfd5966963cb90a5a8617f201069a9eb0c81c",
-      "timestamp": 1797583155,
-      "txCount": 1255
+      "height": 980688,
+      "id": "0000000000000000000191d9447c47446c37f2df5a9a23d0ae09458112736ae2",
+      "timestamp": 1797610479,
+      "txCount": 2148
     },
     {
-      "height": 980647,
-      "id": "00000000000000000000dbc9c17369200993274e5ce2b030dfd31acc9a9d580d",
-      "timestamp": 1797582756,
-      "txCount": 636
+      "height": 980687,
+      "id": "00000000000000000001833cc8122f9b28f367952f9dd6b6d7845aefec96b371",
+      "timestamp": 1797610004,
+      "txCount": 3262
     }
   ],
   "news": [
     {
-      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+      "title": "Bitcoin’s year in summary: More pain, less gain",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
+      "pubDate": "Fri, 18 Dec 2026 12:22:40 +0000"
+    },
+    {
+      "title": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
+      "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
+      "pubDate": "Fri, 18 Dec 2026 10:37:46 +0000"
+    },
+    {
+      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
       "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
       "pubDate": "Fri, 18 Dec 2026 07:52:10 +0000"
     },
@@ -475,16 +485,6 @@
       "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
       "link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
       "pubDate": "Thu, 17 Dec 2026 11:06:15 +0000"
-    },
-    {
-      "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
-      "link": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
-      "pubDate": "Thu, 17 Dec 2026 09:38:54 +0000"
-    },
-    {
-      "title": "Major privacy coin debuts quantum defenses on its mainnet",
-      "link": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
-      "pubDate": "Thu, 17 Dec 2026 05:19:56 +0000"
     }
   ]
 }
