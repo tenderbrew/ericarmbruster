@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-18T17:40:06.530Z",
+  "fetchedAt": "2026-12-18T21:53:13.837Z",
   "price": {
-    "usd": 45491,
-    "time": 1797615313
+    "usd": 45624,
+    "time": 1797630607
   },
   "moves": {
-    "d1": 1.601529120799805,
-    "d7": -3.101655746559051,
-    "d30": -27.788258256402308
+    "d1": 1.89857696263811,
+    "d7": -2.8183583957488323,
+    "d30": -27.577136020094063
   },
   "history90d": [
     {
@@ -372,67 +372,77 @@
     },
     {
       "date": "2026-12-18",
-      "close": 45643.8256861138
+      "close": 45647.18833308283
     }
   ],
   "blocks": [
     {
-      "height": 980694,
-      "id": "0000000000000000000047135d4558f193725f5ed761a3757d2671d57c373139",
-      "timestamp": 1797615460,
-      "txCount": 3619
+      "height": 980713,
+      "id": "00000000000000000000b08efe9f285456d4d9461634261a039b7dfdf098bc37",
+      "timestamp": 1797630458,
+      "txCount": 3727
     },
     {
-      "height": 980693,
-      "id": "000000000000000000003aa23c86a319ccdc11ff9c334270a148cebf8d989e2e",
-      "timestamp": 1797614455,
-      "txCount": 2986
+      "height": 980712,
+      "id": "000000000000000000006acba19356ae3f73ae2ecd19abd9e873be37c8bbc0ae",
+      "timestamp": 1797630156,
+      "txCount": 3294
     },
     {
-      "height": 980692,
-      "id": "00000000000000000001c6fccbf17d34bd8c5a8311710f5c3d065bd8fc0ad01a",
-      "timestamp": 1797613583,
-      "txCount": 3603
+      "height": 980711,
+      "id": "0000000000000000000151bc5eaed8a37e87606c90ecbc88d46d35ca6a16b42f",
+      "timestamp": 1797628942,
+      "txCount": 3227
     },
     {
-      "height": 980691,
-      "id": "00000000000000000001e76f6f82e2db0db9eac5ddb0944d7c8d5700705e6ec2",
-      "timestamp": 1797611885,
-      "txCount": 1837
+      "height": 980710,
+      "id": "00000000000000000000076d7e8bf117fb6da45aeca1426fdf07f531080b2029",
+      "timestamp": 1797627832,
+      "txCount": 2933
     },
     {
-      "height": 980690,
-      "id": "000000000000000000004e1d6f763ee637011886c0547c29ac0e0d3b2332646e",
-      "timestamp": 1797611493,
-      "txCount": 954
+      "height": 980709,
+      "id": "00000000000000000000c8786fdab967ea742edb6981bf5886fccc7e770e0e73",
+      "timestamp": 1797627657,
+      "txCount": 3347
     },
     {
-      "height": 980689,
-      "id": "00000000000000000000d75bee944dd7433f9028898a00c899b0a24ec648e1f1",
-      "timestamp": 1797611338,
-      "txCount": 3252
+      "height": 980708,
+      "id": "00000000000000000001deb95b785863b8f93412bef0e3abbfa22bfc48856424",
+      "timestamp": 1797626220,
+      "txCount": 3261
     },
     {
-      "height": 980688,
-      "id": "0000000000000000000191d9447c47446c37f2df5a9a23d0ae09458112736ae2",
-      "timestamp": 1797610479,
-      "txCount": 2148
+      "height": 980707,
+      "id": "000000000000000000008c422819462be8eb34fd3e177c4148f822236bec3af0",
+      "timestamp": 1797625034,
+      "txCount": 3209
     },
     {
-      "height": 980687,
-      "id": "00000000000000000001833cc8122f9b28f367952f9dd6b6d7845aefec96b371",
-      "timestamp": 1797610004,
-      "txCount": 3262
+      "height": 980706,
+      "id": "0000000000000000000168bbbbed4abda80a3048e998556b6dd97a3cab34c101",
+      "timestamp": 1797623560,
+      "txCount": 2377
     }
   ],
   "news": [
+    {
+      "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
+      "link": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
+      "pubDate": "Fri, 18 Dec 2026 19:09:13 +0000"
+    },
+    {
+      "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
+      "link": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
+      "pubDate": "Fri, 18 Dec 2026 19:02:37 +0000"
+    },
     {
       "title": "Bitcoin’s year in summary: More pain, less gain",
       "link": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
       "pubDate": "Fri, 18 Dec 2026 12:22:40 +0000"
     },
     {
-      "title": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
+      "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
       "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
       "pubDate": "Fri, 18 Dec 2026 10:37:46 +0000"
     },
@@ -475,16 +485,6 @@
       "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
       "link": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
       "pubDate": "Thu, 17 Dec 2026 13:00:00 +0000"
-    },
-    {
-      "title": "Bitcoin's scariest signal is here and it has a bullish history",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
-      "pubDate": "Thu, 17 Dec 2026 12:22:17 +0000"
-    },
-    {
-      "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
-      "link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
-      "pubDate": "Thu, 17 Dec 2026 11:06:15 +0000"
     }
   ]
 }
