@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-18T00:28:37.204Z",
+  "fetchedAt": "2026-12-18T09:27:40.378Z",
   "price": {
-    "usd": 45307,
-    "time": 1797553210
+    "usd": 44573,
+    "time": 1797585908
   },
   "moves": {
-    "d1": 1.1905757155498131,
-    "d7": -3.493585916101005,
-    "d30": -28.080337139715983
+    "d1": -0.44877102061045004,
+    "d7": -5.057046483730332,
+    "d30": -29.24547790249984
   },
   "history90d": [
     {
@@ -372,60 +372,70 @@
     },
     {
       "date": "2026-12-18",
-      "close": 45191.53601620816
+      "close": 44579.365025114
     }
   ],
   "blocks": [
     {
-      "height": 980607,
-      "id": "0000000000000000000034a51839bc41af0d8b26ce456e4533c2a39e9b6a8dee",
-      "timestamp": 1797551693,
-      "txCount": 499
+      "height": 980654,
+      "id": "0000000000000000000161bb4e1fcc625c127f4c77456a8d27ab9279a2e1db60",
+      "timestamp": 1797585413,
+      "txCount": 518
     },
     {
-      "height": 980606,
-      "id": "00000000000000000001ff1c1c3ed51c8a35e50ee2e1aa92a722a0397c127834",
-      "timestamp": 1797551665,
-      "txCount": 969
+      "height": 980653,
+      "id": "00000000000000000001676ff4bc93901aa0c312b040a0c515e0badd604d50ab",
+      "timestamp": 1797585374,
+      "txCount": 1865
     },
     {
-      "height": 980605,
-      "id": "0000000000000000000101e1e029a5c5090b22c45469f6e53d8527076f5e1079",
-      "timestamp": 1797551475,
-      "txCount": 796
+      "height": 980652,
+      "id": "000000000000000000006bf770a3568ff6ac1535c46a7c4419cd188287afd77c",
+      "timestamp": 1797584796,
+      "txCount": 1509
     },
     {
-      "height": 980604,
-      "id": "000000000000000000007c9f7815a9b54624b83fb7538120e417cde605124a1a",
-      "timestamp": 1797551421,
-      "txCount": 1717
+      "height": 980651,
+      "id": "000000000000000000007f654ac1e5fb5d6001eea01a11de27d1dde94daf86de",
+      "timestamp": 1797584376,
+      "txCount": 1598
     },
     {
-      "height": 980603,
-      "id": "000000000000000000008b78f9fd5f1ddf7e02be4bdd30f0e06fbd87ae6ac2cb",
-      "timestamp": 1797551192,
-      "txCount": 1731
+      "height": 980650,
+      "id": "000000000000000000020ccc91bf676270feaafabc98dcd7cf7fb225ec214ec4",
+      "timestamp": 1797583882,
+      "txCount": 1948
     },
     {
-      "height": 980602,
-      "id": "0000000000000000000010d77c882bfa85250ede29897762dd7422e4d56b63e1",
-      "timestamp": 1797550305,
-      "txCount": 1735
+      "height": 980649,
+      "id": "0000000000000000000083ea239f18420f8fa11510f721348c55ecf2fa0cc547",
+      "timestamp": 1797583245,
+      "txCount": 493
     },
     {
-      "height": 980601,
-      "id": "000000000000000000011a0e6d5e0edafa4b3af47adb61b0c35c9aa11fbad423",
-      "timestamp": 1797550297,
-      "txCount": 1322
+      "height": 980648,
+      "id": "0000000000000000000104597b2dfd5966963cb90a5a8617f201069a9eb0c81c",
+      "timestamp": 1797583155,
+      "txCount": 1255
     },
     {
-      "height": 980600,
-      "id": "000000000000000000002142c61c1a8d5516512b74691f6f9c077259eee90172",
-      "timestamp": 1797549774,
-      "txCount": 2246
+      "height": 980647,
+      "id": "00000000000000000000dbc9c17369200993274e5ce2b030dfd31acc9a9d580d",
+      "timestamp": 1797582756,
+      "txCount": 636
     }
   ],
   "news": [
+    {
+      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+      "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+      "pubDate": "Fri, 18 Dec 2026 07:52:10 +0000"
+    },
+    {
+      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+      "link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+      "pubDate": "Fri, 18 Dec 2026 05:30:56 +0000"
+    },
     {
       "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
       "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
@@ -475,16 +485,6 @@
       "title": "Major privacy coin debuts quantum defenses on its mainnet",
       "link": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
       "pubDate": "Thu, 17 Dec 2026 05:19:56 +0000"
-    },
-    {
-      "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
-      "link": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
-      "pubDate": "Wed, 16 Dec 2026 21:13:58 +0000"
-    },
-    {
-      "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
-      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
-      "pubDate": "Wed, 16 Dec 2026 18:50:08 +0000"
     }
   ]
 }
