@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-19T11:54:57.203Z",
+  "fetchedAt": "2026-12-19T16:57:24.685Z",
   "price": {
-    "usd": 47218,
-    "time": 1797681008
+    "usd": 47187,
+    "time": 1797699315
   },
   "moves": {
-    "d1": 3.28694192754857,
-    "d7": -0.8313860075745416,
-    "d30": -23.7452171398279
+    "d1": 3.2191310249318983,
+    "d7": -0.8964931072773075,
+    "d30": -23.795280638253622
   },
   "history90d": [
     {
@@ -372,60 +372,75 @@
     },
     {
       "date": "2026-12-19",
-      "close": 47204.86030048048
+      "close": 47172.170555842495
     }
   ],
   "blocks": [
     {
-      "height": 980790,
-      "id": "000000000000000000020507fd14f0d397c01057dbc5322cb29ec48643602869",
-      "timestamp": 1797680283,
-      "txCount": 5689
+      "height": 980819,
+      "id": "00000000000000000000f07387a58894a5b67768db3baf7c5d0dd468940936a4",
+      "timestamp": 1797699309,
+      "txCount": 2133
     },
     {
-      "height": 980789,
-      "id": "00000000000000000000ad4d949a2fb5d6064ee5e21a074f9cf34e647c963ce7",
-      "timestamp": 1797679019,
-      "txCount": 4960
+      "height": 980818,
+      "id": "00000000000000000000522cecaec8c8551dbe25874a34cdca31ba9efc21d9ee",
+      "timestamp": 1797699146,
+      "txCount": 2146
     },
     {
-      "height": 980788,
-      "id": "0000000000000000000165b33e59de619ce4e083f7a9f490ffb5ca853074e2d3",
-      "timestamp": 1797677666,
-      "txCount": 3821
+      "height": 980817,
+      "id": "00000000000000000001f7bd49694b00e080440b50e7da2c06a2535d8413a1f3",
+      "timestamp": 1797698594,
+      "txCount": 3028
     },
     {
-      "height": 980787,
-      "id": "000000000000000000001cbd8ad1bc4bf4d39ae69bec23579a18a3b894da204f",
-      "timestamp": 1797677662,
-      "txCount": 7189
+      "height": 980816,
+      "id": "000000000000000000010556eaa38bab4b140b5bfb0bab8df8e6292dcb043b14",
+      "timestamp": 1797697697,
+      "txCount": 3480
     },
     {
-      "height": 980786,
-      "id": "0000000000000000000100a306be8ff3080341ce8b925a1975ece8031edff4dc",
-      "timestamp": 1797677512,
-      "txCount": 4808
+      "height": 980815,
+      "id": "00000000000000000001ed486050ea892a5f2a48a851a8748f707fb586b27b31",
+      "timestamp": 1797697239,
+      "txCount": 3128
     },
     {
-      "height": 980785,
-      "id": "000000000000000000006d3055419d7ef7cef2c891da3ddbd559a377b22c7355",
-      "timestamp": 1797676902,
-      "txCount": 3484
+      "height": 980814,
+      "id": "000000000000000000001ed3a05e7617182517d522227435c2682bdf7691630b",
+      "timestamp": 1797696313,
+      "txCount": 3045
     },
     {
-      "height": 980784,
-      "id": "00000000000000000000addf594d0e975020d39d84e89fcabc1b18f738fa07a9",
-      "timestamp": 1797676902,
-      "txCount": 1686
+      "height": 980813,
+      "id": "000000000000000000002cf94729b5d3edfb2cc61f9907017ba0b1115d455ff2",
+      "timestamp": 1797696041,
+      "txCount": 3835
     },
     {
-      "height": 980783,
-      "id": "000000000000000000001b9afffb0a4d4c848f0b30da98da16d70ed6f0f87879",
-      "timestamp": 1797676399,
-      "txCount": 2752
+      "height": 980812,
+      "id": "000000000000000000006a8c1d7571a7823e0bc3508f284110e55c8036ff67cf",
+      "timestamp": 1797694644,
+      "txCount": 3651
     }
   ],
   "news": [
+    {
+      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+      "pubDate": "Sat, 19 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+      "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000"
+    },
+    {
+      "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "pubDate": "Sat, 19 Dec 2026 12:39:00 +0000"
+    },
     {
       "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
       "link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
@@ -470,21 +485,6 @@
       "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
       "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
       "pubDate": "Thu, 17 Dec 2026 20:44:33 +0000"
-    },
-    {
-      "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
-      "link": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
-      "pubDate": "Thu, 17 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
-      "link": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
-      "pubDate": "Thu, 17 Dec 2026 16:11:38 +0000"
-    },
-    {
-      "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
-      "link": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
-      "pubDate": "Thu, 17 Dec 2026 16:09:17 +0000"
     }
   ]
 }
