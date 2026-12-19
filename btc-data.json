@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-12-18T21:53:13.837Z",
+  "fetchedAt": "2026-12-19T04:59:45.516Z",
   "price": {
-    "usd": 45624,
-    "time": 1797630607
+    "usd": 46898,
+    "time": 1797655809
   },
   "moves": {
-    "d1": 1.89857696263811,
-    "d7": -2.8183583957488323,
-    "d30": -27.577136020094063
+    "d1": 2.586958416666807,
+    "d7": -1.5034592948288905,
+    "d30": -24.26200163970623
   },
   "history90d": [
-    {
-      "date": "2026-09-20",
-      "close": 81236.41383660372
-    },
     {
       "date": "2026-09-21",
       "close": 81169.03511950027
@@ -371,61 +367,70 @@
       "close": 44773.932433549475
     },
     {
-      "date": "2026-12-18",
-      "close": 45647.18833308283
+      "date": "2026-12-19",
+      "close": 45715.36258002627
+    },
+    {
+      "date": "2026-12-19",
+      "close": 46895.436387663074
     }
   ],
   "blocks": [
     {
-      "height": 980713,
-      "id": "00000000000000000000b08efe9f285456d4d9461634261a039b7dfdf098bc37",
-      "timestamp": 1797630458,
-      "txCount": 3727
+      "height": 980750,
+      "id": "00000000000000000001b42303c654004e4b57bf08e1680b2bbf5a960e6459ba",
+      "timestamp": 1797656218,
+      "txCount": 2800
     },
     {
-      "height": 980712,
-      "id": "000000000000000000006acba19356ae3f73ae2ecd19abd9e873be37c8bbc0ae",
-      "timestamp": 1797630156,
-      "txCount": 3294
+      "height": 980749,
+      "id": "00000000000000000001f5e78de757212d6dd21ae33d3754248e29a535be8821",
+      "timestamp": 1797655766,
+      "txCount": 3687
     },
     {
-      "height": 980711,
-      "id": "0000000000000000000151bc5eaed8a37e87606c90ecbc88d46d35ca6a16b42f",
-      "timestamp": 1797628942,
-      "txCount": 3227
+      "height": 980748,
+      "id": "0000000000000000000011dda8737b36f174e0aa113454238d24e725f1de93e6",
+      "timestamp": 1797654965,
+      "txCount": 1182
     },
     {
-      "height": 980710,
-      "id": "00000000000000000000076d7e8bf117fb6da45aeca1426fdf07f531080b2029",
-      "timestamp": 1797627832,
-      "txCount": 2933
+      "height": 980747,
+      "id": "00000000000000000000c06c959046d455c799aad4baf2ba52d2f511ae86e6fd",
+      "timestamp": 1797654583,
+      "txCount": 1567
     },
     {
-      "height": 980709,
-      "id": "00000000000000000000c8786fdab967ea742edb6981bf5886fccc7e770e0e73",
-      "timestamp": 1797627657,
-      "txCount": 3347
+      "height": 980746,
+      "id": "00000000000000000000f014795a6c4071921bad769ffa4eaa56667f6640743e",
+      "timestamp": 1797654051,
+      "txCount": 2113
     },
     {
-      "height": 980708,
-      "id": "00000000000000000001deb95b785863b8f93412bef0e3abbfa22bfc48856424",
-      "timestamp": 1797626220,
-      "txCount": 3261
+      "height": 980745,
+      "id": "00000000000000000001a77180e764ac74a25bc0aa516a4445790ed776161236",
+      "timestamp": 1797652792,
+      "txCount": 3730
     },
     {
-      "height": 980707,
-      "id": "000000000000000000008c422819462be8eb34fd3e177c4148f822236bec3af0",
-      "timestamp": 1797625034,
-      "txCount": 3209
+      "height": 980744,
+      "id": "000000000000000000005134b4d77357e62f2200c031907f6cb92eae019b148e",
+      "timestamp": 1797652761,
+      "txCount": 4590
     },
     {
-      "height": 980706,
-      "id": "0000000000000000000168bbbbed4abda80a3048e998556b6dd97a3cab34c101",
-      "timestamp": 1797623560,
-      "txCount": 2377
+      "height": 980743,
+      "id": "0000000000000000000019e21de1d40b768df41a8d6a116b94931303385cd092",
+      "timestamp": 1797652810,
+      "txCount": 3129
     }
   ],
   "news": [
+    {
+      "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+      "link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+      "pubDate": "Fri, 18 Dec 2026 23:42:28 +0000"
+    },
     {
       "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
       "link": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
@@ -480,11 +485,6 @@
       "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
       "link": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
       "pubDate": "Thu, 17 Dec 2026 16:09:17 +0000"
-    },
-    {
-      "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-      "link": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
-      "pubDate": "Thu, 17 Dec 2026 13:00:00 +0000"
     }
   ]
 }
