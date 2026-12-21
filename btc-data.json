@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-12-20T21:29:57.897Z",
+  "fetchedAt": "2026-12-21T05:25:49.461Z",
   "price": {
-    "usd": 46652,
-    "time": 1797801910
+    "usd": 45540,
+    "time": 1797830433
   },
   "moves": {
-    "d1": -0.8309473983497684,
-    "d7": -1.9443859478219028,
-    "d30": -20.684043978048006
+    "d1": -1.8882102086349994,
+    "d7": -0.372558309294968,
+    "d30": -24.253137040942253
   },
   "history90d": [
-    {
-      "date": "2026-09-22",
-      "close": 86596.74004249526
-    },
     {
       "date": "2026-09-23",
       "close": 86183.29442787907
@@ -371,61 +367,80 @@
       "close": 47042.90176835236
     },
     {
-      "date": "2026-12-20",
-      "close": 46654.35478295299
+      "date": "2026-12-21",
+      "close": 46416.4399577675
+    },
+    {
+      "date": "2026-12-21",
+      "close": 45546.86110415081
     }
   ],
   "blocks": [
     {
-      "height": 980981,
-      "id": "000000000000000000002d12bf8b5f2e7257a4173b14f014c352aa66375291ad",
-      "timestamp": 1797801510,
-      "txCount": 2883
+      "height": 981022,
+      "id": "000000000000000000010ebf66037341a08da8e8e6b4d7a7f0e7cc8ef299d3f1",
+      "timestamp": 1797830377,
+      "txCount": 5875
     },
     {
-      "height": 980980,
-      "id": "00000000000000000001fcc57dce2038ba235bfdf36aa23c9728e49524d2a4bc",
-      "timestamp": 1797800262,
-      "txCount": 5520
+      "height": 981021,
+      "id": "00000000000000000001d508d067812b53f5a7f226a105183938ac13b5b03673",
+      "timestamp": 1797830056,
+      "txCount": 7083
     },
     {
-      "height": 980979,
-      "id": "0000000000000000000084c29879c148b28a27eaec27a1a9178274d0fd71a40d",
-      "timestamp": 1797799745,
-      "txCount": 6481
+      "height": 981020,
+      "id": "00000000000000000001b321af126069d5acb5820121603e7915ef6e09b8921e",
+      "timestamp": 1797830002,
+      "txCount": 5519
     },
     {
-      "height": 980978,
-      "id": "00000000000000000001b0b7c23cf50e919033e782261c27a8a5bd548024d572",
-      "timestamp": 1797799715,
-      "txCount": 2557
+      "height": 981019,
+      "id": "00000000000000000001562dd7239f0000feed3e878c856d31c831f074769fb7",
+      "timestamp": 1797829624,
+      "txCount": 5119
     },
     {
-      "height": 980977,
-      "id": "000000000000000000012b41cdfa15a7a9b405c09a5f967cb319626078a43d64",
-      "timestamp": 1797799014,
-      "txCount": 3729
+      "height": 981018,
+      "id": "0000000000000000000055f4e71a58d449e939ea9ff72ab5b6fc92a18e040a06",
+      "timestamp": 1797828808,
+      "txCount": 9472
     },
     {
-      "height": 980976,
-      "id": "0000000000000000000066c3cff044e599151b1c5d5647ab3d22d174c2bd185a",
-      "timestamp": 1797797168,
-      "txCount": 7502
+      "height": 981017,
+      "id": "0000000000000000000034ef613f2bae6d71ef57e20dbb4b66dae1dcb8dcfcd7",
+      "timestamp": 1797828765,
+      "txCount": 2762
     },
     {
-      "height": 980975,
-      "id": "000000000000000000019588dd0514568d7db64f0a996eabedb77f34ca0ea518",
-      "timestamp": 1797796371,
-      "txCount": 5049
+      "height": 981016,
+      "id": "000000000000000000000dcd094ee6e72af4fd119e735634e1e94ca44145d1e1",
+      "timestamp": 1797827235,
+      "txCount": 3723
     },
     {
-      "height": 980974,
-      "id": "0000000000000000000027a5ec47f988d8073cefc6489bbb8d5ab4cb578409c2",
-      "timestamp": 1797795623,
-      "txCount": 7251
+      "height": 981015,
+      "id": "00000000000000000001b427c8ee021c9061e1b7be5c9b4ce5c3f66f2a31af0b",
+      "timestamp": 1797825815,
+      "txCount": 3367
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin's quantum-exposed supply falls by 1.56 million BTC in a month",
+      "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+      "pubDate": "Mon, 21 Dec 2026 05:16:41 +0000"
+    },
+    {
+      "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+      "link": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+      "pubDate": "Mon, 21 Dec 2026 00:22:02 +0000"
+    },
+    {
+      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+      "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+      "pubDate": "Sun, 20 Dec 2026 22:21:27 +0000"
+    },
     {
       "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
       "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
@@ -470,21 +485,6 @@
       "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
       "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
       "pubDate": "Fri, 18 Dec 2026 07:52:10 +0000"
-    },
-    {
-      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-      "link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-      "pubDate": "Fri, 18 Dec 2026 05:30:56 +0000"
-    },
-    {
-      "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
-      "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
-      "pubDate": "Thu, 17 Dec 2026 21:47:02 +0000"
-    },
-    {
-      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-      "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
-      "pubDate": "Thu, 17 Dec 2026 20:44:33 +0000"
     }
   ]
 }
