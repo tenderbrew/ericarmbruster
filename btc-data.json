@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-21T05:25:49.461Z",
+  "fetchedAt": "2026-12-21T14:58:54.139Z",
   "price": {
-    "usd": 45540,
-    "time": 1797830433
+    "usd": 44736,
+    "time": 1797864608
   },
   "moves": {
-    "d1": -1.8882102086349994,
-    "d7": -0.372558309294968,
-    "d30": -24.253137040942253
+    "d1": -3.620355114042495,
+    "d7": -2.1314617594338947,
+    "d30": -25.590433435739847
   },
   "history90d": [
     {
@@ -372,62 +372,102 @@
     },
     {
       "date": "2026-12-21",
-      "close": 45546.86110415081
+      "close": 44937.03112816411
     }
   ],
   "blocks": [
     {
-      "height": 981022,
-      "id": "000000000000000000010ebf66037341a08da8e8e6b4d7a7f0e7cc8ef299d3f1",
-      "timestamp": 1797830377,
-      "txCount": 5875
+      "height": 981074,
+      "id": "000000000000000000010b1f7e89c848416f7264e4d3b7bf71ceba1ed836e770",
+      "timestamp": 1797864012,
+      "txCount": 6251
     },
     {
-      "height": 981021,
-      "id": "00000000000000000001d508d067812b53f5a7f226a105183938ac13b5b03673",
-      "timestamp": 1797830056,
-      "txCount": 7083
+      "height": 981073,
+      "id": "000000000000000000010badd6364dc93a3f010572e0da5b7404c963ce59f496",
+      "timestamp": 1797863771,
+      "txCount": 3025
     },
     {
-      "height": 981020,
-      "id": "00000000000000000001b321af126069d5acb5820121603e7915ef6e09b8921e",
-      "timestamp": 1797830002,
-      "txCount": 5519
+      "height": 981072,
+      "id": "000000000000000000014c0b1c7235783d6a78e4e617c7158e2271777707da81",
+      "timestamp": 1797862876,
+      "txCount": 8343
     },
     {
-      "height": 981019,
-      "id": "00000000000000000001562dd7239f0000feed3e878c856d31c831f074769fb7",
-      "timestamp": 1797829624,
-      "txCount": 5119
+      "height": 981071,
+      "id": "00000000000000000000bc86fc8e64cdaba89c34e6855a8bb0852abf6049e2ac",
+      "timestamp": 1797862677,
+      "txCount": 5487
     },
     {
-      "height": 981018,
-      "id": "0000000000000000000055f4e71a58d449e939ea9ff72ab5b6fc92a18e040a06",
-      "timestamp": 1797828808,
-      "txCount": 9472
+      "height": 981070,
+      "id": "000000000000000000014ace9664391b1347bf99fa69afa31222760834331135",
+      "timestamp": 1797862104,
+      "txCount": 4184
     },
     {
-      "height": 981017,
-      "id": "0000000000000000000034ef613f2bae6d71ef57e20dbb4b66dae1dcb8dcfcd7",
-      "timestamp": 1797828765,
-      "txCount": 2762
+      "height": 981069,
+      "id": "000000000000000000016c7c0f3813dbdf881d4fbad1ebd5bdd0839da732361d",
+      "timestamp": 1797861792,
+      "txCount": 7591
     },
     {
-      "height": 981016,
-      "id": "000000000000000000000dcd094ee6e72af4fd119e735634e1e94ca44145d1e1",
-      "timestamp": 1797827235,
-      "txCount": 3723
+      "height": 981068,
+      "id": "000000000000000000005b70ca9881d5a35caef493394ccf043c7f0c06512663",
+      "timestamp": 1797861459,
+      "txCount": 3616
     },
     {
-      "height": 981015,
-      "id": "00000000000000000001b427c8ee021c9061e1b7be5c9b4ce5c3f66f2a31af0b",
-      "timestamp": 1797825815,
-      "txCount": 3367
+      "height": 981067,
+      "id": "00000000000000000001f2e2a2e38fee23347463e57fe07517ca441e764142bd",
+      "timestamp": 1797860259,
+      "txCount": 6064
     }
   ],
   "news": [
     {
-      "title": "Bitcoin's quantum-exposed supply falls by 1.56 million BTC in a month",
+      "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+      "link": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
+      "pubDate": "Mon, 21 Dec 2026 13:59:30 +0000"
+    },
+    {
+      "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
+      "link": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+      "pubDate": "Mon, 21 Dec 2026 12:49:28 +0000"
+    },
+    {
+      "title": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.",
+      "link": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
+      "pubDate": "Mon, 21 Dec 2026 12:02:08 +0000"
+    },
+    {
+      "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
+      "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+      "pubDate": "Mon, 21 Dec 2026 10:02:30 +0000"
+    },
+    {
+      "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
+      "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+      "pubDate": "Mon, 21 Dec 2026 09:18:10 +0000"
+    },
+    {
+      "title": "OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’",
+      "link": "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter",
+      "pubDate": "Mon, 21 Dec 2026 08:45:08 +0000"
+    },
+    {
+      "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+      "link": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
+      "pubDate": "Mon, 21 Dec 2026 05:56:45 +0000"
+    },
+    {
+      "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+      "link": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
+      "pubDate": "Mon, 21 Dec 2026 05:34:26 +0000"
+    },
+    {
+      "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
       "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
       "pubDate": "Mon, 21 Dec 2026 05:16:41 +0000"
     },
@@ -445,46 +485,6 @@
       "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
       "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
       "pubDate": "Sat, 19 Dec 2026 15:00:00 +0000"
-    },
-    {
-      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-      "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
-      "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000"
-    },
-    {
-      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-      "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
-      "pubDate": "Sat, 19 Dec 2026 12:39:00 +0000"
-    },
-    {
-      "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-      "link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
-      "pubDate": "Fri, 18 Dec 2026 23:42:28 +0000"
-    },
-    {
-      "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
-      "link": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
-      "pubDate": "Fri, 18 Dec 2026 19:09:13 +0000"
-    },
-    {
-      "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-      "link": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
-      "pubDate": "Fri, 18 Dec 2026 19:02:37 +0000"
-    },
-    {
-      "title": "Bitcoin’s year in summary: More pain, less gain",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
-      "pubDate": "Fri, 18 Dec 2026 12:22:40 +0000"
-    },
-    {
-      "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
-      "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
-      "pubDate": "Fri, 18 Dec 2026 10:37:46 +0000"
-    },
-    {
-      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-      "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
-      "pubDate": "Fri, 18 Dec 2026 07:52:10 +0000"
     }
   ]
 }
