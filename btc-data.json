@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-12-21T22:33:44.138Z",
+  "fetchedAt": "2026-12-22T06:37:28.512Z",
   "price": {
-    "usd": 44948,
-    "time": 1797892207
+    "usd": 44914,
+    "time": 1797921010
   },
   "moves": {
-    "d1": -3.1636203877410174,
-    "d7": -1.667671297456963,
-    "d30": -25.23781299333052
+    "d1": -0.1809258498747468,
+    "d7": 1.4954013450509729,
+    "d30": -26.57753809827709
   },
   "history90d": [
-    {
-      "date": "2026-09-23",
-      "close": 86183.29442787907
-    },
     {
       "date": "2026-09-24",
       "close": 84382.39990356649
@@ -371,61 +367,80 @@
       "close": 46416.4399577675
     },
     {
-      "date": "2026-12-21",
-      "close": 45002.5332718942
+      "date": "2026-12-22",
+      "close": 44995.40832491647
+    },
+    {
+      "date": "2026-12-22",
+      "close": 44859.18295322628
     }
   ],
   "blocks": [
     {
-      "height": 981108,
-      "id": "00000000000000000001bb85e1856dd4bb097d447315f3494207fa7825b38762",
-      "timestamp": 1797891443,
-      "txCount": 3587
+      "height": 981141,
+      "id": "00000000000000000001cfd4a79df43df687698f6d94d2b64db7b3a624786eeb",
+      "timestamp": 1797921281,
+      "txCount": 1019
     },
     {
-      "height": 981107,
-      "id": "00000000000000000000a755d80e49adb4f4fcbc17598c4337c40608dce0b78a",
-      "timestamp": 1797890217,
-      "txCount": 2583
+      "height": 981140,
+      "id": "00000000000000000000ced831efd43a1a84fbd1bba96fa828c9ab7b147e8ba5",
+      "timestamp": 1797920839,
+      "txCount": 4567
     },
     {
-      "height": 981106,
-      "id": "00000000000000000000482c81d923618fb17add703c0e8dbf3eeef760dbc992",
-      "timestamp": 1797889701,
-      "txCount": 3069
+      "height": 981139,
+      "id": "000000000000000000008dd4f4c1a0ffc259bf9b848570216753ea908e343e00",
+      "timestamp": 1797920244,
+      "txCount": 6097
     },
     {
-      "height": 981105,
-      "id": "00000000000000000001b84de58325c7264405474a30e3860b70572f5b26b773",
-      "timestamp": 1797888782,
-      "txCount": 3524
+      "height": 981138,
+      "id": "00000000000000000001b7c591f0b1a365618abf9266dcfc84d4f65b570ded05",
+      "timestamp": 1797919376,
+      "txCount": 6786
     },
     {
-      "height": 981104,
-      "id": "000000000000000000012055914e6a21e4ddcac4359219c1cd1f107269f1bb00",
-      "timestamp": 1797888143,
-      "txCount": 3406
+      "height": 981137,
+      "id": "00000000000000000000f434d68f0a697008ef9417b62415ef6b1041951450bc",
+      "timestamp": 1797919598,
+      "txCount": 3059
     },
     {
-      "height": 981103,
-      "id": "000000000000000000017b9a43350dd26b8743ee00794a616e2ff07a224244fa",
-      "timestamp": 1797886689,
-      "txCount": 2890
+      "height": 981136,
+      "id": "0000000000000000000187a874fc77231361065e9c9bf46d8c42ddd577332910",
+      "timestamp": 1797918061,
+      "txCount": 2523
     },
     {
-      "height": 981102,
-      "id": "000000000000000000006e51d2539f66d510ce505d93ad26d4e591dd7c5b8d72",
-      "timestamp": 1797886479,
-      "txCount": 3545
+      "height": 981135,
+      "id": "000000000000000000005780d4541de703d996e1040e71c23c80f8c291e5973f",
+      "timestamp": 1797916482,
+      "txCount": 2669
     },
     {
-      "height": 981101,
-      "id": "000000000000000000015ef8148c6e0ae085c4d11577767dc1e05f4cf125d7c5",
-      "timestamp": 1797883741,
-      "txCount": 3050
+      "height": 981134,
+      "id": "00000000000000000000d87333fd8b70e0c5068737a74c3e16e99ac3e5f568b2",
+      "timestamp": 1797916454,
+      "txCount": 2669
     }
   ],
   "news": [
+    {
+      "title": "Speculation is part of markets and is maturing, not dying, crypto execs tell Coinbase's Brian Armstrong",
+      "link": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
+      "pubDate": "Tue, 22 Dec 2026 06:27:57 +0000"
+    },
+    {
+      "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+      "link": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
+      "pubDate": "Tue, 22 Dec 2026 05:28:05 +0000"
+    },
+    {
+      "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+      "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+      "pubDate": "Tue, 22 Dec 2026 05:21:53 +0000"
+    },
     {
       "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
       "link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
@@ -470,21 +485,6 @@
       "title": "OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’",
       "link": "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter",
       "pubDate": "Mon, 21 Dec 2026 08:45:08 +0000"
-    },
-    {
-      "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
-      "link": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
-      "pubDate": "Mon, 21 Dec 2026 05:56:45 +0000"
-    },
-    {
-      "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
-      "link": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
-      "pubDate": "Mon, 21 Dec 2026 05:34:26 +0000"
-    },
-    {
-      "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
-      "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
-      "pubDate": "Mon, 21 Dec 2026 05:16:41 +0000"
     }
   ]
 }
