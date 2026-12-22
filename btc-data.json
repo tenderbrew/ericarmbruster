@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-22T06:37:28.512Z",
+  "fetchedAt": "2026-12-22T16:40:52.318Z",
   "price": {
-    "usd": 44914,
-    "time": 1797921010
+    "usd": 45481,
+    "time": 1797957307
   },
   "moves": {
-    "d1": -0.1809258498747468,
-    "d7": 1.4954013450509729,
-    "d30": -26.57753809827709
+    "d1": 1.0792027301475438,
+    "d7": 2.7766920909797044,
+    "d30": -25.650643680093953
   },
   "history90d": [
     {
@@ -372,62 +372,107 @@
     },
     {
       "date": "2026-12-22",
-      "close": 44859.18295322628
+      "close": 45426.444413222394
     }
   ],
   "blocks": [
     {
-      "height": 981141,
-      "id": "00000000000000000001cfd4a79df43df687698f6d94d2b64db7b3a624786eeb",
-      "timestamp": 1797921281,
-      "txCount": 1019
+      "height": 981191,
+      "id": "000000000000000000004946de1c9ca114f1caa4925e2068808932097a6b35dd",
+      "timestamp": 1797955024,
+      "txCount": 6793
     },
     {
-      "height": 981140,
-      "id": "00000000000000000000ced831efd43a1a84fbd1bba96fa828c9ab7b147e8ba5",
-      "timestamp": 1797920839,
-      "txCount": 4567
+      "height": 981190,
+      "id": "00000000000000000000c9d12299f9b942bd1236a07fdffb21c23fe12dc13d57",
+      "timestamp": 1797955021,
+      "txCount": 2744
     },
     {
-      "height": 981139,
-      "id": "000000000000000000008dd4f4c1a0ffc259bf9b848570216753ea908e343e00",
-      "timestamp": 1797920244,
-      "txCount": 6097
+      "height": 981189,
+      "id": "00000000000000000001734b59158c044bb5b96f981b8b74b0a4f7755e30b740",
+      "timestamp": 1797954522,
+      "txCount": 2574
     },
     {
-      "height": 981138,
-      "id": "00000000000000000001b7c591f0b1a365618abf9266dcfc84d4f65b570ded05",
-      "timestamp": 1797919376,
-      "txCount": 6786
+      "height": 981188,
+      "id": "00000000000000000001f6941971d7ab3ad544fb888fa23269b90677bd164f2c",
+      "timestamp": 1797954359,
+      "txCount": 3057
     },
     {
-      "height": 981137,
-      "id": "00000000000000000000f434d68f0a697008ef9417b62415ef6b1041951450bc",
-      "timestamp": 1797919598,
-      "txCount": 3059
+      "height": 981187,
+      "id": "00000000000000000000392fc186368e8e2d42807f53f42a1eb6b7e9cf466300",
+      "timestamp": 1797954325,
+      "txCount": 2845
     },
     {
-      "height": 981136,
-      "id": "0000000000000000000187a874fc77231361065e9c9bf46d8c42ddd577332910",
-      "timestamp": 1797918061,
-      "txCount": 2523
+      "height": 981186,
+      "id": "00000000000000000001d24dab0a0059eafa7dfb724da255da4b344968b6bdf6",
+      "timestamp": 1797953595,
+      "txCount": 3968
     },
     {
-      "height": 981135,
-      "id": "000000000000000000005780d4541de703d996e1040e71c23c80f8c291e5973f",
-      "timestamp": 1797916482,
-      "txCount": 2669
+      "height": 981185,
+      "id": "000000000000000000000c46800bd301d9df82025d44d2d52a8cc1bc25303815",
+      "timestamp": 1797950994,
+      "txCount": 2497
     },
     {
-      "height": 981134,
-      "id": "00000000000000000000d87333fd8b70e0c5068737a74c3e16e99ac3e5f568b2",
-      "timestamp": 1797916454,
-      "txCount": 2669
+      "height": 981184,
+      "id": "00000000000000000000de0fd2dadc0d156fa80e2ee4ca8c70ca1e281d149df0",
+      "timestamp": 1797949955,
+      "txCount": 4601
     }
   ],
   "news": [
     {
-      "title": "Speculation is part of markets and is maturing, not dying, crypto execs tell Coinbase's Brian Armstrong",
+      "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
+      "link": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
+      "pubDate": "Tue, 22 Dec 2026 16:39:20 +0000"
+    },
+    {
+      "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+      "link": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
+      "pubDate": "Tue, 22 Dec 2026 16:28:39 +0000"
+    },
+    {
+      "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+      "link": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
+      "pubDate": "Tue, 22 Dec 2026 13:42:49 +0000"
+    },
+    {
+      "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+      "link": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+      "pubDate": "Tue, 22 Dec 2026 12:58:36 +0000"
+    },
+    {
+      "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+      "link": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+      "pubDate": "Tue, 22 Dec 2026 12:23:21 +0000"
+    },
+    {
+      "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
+      "link": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
+      "pubDate": "Tue, 22 Dec 2026 11:55:12 +0000"
+    },
+    {
+      "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+      "link": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
+      "pubDate": "Tue, 22 Dec 2026 09:32:09 +0000"
+    },
+    {
+      "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+      "link": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
+      "pubDate": "Tue, 22 Dec 2026 08:10:47 +0000"
+    },
+    {
+      "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
+      "link": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
+      "pubDate": "Tue, 22 Dec 2026 07:55:26 +0000"
+    },
+    {
+      "title": "Speculation isn't dying, it's relocating, crypto execs tell Coinbase CEO Armstrong",
       "link": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
       "pubDate": "Tue, 22 Dec 2026 06:27:57 +0000"
     },
@@ -440,51 +485,6 @@
       "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
       "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
       "pubDate": "Tue, 22 Dec 2026 05:21:53 +0000"
-    },
-    {
-      "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
-      "link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
-      "pubDate": "Mon, 21 Dec 2026 20:52:58 +0000"
-    },
-    {
-      "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
-      "link": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
-      "pubDate": "Mon, 21 Dec 2026 20:34:32 +0000"
-    },
-    {
-      "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
-      "link": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
-      "pubDate": "Mon, 21 Dec 2026 16:45:59 +0000"
-    },
-    {
-      "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
-      "link": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
-      "pubDate": "Mon, 21 Dec 2026 13:59:30 +0000"
-    },
-    {
-      "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
-      "link": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
-      "pubDate": "Mon, 21 Dec 2026 12:49:28 +0000"
-    },
-    {
-      "title": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.",
-      "link": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
-      "pubDate": "Mon, 21 Dec 2026 12:02:08 +0000"
-    },
-    {
-      "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
-      "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
-      "pubDate": "Mon, 21 Dec 2026 10:02:30 +0000"
-    },
-    {
-      "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
-      "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
-      "pubDate": "Mon, 21 Dec 2026 09:18:10 +0000"
-    },
-    {
-      "title": "OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’",
-      "link": "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter",
-      "pubDate": "Mon, 21 Dec 2026 08:45:08 +0000"
     }
   ]
 }
