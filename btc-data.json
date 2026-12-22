@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-22T16:40:52.318Z",
+  "fetchedAt": "2026-12-22T22:58:31.470Z",
   "price": {
-    "usd": 45481,
-    "time": 1797957307
+    "usd": 48743,
+    "time": 1797980109
   },
   "moves": {
-    "d1": 1.0792027301475438,
-    "d7": 2.7766920909797044,
-    "d30": -25.650643680093953
+    "d1": 8.328831351016497,
+    "d7": 10.148068481137717,
+    "d30": -20.318139990299677
   },
   "history90d": [
     {
@@ -372,60 +372,65 @@
     },
     {
       "date": "2026-12-22",
-      "close": 45426.444413222394
+      "close": 48757.57354650917
     }
   ],
   "blocks": [
     {
-      "height": 981191,
-      "id": "000000000000000000004946de1c9ca114f1caa4925e2068808932097a6b35dd",
-      "timestamp": 1797955024,
-      "txCount": 6793
+      "height": 981240,
+      "id": "000000000000000000003e38385d30b9cb68d5d167336bb73a6328989acb35b2",
+      "timestamp": 1797980290,
+      "txCount": 5439
     },
     {
-      "height": 981190,
-      "id": "00000000000000000000c9d12299f9b942bd1236a07fdffb21c23fe12dc13d57",
-      "timestamp": 1797955021,
-      "txCount": 2744
+      "height": 981239,
+      "id": "000000000000000000008c22a3b9b7b70b8a6d42b5d6cedabe2d278c3571c8ff",
+      "timestamp": 1797980013,
+      "txCount": 2760
     },
     {
-      "height": 981189,
-      "id": "00000000000000000001734b59158c044bb5b96f981b8b74b0a4f7755e30b740",
-      "timestamp": 1797954522,
-      "txCount": 2574
+      "height": 981238,
+      "id": "0000000000000000000215a140772ecf1896741452e2780e699fb9af5eb7c12c",
+      "timestamp": 1797979640,
+      "txCount": 2371
     },
     {
-      "height": 981188,
-      "id": "00000000000000000001f6941971d7ab3ad544fb888fa23269b90677bd164f2c",
-      "timestamp": 1797954359,
-      "txCount": 3057
+      "height": 981237,
+      "id": "00000000000000000000309e60e4895db5e9004a7643b4314a1252a641ff7304",
+      "timestamp": 1797979188,
+      "txCount": 2034
     },
     {
-      "height": 981187,
-      "id": "00000000000000000000392fc186368e8e2d42807f53f42a1eb6b7e9cf466300",
-      "timestamp": 1797954325,
-      "txCount": 2845
+      "height": 981236,
+      "id": "000000000000000000018ae584be9781889044e0f8f8e077bc260ec1d8105316",
+      "timestamp": 1797978511,
+      "txCount": 2491
     },
     {
-      "height": 981186,
-      "id": "00000000000000000001d24dab0a0059eafa7dfb724da255da4b344968b6bdf6",
-      "timestamp": 1797953595,
-      "txCount": 3968
+      "height": 981235,
+      "id": "000000000000000000014d9ece6fbddc2370ccc31f2cf53749209c57ad354b9b",
+      "timestamp": 1797977991,
+      "txCount": 2605
     },
     {
-      "height": 981185,
-      "id": "000000000000000000000c46800bd301d9df82025d44d2d52a8cc1bc25303815",
-      "timestamp": 1797950994,
-      "txCount": 2497
+      "height": 981234,
+      "id": "000000000000000000001c9f45ed2040c016f9baf24aaece6bc21a9498be0e15",
+      "timestamp": 1797976761,
+      "txCount": 6574
     },
     {
-      "height": 981184,
-      "id": "00000000000000000000de0fd2dadc0d156fa80e2ee4ca8c70ca1e281d149df0",
-      "timestamp": 1797949955,
-      "txCount": 4601
+      "height": 981233,
+      "id": "0000000000000000000003791da37e852ac510518f705d7d350ca2e6be3b0c01",
+      "timestamp": 1797976533,
+      "txCount": 10810
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+      "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+      "pubDate": "Tue, 22 Dec 2026 22:04:29 +0000"
+    },
     {
       "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
       "link": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
@@ -442,7 +447,7 @@
       "pubDate": "Tue, 22 Dec 2026 13:42:49 +0000"
     },
     {
-      "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+      "title": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
       "link": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
       "pubDate": "Tue, 22 Dec 2026 12:58:36 +0000"
     },
@@ -480,11 +485,6 @@
       "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
       "link": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
       "pubDate": "Tue, 22 Dec 2026 05:28:05 +0000"
-    },
-    {
-      "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
-      "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
-      "pubDate": "Tue, 22 Dec 2026 05:21:53 +0000"
     }
   ]
 }
