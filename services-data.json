@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-10-28T18:10:01.879Z",
+  "fetchedAt": "2026-12-23T12:10:01.280Z",
   "note": "main services only; databases/caches/workers are filtered as implementation detail",
   "services": [
     {
@@ -137,6 +137,10 @@
     {
       "name": "tautulli",
       "project": "media"
+    },
+    {
+      "name": "minecraft",
+      "project": "minecraft"
     },
     {
       "name": "obsidian",
