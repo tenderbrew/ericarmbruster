@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-12-22T22:58:31.470Z",
+  "fetchedAt": "2026-12-23T05:52:15.868Z",
   "price": {
-    "usd": 48743,
-    "time": 1797980109
+    "usd": 47025,
+    "time": 1798004723
   },
   "moves": {
-    "d1": 8.328831351016497,
-    "d7": 10.148068481137717,
-    "d30": -20.318139990299677
+    "d1": -2.0766553087050887,
+    "d7": 6.8805181367381785,
+    "d30": -23.196335614811115
   },
   "history90d": [
-    {
-      "date": "2026-09-24",
-      "close": 84382.39990356649
-    },
     {
       "date": "2026-09-25",
       "close": 84377.96508359577
@@ -371,61 +367,70 @@
       "close": 44995.40832491647
     },
     {
-      "date": "2026-12-22",
-      "close": 48757.57354650917
+      "date": "2026-12-23",
+      "close": 48022.25674403499
+    },
+    {
+      "date": "2026-12-23",
+      "close": 47085.21283285903
     }
   ],
   "blocks": [
     {
-      "height": 981240,
-      "id": "000000000000000000003e38385d30b9cb68d5d167336bb73a6328989acb35b2",
-      "timestamp": 1797980290,
-      "txCount": 5439
+      "height": 981279,
+      "id": "0000000000000000000072daa518415c065ec87284623cf955cda17eb31c233f",
+      "timestamp": 1798003453,
+      "txCount": 5569
     },
     {
-      "height": 981239,
-      "id": "000000000000000000008c22a3b9b7b70b8a6d42b5d6cedabe2d278c3571c8ff",
-      "timestamp": 1797980013,
-      "txCount": 2760
+      "height": 981278,
+      "id": "00000000000000000000fa8569830c80f5a9576937aa51423db8300709f15408",
+      "timestamp": 1798003046,
+      "txCount": 6545
     },
     {
-      "height": 981238,
-      "id": "0000000000000000000215a140772ecf1896741452e2780e699fb9af5eb7c12c",
-      "timestamp": 1797979640,
-      "txCount": 2371
+      "height": 981277,
+      "id": "00000000000000000001acb064a3136820a0199a2ef0d285895685cfc6331931",
+      "timestamp": 1798003031,
+      "txCount": 2859
     },
     {
-      "height": 981237,
-      "id": "00000000000000000000309e60e4895db5e9004a7643b4314a1252a641ff7304",
-      "timestamp": 1797979188,
-      "txCount": 2034
+      "height": 981276,
+      "id": "00000000000000000001a35a5b329182fdfe8e3d5b3a0deb7c2052d913ef2b21",
+      "timestamp": 1798000972,
+      "txCount": 5449
     },
     {
-      "height": 981236,
-      "id": "000000000000000000018ae584be9781889044e0f8f8e077bc260ec1d8105316",
-      "timestamp": 1797978511,
-      "txCount": 2491
+      "height": 981275,
+      "id": "00000000000000000000cfdd67db27d32d2378b3b7ca258ce703ab881d33b1c6",
+      "timestamp": 1798000478,
+      "txCount": 6005
     },
     {
-      "height": 981235,
-      "id": "000000000000000000014d9ece6fbddc2370ccc31f2cf53749209c57ad354b9b",
-      "timestamp": 1797977991,
-      "txCount": 2605
+      "height": 981274,
+      "id": "00000000000000000001b62aac61b452bda937f6c23588d9a92f26a895c3c306",
+      "timestamp": 1798000097,
+      "txCount": 5411
     },
     {
-      "height": 981234,
-      "id": "000000000000000000001c9f45ed2040c016f9baf24aaece6bc21a9498be0e15",
-      "timestamp": 1797976761,
-      "txCount": 6574
+      "height": 981273,
+      "id": "00000000000000000001f0f70fedd8ea94ae8f93e5571bdb9360d9381440d7a5",
+      "timestamp": 1797999412,
+      "txCount": 4798
     },
     {
-      "height": 981233,
-      "id": "0000000000000000000003791da37e852ac510518f705d7d350ca2e6be3b0c01",
-      "timestamp": 1797976533,
-      "txCount": 10810
+      "height": 981272,
+      "id": "000000000000000000000578ba7c4fc8a8e32bdc64925df8fd43e702a6197757",
+      "timestamp": 1797998501,
+      "txCount": 3950
     }
   ],
   "news": [
+    {
+      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+      "link": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+      "pubDate": "Wed, 23 Dec 2026 05:21:39 +0000"
+    },
     {
       "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
       "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
@@ -480,11 +485,6 @@
       "title": "Speculation isn't dying, it's relocating, crypto execs tell Coinbase CEO Armstrong",
       "link": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
       "pubDate": "Tue, 22 Dec 2026 06:27:57 +0000"
-    },
-    {
-      "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
-      "link": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
-      "pubDate": "Tue, 22 Dec 2026 05:28:05 +0000"
     }
   ]
 }
