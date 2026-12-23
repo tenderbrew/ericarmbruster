@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-23T05:52:15.868Z",
+  "fetchedAt": "2026-12-23T13:37:21.001Z",
   "price": {
-    "usd": 47025,
-    "time": 1798004723
+    "usd": 46911,
+    "time": 1798032908
   },
   "moves": {
-    "d1": -2.0766553087050887,
-    "d7": 6.8805181367381785,
-    "d30": -23.196335614811115
+    "d1": -2.314045235229434,
+    "d7": 6.6214138503460696,
+    "d30": -23.382526316350972
   },
   "history90d": [
     {
@@ -372,60 +372,85 @@
     },
     {
       "date": "2026-12-23",
-      "close": 47085.21283285903
+      "close": 46945.299083397695
     }
   ],
   "blocks": [
     {
-      "height": 981279,
-      "id": "0000000000000000000072daa518415c065ec87284623cf955cda17eb31c233f",
-      "timestamp": 1798003453,
-      "txCount": 5569
+      "height": 981309,
+      "id": "00000000000000000000e4d002ad419145acc3936a140c09ce5f4a9646aa5989",
+      "timestamp": 1798032541,
+      "txCount": 4065
     },
     {
-      "height": 981278,
-      "id": "00000000000000000000fa8569830c80f5a9576937aa51423db8300709f15408",
-      "timestamp": 1798003046,
-      "txCount": 6545
+      "height": 981308,
+      "id": "000000000000000000007abd76fe934e2ba69decc4b693b6631290215a34431b",
+      "timestamp": 1798031955,
+      "txCount": 3513
     },
     {
-      "height": 981277,
-      "id": "00000000000000000001acb064a3136820a0199a2ef0d285895685cfc6331931",
-      "timestamp": 1798003031,
-      "txCount": 2859
+      "height": 981307,
+      "id": "000000000000000000003444ecf96dda0ea9ca487825b6003a98126265d94a75",
+      "timestamp": 1798029385,
+      "txCount": 2501
     },
     {
-      "height": 981276,
-      "id": "00000000000000000001a35a5b329182fdfe8e3d5b3a0deb7c2052d913ef2b21",
-      "timestamp": 1798000972,
-      "txCount": 5449
+      "height": 981306,
+      "id": "00000000000000000001fa3b0a4334ea45c8e36c41a14fa662c7e77cbc9345ef",
+      "timestamp": 1798029132,
+      "txCount": 3640
     },
     {
-      "height": 981275,
-      "id": "00000000000000000000cfdd67db27d32d2378b3b7ca258ce703ab881d33b1c6",
-      "timestamp": 1798000478,
-      "txCount": 6005
+      "height": 981305,
+      "id": "000000000000000000011a60f93ec91b5cc508c395cbf5987d465e87dd662a76",
+      "timestamp": 1798028886,
+      "txCount": 3919
     },
     {
-      "height": 981274,
-      "id": "00000000000000000001b62aac61b452bda937f6c23588d9a92f26a895c3c306",
-      "timestamp": 1798000097,
-      "txCount": 5411
+      "height": 981304,
+      "id": "00000000000000000001964be1d053c5c297f2dfdfee7c3ce05b22bff6e44846",
+      "timestamp": 1798026052,
+      "txCount": 3786
     },
     {
-      "height": 981273,
-      "id": "00000000000000000001f0f70fedd8ea94ae8f93e5571bdb9360d9381440d7a5",
-      "timestamp": 1797999412,
-      "txCount": 4798
+      "height": 981303,
+      "id": "0000000000000000000026c6f6f3b5b19d86512b4ed6de73a410077bb3a77e0b",
+      "timestamp": 1798023357,
+      "txCount": 2969
     },
     {
-      "height": 981272,
-      "id": "000000000000000000000578ba7c4fc8a8e32bdc64925df8fd43e702a6197757",
-      "timestamp": 1797998501,
-      "txCount": 3950
+      "height": 981302,
+      "id": "000000000000000000016e8eae0e17984b11c82a15344daaf7af98ab6ba54f5f",
+      "timestamp": 1798022391,
+      "txCount": 3678
     }
   ],
   "news": [
+    {
+      "title": "Live updates: Bitcoin trading near $47,000 as fresh inflation data will keep Fed on hawkish path",
+      "link": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+      "pubDate": "Wed, 23 Dec 2026 12:56:21 +0000"
+    },
+    {
+      "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
+      "link": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
+      "pubDate": "Wed, 23 Dec 2026 12:09:01 +0000"
+    },
+    {
+      "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
+      "link": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+      "pubDate": "Wed, 23 Dec 2026 11:05:30 +0000"
+    },
+    {
+      "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+      "link": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+      "pubDate": "Wed, 23 Dec 2026 06:43:02 +0000"
+    },
+    {
+      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+      "link": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+      "pubDate": "Wed, 23 Dec 2026 06:02:31 +0000"
+    },
     {
       "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
       "link": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
@@ -460,31 +485,6 @@
       "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
       "link": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
       "pubDate": "Tue, 22 Dec 2026 12:23:21 +0000"
-    },
-    {
-      "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
-      "link": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
-      "pubDate": "Tue, 22 Dec 2026 11:55:12 +0000"
-    },
-    {
-      "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
-      "link": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
-      "pubDate": "Tue, 22 Dec 2026 09:32:09 +0000"
-    },
-    {
-      "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
-      "link": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
-      "pubDate": "Tue, 22 Dec 2026 08:10:47 +0000"
-    },
-    {
-      "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
-      "link": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
-      "pubDate": "Tue, 22 Dec 2026 07:55:26 +0000"
-    },
-    {
-      "title": "Speculation isn't dying, it's relocating, crypto execs tell Coinbase CEO Armstrong",
-      "link": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
-      "pubDate": "Tue, 22 Dec 2026 06:27:57 +0000"
     }
   ]
 }
