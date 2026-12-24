@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-24T01:23:13.904Z",
+  "fetchedAt": "2026-12-24T10:10:28.969Z",
   "price": {
-    "usd": 47126,
-    "time": 1798074908
+    "usd": 48207,
+    "time": 1798106706
   },
   "moves": {
-    "d1": 0.2567159718945833,
-    "d7": 5.253207477233124,
-    "d30": -21.139807118189047
+    "d1": 2.5564551809430514,
+    "d7": 7.667558733076785,
+    "d30": -19.330872167095436
   },
   "history90d": [
     {
@@ -372,60 +372,80 @@
     },
     {
       "date": "2026-12-24",
-      "close": 47117.663282240246
+      "close": 48203.450703008755
     }
   ],
   "blocks": [
     {
-      "height": 981369,
-      "id": "000000000000000000006d2024bd05264f89c07378132bc4aea0484a07fdf831",
-      "timestamp": 1798073638,
-      "txCount": 6794
+      "height": 981424,
+      "id": "00000000000000000001aa66319d14033c4dea425b64904bc9bf976f0c9354d9",
+      "timestamp": 1798106800,
+      "txCount": 4569
     },
     {
-      "height": 981368,
-      "id": "00000000000000000001337b97295da1eeee06e38699e45fe92420528441a4f9",
-      "timestamp": 1798073306,
-      "txCount": 5688
+      "height": 981423,
+      "id": "0000000000000000000035107aff7fc1264f525357e575ef4750fbd1e0cd54cd",
+      "timestamp": 1798106618,
+      "txCount": 4431
     },
     {
-      "height": 981367,
-      "id": "00000000000000000000f922961ac9bf33698e200b03664936e936ec3611a28c",
-      "timestamp": 1798072800,
-      "txCount": 5682
+      "height": 981422,
+      "id": "000000000000000000012233e463127ca56424a77e1405b3722cacf571ced7ba",
+      "timestamp": 1798105842,
+      "txCount": 3636
     },
     {
-      "height": 981366,
-      "id": "000000000000000000012445540fa66d512b87d41a2bc1b2636ee10722d2199b",
-      "timestamp": 1798072334,
-      "txCount": 6434
+      "height": 981421,
+      "id": "000000000000000000007b2c17fdc55dbca555e6478e07d2ea55056868b7b059",
+      "timestamp": 1798105766,
+      "txCount": 8147
     },
     {
-      "height": 981365,
-      "id": "0000000000000000000045c7b33d430974dfe06936103850d49b0a26d9ecd581",
-      "timestamp": 1798072225,
-      "txCount": 10410
+      "height": 981420,
+      "id": "000000000000000000011110e47416039bd7ca857a4447375bd3fe1df3274b86",
+      "timestamp": 1798105519,
+      "txCount": 5391
     },
     {
-      "height": 981364,
-      "id": "0000000000000000000017400aa987beb93392367a1a9a54024d9355daea96ff",
-      "timestamp": 1798072152,
-      "txCount": 3664
+      "height": 981419,
+      "id": "00000000000000000000cb29abf2f77007b6be9a6ca74f73161d72e82885c3c1",
+      "timestamp": 1798105157,
+      "txCount": 2965
     },
     {
-      "height": 981363,
-      "id": "00000000000000000000df402f4096cc61fdb8c3ad572c68abc2d2612edb0f58",
-      "timestamp": 1798070716,
-      "txCount": 4177
+      "height": 981418,
+      "id": "00000000000000000001f00d77b479c124ca5ea6674411a1085374fe8a8824fe",
+      "timestamp": 1798103994,
+      "txCount": 8723
     },
     {
-      "height": 981362,
-      "id": "000000000000000000014ede677b8ec7b4a633873bb35dda2d3b8b98371840ef",
-      "timestamp": 1798070022,
-      "txCount": 6106
+      "height": 981417,
+      "id": "00000000000000000001d5c68d9a57250f22057164feb8f01e21ccdf462a6d43",
+      "timestamp": 1798102439,
+      "txCount": 3415
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
+      "link": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
+      "pubDate": "Thu, 24 Dec 2026 07:41:12 +0000"
+    },
+    {
+      "title": "Experimental crypto projects are ditching decimals to let miners train AI",
+      "link": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
+      "pubDate": "Thu, 24 Dec 2026 06:12:18 +0000"
+    },
+    {
+      "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
+      "link": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
+      "pubDate": "Thu, 24 Dec 2026 05:59:43 +0000"
+    },
+    {
+      "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+      "link": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+      "pubDate": "Thu, 24 Dec 2026 05:28:15 +0000"
+    },
     {
       "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
       "link": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
@@ -465,26 +485,6 @@
       "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
       "link": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
       "pubDate": "Tue, 22 Dec 2026 16:39:20 +0000"
-    },
-    {
-      "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
-      "link": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
-      "pubDate": "Tue, 22 Dec 2026 16:28:39 +0000"
-    },
-    {
-      "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
-      "link": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
-      "pubDate": "Tue, 22 Dec 2026 13:42:49 +0000"
-    },
-    {
-      "title": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
-      "link": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
-      "pubDate": "Tue, 22 Dec 2026 12:58:36 +0000"
-    },
-    {
-      "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
-      "link": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
-      "pubDate": "Tue, 22 Dec 2026 12:23:21 +0000"
     }
   ]
 }
