@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-24T10:10:28.969Z",
+  "fetchedAt": "2026-12-24T18:40:44.372Z",
   "price": {
-    "usd": 48207,
-    "time": 1798106706
+    "usd": 48823,
+    "time": 1798137310
   },
   "moves": {
-    "d1": 2.5564551809430514,
-    "d7": 7.667558733076785,
-    "d30": -19.330872167095436
+    "d1": 3.866944868985467,
+    "d7": 9.043359263696304,
+    "d30": -18.30006372132886
   },
   "history90d": [
     {
@@ -372,60 +372,65 @@
     },
     {
       "date": "2026-12-24",
-      "close": 48203.450703008755
+      "close": 48602.25288473364
     }
   ],
   "blocks": [
     {
-      "height": 981424,
-      "id": "00000000000000000001aa66319d14033c4dea425b64904bc9bf976f0c9354d9",
-      "timestamp": 1798106800,
-      "txCount": 4569
+      "height": 981460,
+      "id": "0000000000000000000197a02f10c8dc6d91f29584a91c5269fd8e49200c710c",
+      "timestamp": 1798136670,
+      "txCount": 3403
     },
     {
-      "height": 981423,
-      "id": "0000000000000000000035107aff7fc1264f525357e575ef4750fbd1e0cd54cd",
-      "timestamp": 1798106618,
-      "txCount": 4431
+      "height": 981459,
+      "id": "00000000000000000000011a50612e0d1499ef97f2b8f1f5e9cba0db955e3e2e",
+      "timestamp": 1798135290,
+      "txCount": 1650
     },
     {
-      "height": 981422,
-      "id": "000000000000000000012233e463127ca56424a77e1405b3722cacf571ced7ba",
-      "timestamp": 1798105842,
-      "txCount": 3636
+      "height": 981458,
+      "id": "000000000000000000001c25d06bab8d2d5401482e691b5eed9eb6187f9984e5",
+      "timestamp": 1798135163,
+      "txCount": 1288
     },
     {
-      "height": 981421,
-      "id": "000000000000000000007b2c17fdc55dbca555e6478e07d2ea55056868b7b059",
-      "timestamp": 1798105766,
-      "txCount": 8147
+      "height": 981457,
+      "id": "000000000000000000014c86b75a4d5441bb01be03ed18cb0c105ec12bca53a9",
+      "timestamp": 1798134841,
+      "txCount": 488
     },
     {
-      "height": 981420,
-      "id": "000000000000000000011110e47416039bd7ca857a4447375bd3fe1df3274b86",
-      "timestamp": 1798105519,
-      "txCount": 5391
+      "height": 981456,
+      "id": "00000000000000000000102efdb8cb2667cd3bbe55e6b34aec68f8ece434a36d",
+      "timestamp": 1798134775,
+      "txCount": 2121
     },
     {
-      "height": 981419,
-      "id": "00000000000000000000cb29abf2f77007b6be9a6ca74f73161d72e82885c3c1",
-      "timestamp": 1798105157,
-      "txCount": 2965
+      "height": 981455,
+      "id": "00000000000000000000ad6fc93a239d0e1527279fded2e92ed3053f742ea5df",
+      "timestamp": 1798134582,
+      "txCount": 2437
     },
     {
-      "height": 981418,
-      "id": "00000000000000000001f00d77b479c124ca5ea6674411a1085374fe8a8824fe",
-      "timestamp": 1798103994,
-      "txCount": 8723
+      "height": 981454,
+      "id": "000000000000000000010ffcbe99adc10ef3edaecf3aba466cbf9393b90661c9",
+      "timestamp": 1798134180,
+      "txCount": 3535
     },
     {
-      "height": 981417,
-      "id": "00000000000000000001d5c68d9a57250f22057164feb8f01e21ccdf462a6d43",
-      "timestamp": 1798102439,
-      "txCount": 3415
+      "height": 981453,
+      "id": "00000000000000000001f3e5446f21f343d5e035b4892f5782ca1b80f3f9b915",
+      "timestamp": 1798133389,
+      "txCount": 2526
     }
   ],
   "news": [
+    {
+      "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+      "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+      "pubDate": "Thu, 24 Dec 2026 13:17:43 +0000"
+    },
     {
       "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
       "link": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
@@ -480,11 +485,6 @@
       "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
       "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
       "pubDate": "Tue, 22 Dec 2026 22:04:29 +0000"
-    },
-    {
-      "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
-      "link": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
-      "pubDate": "Tue, 22 Dec 2026 16:39:20 +0000"
     }
   ]
 }
