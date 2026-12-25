@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-25T01:16:03.446Z",
+  "fetchedAt": "2026-12-25T10:19:32.841Z",
   "price": {
-    "usd": 49480,
-    "time": 1798161009
+    "usd": 50369,
+    "time": 1798193706
   },
   "moves": {
-    "d1": 0.5651045598842774,
-    "d7": 8.234950370094097,
-    "d30": -18.044391817859662
+    "d1": 2.371943241245189,
+    "d7": 10.179592061262532,
+    "d30": -16.571907265031793
   },
   "history90d": [
     {
@@ -372,60 +372,75 @@
     },
     {
       "date": "2026-12-25",
-      "close": 49460.531469686204
+      "close": 50368.54441638924
     }
   ],
   "blocks": [
     {
-      "height": 981494,
-      "id": "00000000000000000000ac976c0048eeeadb35b54284df514bbdfba3e44bedb9",
-      "timestamp": 1798160680,
-      "txCount": 10697
+      "height": 981541,
+      "id": "00000000000000000001f2e4c0301ea8ea0259c4f2ac3bac42c9a0299eb306bc",
+      "timestamp": 1798193123,
+      "txCount": 2416
     },
     {
-      "height": 981493,
-      "id": "0000000000000000000182dc834083db3f6ab50a12da437ebf4686718aff9fe8",
-      "timestamp": 1798160610,
-      "txCount": 3550
+      "height": 981540,
+      "id": "00000000000000000001bd5355c60ffd7b24f9dc08cd8ec7342133fc54c0d409",
+      "timestamp": 1798193032,
+      "txCount": 3539
     },
     {
-      "height": 981492,
-      "id": "00000000000000000000e110d0b11ec243fd174fa23ee11f844a829ff6ddc4a7",
-      "timestamp": 1798159725,
-      "txCount": 4673
+      "height": 981539,
+      "id": "00000000000000000001a0211dd284bca2d80605c8ea8682270dd20da592245c",
+      "timestamp": 1798190693,
+      "txCount": 5259
     },
     {
-      "height": 981491,
-      "id": "000000000000000000001b533e692fb4edb9705f8ac8c7839158604e6163efa8",
-      "timestamp": 1798159044,
-      "txCount": 6287
+      "height": 981538,
+      "id": "0000000000000000000136a635ba84fda2d5b84a97efb052352bbeeb53bd9902",
+      "timestamp": 1798190249,
+      "txCount": 6001
     },
     {
-      "height": 981490,
-      "id": "000000000000000000001b3b6b91c5567f3d0a9e965c6fea17523182b5206126",
-      "timestamp": 1798158568,
-      "txCount": 4298
+      "height": 981537,
+      "id": "00000000000000000001a89ee2317addf506f6f49ef2afd52a091b269cc8a778",
+      "timestamp": 1798189151,
+      "txCount": 3885
     },
     {
-      "height": 981489,
-      "id": "000000000000000000016e4297cfa94c4a16d04ade86c0f226452ab3843d4b73",
-      "timestamp": 1798157486,
-      "txCount": 4854
+      "height": 981536,
+      "id": "000000000000000000004958b30fcd058c554a27fdb5a0e99a1d5880915cc3e8",
+      "timestamp": 1798189200,
+      "txCount": 7746
     },
     {
-      "height": 981488,
-      "id": "00000000000000000000beea64cdbe79b2197ab0489c61871ff97ee4d4d7ba20",
-      "timestamp": 1798156846,
-      "txCount": 5933
+      "height": 981535,
+      "id": "00000000000000000000878a8049ee90631bf873c59d30fd4504c7825c87612d",
+      "timestamp": 1798189004,
+      "txCount": 2729
     },
     {
-      "height": 981487,
-      "id": "000000000000000000005544a450f45af41343560c39402f89e2b8a4d06c2baf",
-      "timestamp": 1798156747,
-      "txCount": 1239
+      "height": 981534,
+      "id": "00000000000000000001ec7e450d4248fd8b6cdb27894541e4a59a5fbf4e10a5",
+      "timestamp": 1798188917,
+      "txCount": 3512
     }
   ],
   "news": [
+    {
+      "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
+      "link": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+      "pubDate": "Fri, 25 Dec 2026 09:37:58 +0000"
+    },
+    {
+      "title": "China moves to ban building, selling and even storing bitcoin mining machines",
+      "link": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
+      "pubDate": "Fri, 25 Dec 2026 06:45:19 +0000"
+    },
+    {
+      "title": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
+      "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+      "pubDate": "Fri, 25 Dec 2026 06:12:21 +0000"
+    },
     {
       "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
       "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
@@ -470,21 +485,6 @@
       "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
       "link": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
       "pubDate": "Wed, 23 Dec 2026 06:43:02 +0000"
-    },
-    {
-      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-      "link": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
-      "pubDate": "Wed, 23 Dec 2026 06:02:31 +0000"
-    },
-    {
-      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
-      "link": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
-      "pubDate": "Wed, 23 Dec 2026 05:21:39 +0000"
-    },
-    {
-      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-      "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-      "pubDate": "Tue, 22 Dec 2026 22:04:29 +0000"
     }
   ]
 }
