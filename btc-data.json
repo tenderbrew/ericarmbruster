@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-25T10:19:32.841Z",
+  "fetchedAt": "2026-12-25T18:40:25.558Z",
   "price": {
-    "usd": 50369,
-    "time": 1798193706
+    "usd": 49461,
+    "time": 1798223709
   },
   "moves": {
-    "d1": 2.371943241245189,
-    "d7": 10.179592061262532,
-    "d30": -16.571907265031793
+    "d1": 0.5264882101139179,
+    "d7": 8.193388849135497,
+    "d30": -18.075862241373418
   },
   "history90d": [
     {
@@ -372,60 +372,90 @@
     },
     {
       "date": "2026-12-25",
-      "close": 50368.54441638924
+      "close": 49442.423845953344
     }
   ],
   "blocks": [
     {
-      "height": 981541,
-      "id": "00000000000000000001f2e4c0301ea8ea0259c4f2ac3bac42c9a0299eb306bc",
-      "timestamp": 1798193123,
-      "txCount": 2416
+      "height": 981587,
+      "id": "0000000000000000000175c6b586bf31fbf147db0415f707ade77364207a2353",
+      "timestamp": 1798223652,
+      "txCount": 7940
     },
     {
-      "height": 981540,
-      "id": "00000000000000000001bd5355c60ffd7b24f9dc08cd8ec7342133fc54c0d409",
-      "timestamp": 1798193032,
-      "txCount": 3539
+      "height": 981586,
+      "id": "0000000000000000000072ea5b41692081fb1f2797ef1b142eca215051a4f37b",
+      "timestamp": 1798223129,
+      "txCount": 5653
     },
     {
-      "height": 981539,
-      "id": "00000000000000000001a0211dd284bca2d80605c8ea8682270dd20da592245c",
-      "timestamp": 1798190693,
-      "txCount": 5259
+      "height": 981585,
+      "id": "000000000000000000011300992c338ef0c0b1a8a1c5c4b8fea7b808714982be",
+      "timestamp": 1798222775,
+      "txCount": 8756
     },
     {
-      "height": 981538,
-      "id": "0000000000000000000136a635ba84fda2d5b84a97efb052352bbeeb53bd9902",
-      "timestamp": 1798190249,
-      "txCount": 6001
+      "height": 981584,
+      "id": "00000000000000000000d51ee2e84964dd4414e6d0126ee537d7e6922e6a06df",
+      "timestamp": 1798222766,
+      "txCount": 6213
     },
     {
-      "height": 981537,
-      "id": "00000000000000000001a89ee2317addf506f6f49ef2afd52a091b269cc8a778",
-      "timestamp": 1798189151,
-      "txCount": 3885
+      "height": 981583,
+      "id": "00000000000000000000c9b3d77cecf783a718805d9f57e4b7603c388537aeaf",
+      "timestamp": 1798222439,
+      "txCount": 2998
     },
     {
-      "height": 981536,
-      "id": "000000000000000000004958b30fcd058c554a27fdb5a0e99a1d5880915cc3e8",
-      "timestamp": 1798189200,
-      "txCount": 7746
+      "height": 981582,
+      "id": "0000000000000000000087704f57bb1fc139599858b359459a3c2e43cc7192eb",
+      "timestamp": 1798221384,
+      "txCount": 6414
     },
     {
-      "height": 981535,
-      "id": "00000000000000000000878a8049ee90631bf873c59d30fd4504c7825c87612d",
-      "timestamp": 1798189004,
-      "txCount": 2729
+      "height": 981581,
+      "id": "000000000000000000013692a08efcdd1ca39e321c6a4a8e8ad5d24d2732bd55",
+      "timestamp": 1798221171,
+      "txCount": 4720
     },
     {
-      "height": 981534,
-      "id": "00000000000000000001ec7e450d4248fd8b6cdb27894541e4a59a5fbf4e10a5",
-      "timestamp": 1798188917,
-      "txCount": 3512
+      "height": 981580,
+      "id": "00000000000000000000b2586cfa7685eb287cf882f69e1b196a32461751a283",
+      "timestamp": 1798220185,
+      "txCount": 4181
     }
   ],
   "news": [
+    {
+      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+      "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+      "pubDate": "Fri, 25 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+      "link": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+      "pubDate": "Fri, 25 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+      "link": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "pubDate": "Fri, 25 Dec 2026 14:24:30 +0000"
+    },
+    {
+      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+      "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000"
+    },
+    {
+      "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+      "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+      "pubDate": "Fri, 25 Dec 2026 12:30:00 +0000"
+    },
+    {
+      "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+      "link": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+      "pubDate": "Fri, 25 Dec 2026 11:30:00 +0000"
+    },
     {
       "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
       "link": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
@@ -437,7 +467,7 @@
       "pubDate": "Fri, 25 Dec 2026 06:45:19 +0000"
     },
     {
-      "title": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
+      "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
       "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
       "pubDate": "Fri, 25 Dec 2026 06:12:21 +0000"
     },
@@ -455,36 +485,6 @@
       "title": "Experimental crypto projects are ditching decimals to let miners train AI",
       "link": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
       "pubDate": "Thu, 24 Dec 2026 06:12:18 +0000"
-    },
-    {
-      "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
-      "link": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
-      "pubDate": "Thu, 24 Dec 2026 05:59:43 +0000"
-    },
-    {
-      "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
-      "link": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
-      "pubDate": "Thu, 24 Dec 2026 05:28:15 +0000"
-    },
-    {
-      "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
-      "link": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
-      "pubDate": "Wed, 23 Dec 2026 12:56:21 +0000"
-    },
-    {
-      "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
-      "link": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
-      "pubDate": "Wed, 23 Dec 2026 12:09:01 +0000"
-    },
-    {
-      "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
-      "link": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
-      "pubDate": "Wed, 23 Dec 2026 11:05:30 +0000"
-    },
-    {
-      "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
-      "link": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
-      "pubDate": "Wed, 23 Dec 2026 06:43:02 +0000"
     }
   ]
 }
