@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-12-24T18:40:44.372Z",
+  "fetchedAt": "2026-12-25T01:16:03.446Z",
   "price": {
-    "usd": 48823,
-    "time": 1798137310
+    "usd": 49480,
+    "time": 1798161009
   },
   "moves": {
-    "d1": 3.866944868985467,
-    "d7": 9.043359263696304,
-    "d30": -18.30006372132886
+    "d1": 0.5651045598842774,
+    "d7": 8.234950370094097,
+    "d30": -18.044391817859662
   },
   "history90d": [
-    {
-      "date": "2026-09-26",
-      "close": 84075.71659039952
-    },
     {
       "date": "2026-09-27",
       "close": 84416.7149816521
@@ -371,63 +367,67 @@
       "close": 47005.32981073412
     },
     {
-      "date": "2026-12-24",
-      "close": 48602.25288473364
+      "date": "2026-12-25",
+      "close": 49201.95749464543
+    },
+    {
+      "date": "2026-12-25",
+      "close": 49460.531469686204
     }
   ],
   "blocks": [
     {
-      "height": 981460,
-      "id": "0000000000000000000197a02f10c8dc6d91f29584a91c5269fd8e49200c710c",
-      "timestamp": 1798136670,
-      "txCount": 3403
+      "height": 981494,
+      "id": "00000000000000000000ac976c0048eeeadb35b54284df514bbdfba3e44bedb9",
+      "timestamp": 1798160680,
+      "txCount": 10697
     },
     {
-      "height": 981459,
-      "id": "00000000000000000000011a50612e0d1499ef97f2b8f1f5e9cba0db955e3e2e",
-      "timestamp": 1798135290,
-      "txCount": 1650
+      "height": 981493,
+      "id": "0000000000000000000182dc834083db3f6ab50a12da437ebf4686718aff9fe8",
+      "timestamp": 1798160610,
+      "txCount": 3550
     },
     {
-      "height": 981458,
-      "id": "000000000000000000001c25d06bab8d2d5401482e691b5eed9eb6187f9984e5",
-      "timestamp": 1798135163,
-      "txCount": 1288
+      "height": 981492,
+      "id": "00000000000000000000e110d0b11ec243fd174fa23ee11f844a829ff6ddc4a7",
+      "timestamp": 1798159725,
+      "txCount": 4673
     },
     {
-      "height": 981457,
-      "id": "000000000000000000014c86b75a4d5441bb01be03ed18cb0c105ec12bca53a9",
-      "timestamp": 1798134841,
-      "txCount": 488
+      "height": 981491,
+      "id": "000000000000000000001b533e692fb4edb9705f8ac8c7839158604e6163efa8",
+      "timestamp": 1798159044,
+      "txCount": 6287
     },
     {
-      "height": 981456,
-      "id": "00000000000000000000102efdb8cb2667cd3bbe55e6b34aec68f8ece434a36d",
-      "timestamp": 1798134775,
-      "txCount": 2121
+      "height": 981490,
+      "id": "000000000000000000001b3b6b91c5567f3d0a9e965c6fea17523182b5206126",
+      "timestamp": 1798158568,
+      "txCount": 4298
     },
     {
-      "height": 981455,
-      "id": "00000000000000000000ad6fc93a239d0e1527279fded2e92ed3053f742ea5df",
-      "timestamp": 1798134582,
-      "txCount": 2437
+      "height": 981489,
+      "id": "000000000000000000016e4297cfa94c4a16d04ade86c0f226452ab3843d4b73",
+      "timestamp": 1798157486,
+      "txCount": 4854
     },
     {
-      "height": 981454,
-      "id": "000000000000000000010ffcbe99adc10ef3edaecf3aba466cbf9393b90661c9",
-      "timestamp": 1798134180,
-      "txCount": 3535
+      "height": 981488,
+      "id": "00000000000000000000beea64cdbe79b2197ab0489c61871ff97ee4d4d7ba20",
+      "timestamp": 1798156846,
+      "txCount": 5933
     },
     {
-      "height": 981453,
-      "id": "00000000000000000001f3e5446f21f343d5e035b4892f5782ca1b80f3f9b915",
-      "timestamp": 1798133389,
-      "txCount": 2526
+      "height": 981487,
+      "id": "000000000000000000005544a450f45af41343560c39402f89e2b8a4d06c2baf",
+      "timestamp": 1798156747,
+      "txCount": 1239
     }
   ],
   "news": [
     {
-      "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+      "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
       "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
       "pubDate": "Thu, 24 Dec 2026 13:17:43 +0000"
     },
