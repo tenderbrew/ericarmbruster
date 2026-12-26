@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-26T01:05:37.815Z",
+  "fetchedAt": "2026-12-26T09:47:49.555Z",
   "price": {
-    "usd": 49835,
-    "time": 1798247106
+    "usd": 48962,
+    "time": 1798278309
   },
   "moves": {
-    "d1": -0.051911187143338644,
-    "d7": 5.935216848221714,
-    "d30": -17.642253737064085
+    "d1": -1.8027826937877411,
+    "d7": 4.0794639775786345,
+    "d30": -19.084980986738863
   },
   "history90d": [
     {
@@ -372,60 +372,65 @@
     },
     {
       "date": "2026-12-26",
-      "close": 49847.656414268036
+      "close": 48966.14968293652
     }
   ],
   "blocks": [
     {
-      "height": 981622,
-      "id": "00000000000000000001af5aa14c48795a96de8a97892bad9b30c42fc15c2667",
-      "timestamp": 1798246910,
-      "txCount": 10937
+      "height": 981671,
+      "id": "00000000000000000000a3cb3d539c25567bd5650a202d6ad4363895bebbe623",
+      "timestamp": 1798278442,
+      "txCount": 4168
     },
     {
-      "height": 981621,
-      "id": "00000000000000000001579339be30a29ad44e0cedb04bb2c9000f2878c4d409",
-      "timestamp": 1798246854,
-      "txCount": 9908
+      "height": 981670,
+      "id": "000000000000000000018d97f601b6450372ddfa878e89eb060c5b015b5a7701",
+      "timestamp": 1798277535,
+      "txCount": 3553
     },
     {
-      "height": 981620,
-      "id": "0000000000000000000027420bcd572837f4938526a9456b3e673df43a115ee3",
-      "timestamp": 1798246680,
-      "txCount": 9978
+      "height": 981669,
+      "id": "00000000000000000000fb909d8070172cc746537baa097e19d5a468d47c9c5c",
+      "timestamp": 1798275880,
+      "txCount": 4908
     },
     {
-      "height": 981619,
-      "id": "0000000000000000000107d087f8e855e193d7fcd4ca1047f772630ac1b30e5a",
-      "timestamp": 1798246435,
-      "txCount": 3875
+      "height": 981668,
+      "id": "00000000000000000000363bdcf7b03aa2bb2de982c373a6b54baf973d37f21a",
+      "timestamp": 1798275073,
+      "txCount": 1761
     },
     {
-      "height": 981618,
-      "id": "00000000000000000001f59d99b37c9a89cbba0886ad5e14e130113dbbb78e3e",
-      "timestamp": 1798245907,
-      "txCount": 6300
+      "height": 981667,
+      "id": "00000000000000000000144fb37d5348a7f88fb5d9c912cc21dc5651efe41133",
+      "timestamp": 1798274435,
+      "txCount": 6927
     },
     {
-      "height": 981617,
-      "id": "000000000000000000009f2fc12139c7f4ecaf7d9abb5ce586b1410329fcb71e",
-      "timestamp": 1798245404,
-      "txCount": 4678
+      "height": 981666,
+      "id": "000000000000000000000b1f4a43aeffe658cb4fe6e19981ecfab988c986b1f6",
+      "timestamp": 1798274335,
+      "txCount": 8175
     },
     {
-      "height": 981616,
-      "id": "0000000000000000000072bb80767efc1bf24daceaff8d86f3b092a9ed83a1c9",
-      "timestamp": 1798244669,
-      "txCount": 7112
+      "height": 981665,
+      "id": "00000000000000000001074711f1331a234492e48741b9dc056403a162ad388c",
+      "timestamp": 1798273443,
+      "txCount": 6166
     },
     {
-      "height": 981615,
-      "id": "00000000000000000001e2d05eb100966637c4a255694a9fdc953add01c88d72",
-      "timestamp": 1798244401,
-      "txCount": 7240
+      "height": 981664,
+      "id": "0000000000000000000055e39ec11e85d65cef2562a7751bc39fcfe613f5532a",
+      "timestamp": 1798273053,
+      "txCount": 4729
     }
   ],
   "news": [
+    {
+      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+      "pubDate": "Sat, 26 Dec 2026 02:00:00 +0000"
+    },
     {
       "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
       "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
@@ -480,11 +485,6 @@
       "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
       "link": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
       "pubDate": "Thu, 24 Dec 2026 07:41:12 +0000"
-    },
-    {
-      "title": "Experimental crypto projects are ditching decimals to let miners train AI",
-      "link": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
-      "pubDate": "Thu, 24 Dec 2026 06:12:18 +0000"
     }
   ]
 }
