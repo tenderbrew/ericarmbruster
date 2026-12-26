@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-26T09:47:49.555Z",
+  "fetchedAt": "2026-12-26T17:38:01.406Z",
   "price": {
-    "usd": 48962,
-    "time": 1798278309
+    "usd": 49381,
+    "time": 1798306506
   },
   "moves": {
-    "d1": -1.8027826937877411,
-    "d7": 4.0794639775786345,
-    "d30": -19.084980986738863
+    "d1": -0.9624445938060666,
+    "d7": 4.970140326718897,
+    "d30": -18.392538011236304
   },
   "history90d": [
     {
@@ -372,60 +372,70 @@
     },
     {
       "date": "2026-12-26",
-      "close": 48966.14968293652
+      "close": 49357.77422750826
     }
   ],
   "blocks": [
     {
-      "height": 981671,
-      "id": "00000000000000000000a3cb3d539c25567bd5650a202d6ad4363895bebbe623",
-      "timestamp": 1798278442,
-      "txCount": 4168
+      "height": 981710,
+      "id": "000000000000000000012c663ba30c3df38605e09a90649778ba4c2ffdbb4ab0",
+      "timestamp": 1798305439,
+      "txCount": 6600
     },
     {
-      "height": 981670,
-      "id": "000000000000000000018d97f601b6450372ddfa878e89eb060c5b015b5a7701",
-      "timestamp": 1798277535,
-      "txCount": 3553
+      "height": 981709,
+      "id": "000000000000000000001c2f88023896834fd9ed295957f6b0a91d6d029d279a",
+      "timestamp": 1798305059,
+      "txCount": 7368
     },
     {
-      "height": 981669,
-      "id": "00000000000000000000fb909d8070172cc746537baa097e19d5a468d47c9c5c",
-      "timestamp": 1798275880,
-      "txCount": 4908
+      "height": 981708,
+      "id": "0000000000000000000188fa4b94158010b0a77bfd7214ae4e601244b076287d",
+      "timestamp": 1798305176,
+      "txCount": 6015
     },
     {
-      "height": 981668,
-      "id": "00000000000000000000363bdcf7b03aa2bb2de982c373a6b54baf973d37f21a",
-      "timestamp": 1798275073,
-      "txCount": 1761
+      "height": 981707,
+      "id": "000000000000000000011f7a3b8dac5879d5d0551a8c7682132012fdff7e5a34",
+      "timestamp": 1798303994,
+      "txCount": 7234
     },
     {
-      "height": 981667,
-      "id": "00000000000000000000144fb37d5348a7f88fb5d9c912cc21dc5651efe41133",
-      "timestamp": 1798274435,
-      "txCount": 6927
+      "height": 981706,
+      "id": "000000000000000000019d71a60598f6089cd349708acc2031c5925ece484a18",
+      "timestamp": 1798303807,
+      "txCount": 5918
     },
     {
-      "height": 981666,
-      "id": "000000000000000000000b1f4a43aeffe658cb4fe6e19981ecfab988c986b1f6",
-      "timestamp": 1798274335,
-      "txCount": 8175
+      "height": 981705,
+      "id": "00000000000000000001444f47c9a16eb48d54d0ceeed0d41efef7c057bac718",
+      "timestamp": 1798303257,
+      "txCount": 4446
     },
     {
-      "height": 981665,
-      "id": "00000000000000000001074711f1331a234492e48741b9dc056403a162ad388c",
-      "timestamp": 1798273443,
-      "txCount": 6166
+      "height": 981704,
+      "id": "000000000000000000012dbdcc992e18a2c5ee46d7f7c3415c50fb83efee4507",
+      "timestamp": 1798302843,
+      "txCount": 2087
     },
     {
-      "height": 981664,
-      "id": "0000000000000000000055e39ec11e85d65cef2562a7751bc39fcfe613f5532a",
-      "timestamp": 1798273053,
-      "txCount": 4729
+      "height": 981703,
+      "id": "00000000000000000000b27258533a29761f27144aafa828ee27292eb21d0cc5",
+      "timestamp": 1798302117,
+      "txCount": 5273
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+      "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+      "pubDate": "Sat, 26 Dec 2026 17:30:00 +0000"
+    },
+    {
+      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+      "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+      "pubDate": "Sat, 26 Dec 2026 12:30:00 +0000"
+    },
     {
       "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
       "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
@@ -475,16 +485,6 @@
       "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
       "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
       "pubDate": "Fri, 25 Dec 2026 06:12:21 +0000"
-    },
-    {
-      "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
-      "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
-      "pubDate": "Thu, 24 Dec 2026 13:17:43 +0000"
-    },
-    {
-      "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
-      "link": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
-      "pubDate": "Thu, 24 Dec 2026 07:41:12 +0000"
     }
   ]
 }
