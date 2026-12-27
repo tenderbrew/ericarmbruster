@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-27T13:02:52.858Z",
+  "fetchedAt": "2026-12-27T19:40:27.758Z",
   "price": {
-    "usd": 49813,
-    "time": 1798376119
+    "usd": 50121,
+    "time": 1798400127
   },
   "moves": {
-    "d1": 1.0340883083910235,
-    "d7": 7.317579817243414,
-    "d30": -16.800381982364975
+    "d1": 1.658794694253829,
+    "d7": 7.981137815832362,
+    "d30": -16.285948353604773
   },
   "history90d": [
     {
@@ -372,60 +372,65 @@
     },
     {
       "date": "2026-12-27",
-      "close": 49780.66433132975
+      "close": 50152.258711625684
     }
   ],
   "blocks": [
     {
-      "height": 981836,
-      "id": "000000000000000000001c99d25c1bc521dc53937835dd38a1f7ded5c2e03051",
-      "timestamp": 1798375897,
-      "txCount": 6624
+      "height": 981880,
+      "id": "00000000000000000000924508c067762f3ee1db5c22da5eefb1003eabeb656c",
+      "timestamp": 1798399532,
+      "txCount": 2086
     },
     {
-      "height": 981835,
-      "id": "00000000000000000001749aef2afd9ba337552c632e118fed7dbb020115c05b",
-      "timestamp": 1798375698,
-      "txCount": 9607
+      "height": 981879,
+      "id": "00000000000000000000da9bc2c1dc8935aef3f7848e85f20f169310d974d296",
+      "timestamp": 1798399334,
+      "txCount": 1505
     },
     {
-      "height": 981834,
-      "id": "00000000000000000000051c8abd9feea2fd7fb6f92e57ac949d5a7ce15db0fd",
-      "timestamp": 1798375384,
-      "txCount": 6823
+      "height": 981878,
+      "id": "000000000000000000012c09b9847aa78a93db39c45927998ca64c7e7610d470",
+      "timestamp": 1798399209,
+      "txCount": 3092
     },
     {
-      "height": 981833,
-      "id": "00000000000000000000cac1b17f0cde2114f532fee0a2519dd0a617327ebc12",
-      "timestamp": 1798375272,
-      "txCount": 4164
+      "height": 981877,
+      "id": "00000000000000000000008ef1f48bb08e4e0cc12800c69cc5a8bbb0b6ac3ab5",
+      "timestamp": 1798397642,
+      "txCount": 3378
     },
     {
-      "height": 981832,
-      "id": "00000000000000000001b32aba20a7af7d5e02c5c3e6687765c7cc63125c3c2f",
-      "timestamp": 1798374300,
-      "txCount": 7368
+      "height": 981876,
+      "id": "0000000000000000000202565913b3612f32c008978982d21461de3587f71d6a",
+      "timestamp": 1798397483,
+      "txCount": 2625
     },
     {
-      "height": 981831,
-      "id": "0000000000000000000174c5f41c162e79b830e830c88d12baa12f857d214cc0",
-      "timestamp": 1798374038,
-      "txCount": 5673
+      "height": 981875,
+      "id": "00000000000000000002238327463adce3e89557b917234bd85084ccdeaba7df",
+      "timestamp": 1798396888,
+      "txCount": 3025
     },
     {
-      "height": 981830,
-      "id": "000000000000000000007a35f40823e5085707b18c5419bd88584d108026b135",
-      "timestamp": 1798373265,
-      "txCount": 3852
+      "height": 981874,
+      "id": "000000000000000000009d570de70467847dbca093001271ae242fd48b4a4cd7",
+      "timestamp": 1798395300,
+      "txCount": 3456
     },
     {
-      "height": 981829,
-      "id": "00000000000000000001c0527b9b2e616bbf27500022405a82b380a25db89519",
-      "timestamp": 1798372836,
-      "txCount": 3154
+      "height": 981873,
+      "id": "00000000000000000000bce47b6246bf8cd6cd2683aaa76743d192fa6407fe1c",
+      "timestamp": 1798393454,
+      "txCount": 4470
     }
   ],
   "news": [
+    {
+      "title": "How to talk to journalists: State of Crypto",
+      "link": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+      "pubDate": "Sun, 27 Dec 2026 19:30:00 +0000"
+    },
     {
       "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
       "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
@@ -480,11 +485,6 @@
       "title": "China moves to ban building, selling and even storing bitcoin mining machines",
       "link": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
       "pubDate": "Fri, 25 Dec 2026 06:45:19 +0000"
-    },
-    {
-      "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
-      "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
-      "pubDate": "Fri, 25 Dec 2026 06:12:21 +0000"
     }
   ]
 }
