@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-28T00:58:33.428Z",
+  "fetchedAt": "2026-12-28T11:14:42.735Z",
   "price": {
-    "usd": 49113,
-    "time": 1798419332
+    "usd": 48246,
+    "time": 1798456213
   },
   "moves": {
-    "d1": -0.2528885229406419,
-    "d7": 9.151137479073368,
-    "d30": -17.222651069570873
+    "d1": -2.0137409581535315,
+    "d7": 7.22427420062659,
+    "d30": -18.683933449443447
   },
   "history90d": [
     {
@@ -372,60 +372,95 @@
     },
     {
       "date": "2026-12-28",
-      "close": 49132.77724137527
+      "close": 48340.80533219153
     }
   ],
   "blocks": [
     {
-      "height": 981912,
-      "id": "00000000000000000000a109885deb3303b0d74474ebd897999bbdc1b9e367a3",
-      "timestamp": 1798418811,
-      "txCount": 5439
+      "height": 981994,
+      "id": "00000000000000000000737aa92de1450be82d500706ab6c63e5bba944b67c47",
+      "timestamp": 1798455899,
+      "txCount": 5236
     },
     {
-      "height": 981911,
-      "id": "000000000000000000019b6a2c29867bd4a8cd8730448e3f139f935de2c1535e",
-      "timestamp": 1798416924,
-      "txCount": 3173
+      "height": 981993,
+      "id": "0000000000000000000183354e203cf4d7cb7ee4e1ebaf5e75338137662c8128",
+      "timestamp": 1798455134,
+      "txCount": 5524
     },
     {
-      "height": 981910,
-      "id": "00000000000000000001bab74db2f3675eff5a4432a346895c98f6d5a83ef9b1",
-      "timestamp": 1798416905,
-      "txCount": 6878
+      "height": 981992,
+      "id": "0000000000000000000010c53be2ad371681d792608f3763b6dbe97c8d61e1f8",
+      "timestamp": 1798454389,
+      "txCount": 7250
     },
     {
-      "height": 981909,
-      "id": "000000000000000000016efb3551068f2a5c17c4794a1cf6d02d0418f180744e",
-      "timestamp": 1798416653,
-      "txCount": 7845
+      "height": 981991,
+      "id": "000000000000000000014658faaccbc53d31451c32d463f44ced1b8baa8078fc",
+      "timestamp": 1798454341,
+      "txCount": 772
     },
     {
-      "height": 981908,
-      "id": "00000000000000000001f3a1f1952866b1be9bc16dad0fd2a637f772650aa7b1",
-      "timestamp": 1798416040,
-      "txCount": 3727
+      "height": 981990,
+      "id": "00000000000000000000b61cca8c06b05b3270feb7cab364c5f5f5fff3c438fb",
+      "timestamp": 1798454093,
+      "txCount": 10192
     },
     {
-      "height": 981907,
-      "id": "00000000000000000001af2382bbe003fee5c0059d37649b771b273792858ef1",
-      "timestamp": 1798415670,
-      "txCount": 4264
+      "height": 981989,
+      "id": "000000000000000000010ed1d42913a46911138531ce17ef5b1b6d75d3accf8b",
+      "timestamp": 1798453850,
+      "txCount": 6856
     },
     {
-      "height": 981906,
-      "id": "00000000000000000000bb9d182912067220e4e3fbe0b728da2c514c059a952d",
-      "timestamp": 1798414756,
-      "txCount": 4210
+      "height": 981988,
+      "id": "000000000000000000005140027a3acf78c6eab2f358a3c5831541480c446af6",
+      "timestamp": 1798453698,
+      "txCount": 4959
     },
     {
-      "height": 981905,
-      "id": "00000000000000000001028b3bf797639a89e490715376e5a24af95d3e76c832",
-      "timestamp": 1798414766,
-      "txCount": 2287
+      "height": 981987,
+      "id": "00000000000000000001664cd81d4476fa9766db9d1ef131cc13d9d8a7e93669",
+      "timestamp": 1798453118,
+      "txCount": 4258
     }
   ],
   "news": [
+    {
+      "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+      "link": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
+      "pubDate": "Mon, 28 Dec 2026 10:20:49 +0000"
+    },
+    {
+      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+      "link": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+      "pubDate": "Mon, 28 Dec 2026 08:35:30 +0000"
+    },
+    {
+      "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
+      "link": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+      "pubDate": "Mon, 28 Dec 2026 07:54:30 +0000"
+    },
+    {
+      "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
+      "link": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
+      "pubDate": "Mon, 28 Dec 2026 07:07:51 +0000"
+    },
+    {
+      "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
+      "link": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+      "pubDate": "Mon, 28 Dec 2026 05:31:28 +0000"
+    },
+    {
+      "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+      "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+      "pubDate": "Mon, 28 Dec 2026 05:08:50 +0000"
+    },
+    {
+      "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+      "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+      "pubDate": "Mon, 28 Dec 2026 04:04:25 +0000"
+    },
     {
       "title": "How to talk to journalists: State of Crypto",
       "link": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
@@ -450,41 +485,6 @@
       "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
       "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
       "pubDate": "Fri, 25 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
-      "link": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
-      "pubDate": "Fri, 25 Dec 2026 15:00:00 +0000"
-    },
-    {
-      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
-      "link": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
-      "pubDate": "Fri, 25 Dec 2026 14:24:30 +0000"
-    },
-    {
-      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
-      "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
-      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000"
-    },
-    {
-      "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
-      "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
-      "pubDate": "Fri, 25 Dec 2026 12:30:00 +0000"
-    },
-    {
-      "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
-      "link": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
-      "pubDate": "Fri, 25 Dec 2026 11:30:00 +0000"
-    },
-    {
-      "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
-      "link": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
-      "pubDate": "Fri, 25 Dec 2026 09:37:58 +0000"
-    },
-    {
-      "title": "China moves to ban building, selling and even storing bitcoin mining machines",
-      "link": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
-      "pubDate": "Fri, 25 Dec 2026 06:45:19 +0000"
     }
   ]
 }
