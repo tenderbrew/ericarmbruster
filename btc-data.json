@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-28T11:14:42.735Z",
+  "fetchedAt": "2026-12-28T22:20:38.738Z",
   "price": {
-    "usd": 48246,
-    "time": 1798456213
+    "usd": 48647,
+    "time": 1798496134
   },
   "moves": {
-    "d1": -2.0137409581535315,
-    "d7": 7.22427420062659,
-    "d30": -18.683933449443447
+    "d1": -1.1993213197217356,
+    "d7": 8.11547624752067,
+    "d30": -18.008069280667314
   },
   "history90d": [
     {
@@ -372,60 +372,65 @@
     },
     {
       "date": "2026-12-28",
-      "close": 48340.80533219153
+      "close": 48629.365197176274
     }
   ],
   "blocks": [
     {
-      "height": 981994,
-      "id": "00000000000000000000737aa92de1450be82d500706ab6c63e5bba944b67c47",
-      "timestamp": 1798455899,
-      "txCount": 5236
+      "height": 982068,
+      "id": "00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7",
+      "timestamp": 1798496335,
+      "txCount": 2248
     },
     {
-      "height": 981993,
-      "id": "0000000000000000000183354e203cf4d7cb7ee4e1ebaf5e75338137662c8128",
-      "timestamp": 1798455134,
-      "txCount": 5524
+      "height": 982067,
+      "id": "000000000000000000016fe9696a5b95b1d09c2bafda1f25016dcc80d22749f7",
+      "timestamp": 1798496075,
+      "txCount": 3737
     },
     {
-      "height": 981992,
-      "id": "0000000000000000000010c53be2ad371681d792608f3763b6dbe97c8d61e1f8",
-      "timestamp": 1798454389,
-      "txCount": 7250
+      "height": 982066,
+      "id": "000000000000000000022461a4b9170ab80527f1f5219099e710b7978d9ac8e8",
+      "timestamp": 1798496254,
+      "txCount": 3892
     },
     {
-      "height": 981991,
-      "id": "000000000000000000014658faaccbc53d31451c32d463f44ced1b8baa8078fc",
-      "timestamp": 1798454341,
-      "txCount": 772
+      "height": 982065,
+      "id": "00000000000000000000cc5a2869af12927f6f2cde72f31bcb7f8d4d258ea019",
+      "timestamp": 1798494963,
+      "txCount": 3615
     },
     {
-      "height": 981990,
-      "id": "00000000000000000000b61cca8c06b05b3270feb7cab364c5f5f5fff3c438fb",
-      "timestamp": 1798454093,
-      "txCount": 10192
+      "height": 982064,
+      "id": "000000000000000000020e978152f345f1dd761fc5e1a87584f15517ca83106c",
+      "timestamp": 1798492024,
+      "txCount": 2195
     },
     {
-      "height": 981989,
-      "id": "000000000000000000010ed1d42913a46911138531ce17ef5b1b6d75d3accf8b",
-      "timestamp": 1798453850,
-      "txCount": 6856
+      "height": 982063,
+      "id": "000000000000000000017d68482fe811c24a9e11a126b8c3925007fce9026a68",
+      "timestamp": 1798491581,
+      "txCount": 3058
     },
     {
-      "height": 981988,
-      "id": "000000000000000000005140027a3acf78c6eab2f358a3c5831541480c446af6",
-      "timestamp": 1798453698,
-      "txCount": 4959
+      "height": 982062,
+      "id": "0000000000000000000091c176a34d6e0eeb3cd32d8b242515db9b2746228ff3",
+      "timestamp": 1798490232,
+      "txCount": 6558
     },
     {
-      "height": 981987,
-      "id": "00000000000000000001664cd81d4476fa9766db9d1ef131cc13d9d8a7e93669",
-      "timestamp": 1798453118,
-      "txCount": 4258
+      "height": 982061,
+      "id": "00000000000000000001daec543959be0d70f7fcf6875f35b00ff10db57ae94c",
+      "timestamp": 1798489970,
+      "txCount": 7973
     }
   ],
   "news": [
+    {
+      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+      "link": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+      "pubDate": "Mon, 28 Dec 2026 20:34:24 +0000"
+    },
     {
       "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
       "link": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
@@ -480,11 +485,6 @@
       "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
       "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
       "pubDate": "Sat, 26 Dec 2026 02:00:00 +0000"
-    },
-    {
-      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
-      "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
-      "pubDate": "Fri, 25 Dec 2026 17:00:00 +0000"
     }
   ]
 }
