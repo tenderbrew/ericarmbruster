@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-29T17:10:37.888Z",
+  "fetchedAt": "2026-12-29T23:29:45.396Z",
   "price": {
-    "usd": 48132,
-    "time": 1798563943
+    "usd": 48066,
+    "time": 1798586725
   },
   "moves": {
-    "d1": -1.7489956399253326,
-    "d7": 0.2285258199129503,
-    "d30": -19.729883054753593
+    "d1": -1.8837202781652684,
+    "d7": 0.09108954666201541,
+    "d30": -19.83995177656831
   },
   "history90d": [
     {
@@ -372,60 +372,65 @@
     },
     {
       "date": "2026-12-29",
-      "close": 48120.113554460426
+      "close": 48075.254786981226
     }
   ],
   "blocks": [
     {
-      "height": 982195,
-      "id": "00000000000000000001f57f219154af3126a2098b91be14a95434d8c7d1aeb6",
-      "timestamp": 1798563722,
-      "txCount": 3467
+      "height": 982222,
+      "id": "00000000000000000001118ef9a6c9a6c2b6cda9a7125e07ea601d37e42b5c83",
+      "timestamp": 1798586879,
+      "txCount": 3632
     },
     {
-      "height": 982194,
-      "id": "000000000000000000010fe55d5c84cac9ba69fb42b1713461be9b6a769d1213",
-      "timestamp": 1798562504,
-      "txCount": 3775
+      "height": 982221,
+      "id": "0000000000000000000222ef1ff147a072ec9e0c02a2b18863aa6db75c293bd6",
+      "timestamp": 1798586168,
+      "txCount": 8889
     },
     {
-      "height": 982193,
-      "id": "00000000000000000002078201c8e640c8bd94c88b6d0b20df1dbded92897b97",
-      "timestamp": 1798562089,
-      "txCount": 3023
+      "height": 982220,
+      "id": "00000000000000000000d49f8396e2eef46b91809ee94783a4691ec9fe12f641",
+      "timestamp": 1798586154,
+      "txCount": 3452
     },
     {
-      "height": 982192,
-      "id": "0000000000000000000041231a88a695c88085bf3f1ceb68ed64fa07118d4a5e",
-      "timestamp": 1798561275,
-      "txCount": 5248
+      "height": 982219,
+      "id": "000000000000000000003ba2fb1f7a691915e594d39140a7558ebfc5c316eff8",
+      "timestamp": 1798584613,
+      "txCount": 3858
     },
     {
-      "height": 982191,
-      "id": "0000000000000000000157635c7e2093ed82c054c45ef5ddd875c5361ca9183e",
-      "timestamp": 1798560751,
-      "txCount": 3985
+      "height": 982218,
+      "id": "000000000000000000022c3dc3720a786f26b31bbbc224f9ec16025e3938e17e",
+      "timestamp": 1798584119,
+      "txCount": 2816
     },
     {
-      "height": 982190,
-      "id": "000000000000000000013683487de921378738a2b4bc6ee9cd082e4cb2c92f5a",
-      "timestamp": 1798560462,
-      "txCount": 3133
+      "height": 982217,
+      "id": "0000000000000000000075c3acc75ddb1198ddd69312f863e5b493e3d4d6e44c",
+      "timestamp": 1798583478,
+      "txCount": 2960
     },
     {
-      "height": 982189,
-      "id": "00000000000000000000552209081fb8609b3701b59db164229d776165f6b38a",
-      "timestamp": 1798560047,
-      "txCount": 3541
+      "height": 982216,
+      "id": "00000000000000000000f34db61e5e30461d3490c93afb7460366d56338355e1",
+      "timestamp": 1798582506,
+      "txCount": 3214
     },
     {
-      "height": 982188,
-      "id": "0000000000000000000042c783f4cb012ff8ee78ba64419e9dd3ee575f82b4aa",
-      "timestamp": 1798558944,
-      "txCount": 3987
+      "height": 982215,
+      "id": "0000000000000000000192ac2732a0b1761daa70d454ba1860e299f930613909",
+      "timestamp": 1798582364,
+      "txCount": 3984
     }
   ],
   "news": [
+    {
+      "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
+      "link": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
+      "pubDate": "Tue, 29 Dec 2026 19:11:41 +0000"
+    },
     {
       "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
       "link": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
@@ -480,11 +485,6 @@
       "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
       "link": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
       "pubDate": "Mon, 28 Dec 2026 07:54:30 +0000"
-    },
-    {
-      "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
-      "link": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
-      "pubDate": "Mon, 28 Dec 2026 07:07:51 +0000"
     }
   ]
 }
