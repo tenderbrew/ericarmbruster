@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-12-28T22:20:38.738Z",
+  "fetchedAt": "2026-12-29T06:57:52.611Z",
   "price": {
-    "usd": 48647,
-    "time": 1798496134
+    "usd": 48932,
+    "time": 1798527318
   },
   "moves": {
-    "d1": -1.1993213197217356,
-    "d7": 8.11547624752067,
-    "d30": -18.008069280667314
+    "d1": -0.11596972186541654,
+    "d7": 1.8944200411364687,
+    "d30": -18.39571672972664
   },
   "history90d": [
-    {
-      "date": "2026-09-30",
-      "close": 83640.10160067653
-    },
     {
       "date": "2026-10-01",
       "close": 83576.13460018387
@@ -371,61 +367,80 @@
       "close": 49237.51602701338
     },
     {
-      "date": "2026-12-28",
-      "close": 48629.365197176274
+      "date": "2026-12-29",
+      "close": 48988.812189241035
+    },
+    {
+      "date": "2026-12-29",
+      "close": 48911.43027365805
     }
   ],
   "blocks": [
     {
-      "height": 982068,
-      "id": "00000000000000000001da3f6166db3aeee6efec945a05ce7a20264f08075df7",
-      "timestamp": 1798496335,
-      "txCount": 2248
+      "height": 982122,
+      "id": "0000000000000000000127646b144c19d8c61347775edfb956420c167d698b3f",
+      "timestamp": 1798527192,
+      "txCount": 9081
     },
     {
-      "height": 982067,
-      "id": "000000000000000000016fe9696a5b95b1d09c2bafda1f25016dcc80d22749f7",
-      "timestamp": 1798496075,
-      "txCount": 3737
+      "height": 982121,
+      "id": "000000000000000000011952037d1499b79ba7f855ce7bbeaf9fe224ee6a70db",
+      "timestamp": 1798526916,
+      "txCount": 6098
     },
     {
-      "height": 982066,
-      "id": "000000000000000000022461a4b9170ab80527f1f5219099e710b7978d9ac8e8",
-      "timestamp": 1798496254,
-      "txCount": 3892
+      "height": 982120,
+      "id": "000000000000000000022921955e120558dcc920435a33baf364d5924365ce45",
+      "timestamp": 1798526666,
+      "txCount": 3659
     },
     {
-      "height": 982065,
-      "id": "00000000000000000000cc5a2869af12927f6f2cde72f31bcb7f8d4d258ea019",
-      "timestamp": 1798494963,
-      "txCount": 3615
+      "height": 982119,
+      "id": "00000000000000000000e910be70ebb618a0ad01ad87996b1bc2581ef884aa75",
+      "timestamp": 1798526564,
+      "txCount": 819
     },
     {
-      "height": 982064,
-      "id": "000000000000000000020e978152f345f1dd761fc5e1a87584f15517ca83106c",
-      "timestamp": 1798492024,
-      "txCount": 2195
+      "height": 982118,
+      "id": "000000000000000000011626e23dece1c741c7421dfc1d0493d9c55190d3d18d",
+      "timestamp": 1798526237,
+      "txCount": 9791
     },
     {
-      "height": 982063,
-      "id": "000000000000000000017d68482fe811c24a9e11a126b8c3925007fce9026a68",
-      "timestamp": 1798491581,
-      "txCount": 3058
+      "height": 982117,
+      "id": "00000000000000000002117e08c788d3a45fb29d5e9bc8008eecb65c54d5546d",
+      "timestamp": 1798526155,
+      "txCount": 3074
     },
     {
-      "height": 982062,
-      "id": "0000000000000000000091c176a34d6e0eeb3cd32d8b242515db9b2746228ff3",
-      "timestamp": 1798490232,
-      "txCount": 6558
+      "height": 982116,
+      "id": "00000000000000000001ac8093932f4e5d6d3f74517ea9297a81aa204241861d",
+      "timestamp": 1798524668,
+      "txCount": 6399
     },
     {
-      "height": 982061,
-      "id": "00000000000000000001daec543959be0d70f7fcf6875f35b00ff10db57ae94c",
-      "timestamp": 1798489970,
-      "txCount": 7973
+      "height": 982115,
+      "id": "00000000000000000001a0883afd7f94630d866287461728f4852d6fab91fdb5",
+      "timestamp": 1798524309,
+      "txCount": 2415
     }
   ],
   "news": [
+    {
+      "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
+      "link": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
+      "pubDate": "Tue, 29 Dec 2026 06:55:28 +0000"
+    },
+    {
+      "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+      "link": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+      "pubDate": "Tue, 29 Dec 2026 05:10:02 +0000"
+    },
+    {
+      "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+      "link": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
+      "pubDate": "Tue, 29 Dec 2026 04:52:00 +0000"
+    },
     {
       "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
       "link": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
@@ -470,21 +485,6 @@
       "title": "How to talk to journalists: State of Crypto",
       "link": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
       "pubDate": "Sun, 27 Dec 2026 19:30:00 +0000"
-    },
-    {
-      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-      "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
-      "pubDate": "Sat, 26 Dec 2026 17:30:00 +0000"
-    },
-    {
-      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
-      "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
-      "pubDate": "Sat, 26 Dec 2026 12:30:00 +0000"
-    },
-    {
-      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
-      "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
-      "pubDate": "Sat, 26 Dec 2026 02:00:00 +0000"
     }
   ]
 }
