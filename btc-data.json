@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-29T06:57:52.611Z",
+  "fetchedAt": "2026-12-29T17:10:37.888Z",
   "price": {
-    "usd": 48932,
-    "time": 1798527318
+    "usd": 48132,
+    "time": 1798563943
   },
   "moves": {
-    "d1": -0.11596972186541654,
-    "d7": 1.8944200411364687,
-    "d30": -18.39571672972664
+    "d1": -1.7489956399253326,
+    "d7": 0.2285258199129503,
+    "d30": -19.729883054753593
   },
   "history90d": [
     {
@@ -372,60 +372,80 @@
     },
     {
       "date": "2026-12-29",
-      "close": 48911.43027365805
+      "close": 48120.113554460426
     }
   ],
   "blocks": [
     {
-      "height": 982122,
-      "id": "0000000000000000000127646b144c19d8c61347775edfb956420c167d698b3f",
-      "timestamp": 1798527192,
-      "txCount": 9081
+      "height": 982195,
+      "id": "00000000000000000001f57f219154af3126a2098b91be14a95434d8c7d1aeb6",
+      "timestamp": 1798563722,
+      "txCount": 3467
     },
     {
-      "height": 982121,
-      "id": "000000000000000000011952037d1499b79ba7f855ce7bbeaf9fe224ee6a70db",
-      "timestamp": 1798526916,
-      "txCount": 6098
+      "height": 982194,
+      "id": "000000000000000000010fe55d5c84cac9ba69fb42b1713461be9b6a769d1213",
+      "timestamp": 1798562504,
+      "txCount": 3775
     },
     {
-      "height": 982120,
-      "id": "000000000000000000022921955e120558dcc920435a33baf364d5924365ce45",
-      "timestamp": 1798526666,
-      "txCount": 3659
+      "height": 982193,
+      "id": "00000000000000000002078201c8e640c8bd94c88b6d0b20df1dbded92897b97",
+      "timestamp": 1798562089,
+      "txCount": 3023
     },
     {
-      "height": 982119,
-      "id": "00000000000000000000e910be70ebb618a0ad01ad87996b1bc2581ef884aa75",
-      "timestamp": 1798526564,
-      "txCount": 819
+      "height": 982192,
+      "id": "0000000000000000000041231a88a695c88085bf3f1ceb68ed64fa07118d4a5e",
+      "timestamp": 1798561275,
+      "txCount": 5248
     },
     {
-      "height": 982118,
-      "id": "000000000000000000011626e23dece1c741c7421dfc1d0493d9c55190d3d18d",
-      "timestamp": 1798526237,
-      "txCount": 9791
+      "height": 982191,
+      "id": "0000000000000000000157635c7e2093ed82c054c45ef5ddd875c5361ca9183e",
+      "timestamp": 1798560751,
+      "txCount": 3985
     },
     {
-      "height": 982117,
-      "id": "00000000000000000002117e08c788d3a45fb29d5e9bc8008eecb65c54d5546d",
-      "timestamp": 1798526155,
-      "txCount": 3074
+      "height": 982190,
+      "id": "000000000000000000013683487de921378738a2b4bc6ee9cd082e4cb2c92f5a",
+      "timestamp": 1798560462,
+      "txCount": 3133
     },
     {
-      "height": 982116,
-      "id": "00000000000000000001ac8093932f4e5d6d3f74517ea9297a81aa204241861d",
-      "timestamp": 1798524668,
-      "txCount": 6399
+      "height": 982189,
+      "id": "00000000000000000000552209081fb8609b3701b59db164229d776165f6b38a",
+      "timestamp": 1798560047,
+      "txCount": 3541
     },
     {
-      "height": 982115,
-      "id": "00000000000000000001a0883afd7f94630d866287461728f4852d6fab91fdb5",
-      "timestamp": 1798524309,
-      "txCount": 2415
+      "height": 982188,
+      "id": "0000000000000000000042c783f4cb012ff8ee78ba64419e9dd3ee575f82b4aa",
+      "timestamp": 1798558944,
+      "txCount": 3987
     }
   ],
   "news": [
+    {
+      "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+      "link": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
+      "pubDate": "Tue, 29 Dec 2026 15:36:05 +0000"
+    },
+    {
+      "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+      "link": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+      "pubDate": "Tue, 29 Dec 2026 12:58:52 +0000"
+    },
+    {
+      "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+      "link": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+      "pubDate": "Tue, 29 Dec 2026 11:15:28 +0000"
+    },
+    {
+      "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
+      "link": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
+      "pubDate": "Tue, 29 Dec 2026 07:05:23 +0000"
+    },
     {
       "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
       "link": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
@@ -465,26 +485,6 @@
       "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
       "link": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
       "pubDate": "Mon, 28 Dec 2026 07:07:51 +0000"
-    },
-    {
-      "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
-      "link": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
-      "pubDate": "Mon, 28 Dec 2026 05:31:28 +0000"
-    },
-    {
-      "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
-      "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
-      "pubDate": "Mon, 28 Dec 2026 05:08:50 +0000"
-    },
-    {
-      "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
-      "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
-      "pubDate": "Mon, 28 Dec 2026 04:04:25 +0000"
-    },
-    {
-      "title": "How to talk to journalists: State of Crypto",
-      "link": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
-      "pubDate": "Sun, 27 Dec 2026 19:30:00 +0000"
     }
   ]
 }
