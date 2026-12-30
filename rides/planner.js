@@ -113,8 +113,46 @@
     item.append(official(title, url));
     byId('sources').append(item);
   }
-  // Keep the selected park legible on narrow screens; cards use full names.
-  options(byId('park'), parks.map(name => name.replace(/^Universal (?=Islands|Epic)/, '').replace(/^Disney’s /, '')));
+  // Links follow catalog order. Only the park lives in the query; edits and
+  // filters stay in this document, even when browser storage is unavailable.
+  const tabs = [...byId('parks').querySelectorAll('a')];
+  const slugs = tabs.map(tab => new URL(tab.href).searchParams.get('park'));
+  const counts = tabs.map(tab => {
+    const count = el('span');
+    tab.append(count);
+    tab.addEventListener('click', event => {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      if (location.href !== tab.href) {
+        try { window.history.pushState(null, '', tab.href); } catch { return; } // Follow the native link instead.
+      }
+      event.preventDefault();
+      showPark();
+    });
+    return count;
+  });
+  let park;
+  function showPark() {
+    const slug = new URLSearchParams(location.search).get('park');
+    const next = Math.max(0, slugs.indexOf(slug));
+    if (park === next) return;
+    park = next;
+    tabs.forEach((tab, i) => {
+      if (i === park) tab.setAttribute('aria-current', 'page');
+      else tab.removeAttribute('aria-current');
+    });
+    document.title = `${parks[park]} · Ride planner`;
+    byId('park-name').textContent = parks[park];
+    byId('manual').hidden = true;
+    byId('feedback').textContent = '';
+    // Back/Forward can leave a height focused. Finish that edit before refilling the fields.
+    if (fields.includes(document.activeElement)) document.activeElement.blur();
+    showPlan();
+  }
+  window.addEventListener('popstate', () => {
+    if (dialog.open) dialog.close('decline');
+    showPark();
+  });
+
   options(byId('priority'), priorities);
   options(byId('history'), histories);
   const types = [...new Set(rides.map(ride => ride.type))].sort();
@@ -235,7 +273,7 @@
   const historyOf = ride => (plan.choices.get(ride.id) || 0) % 3;
   const rank = [3, 0, 1, 2, 4]; // Unset before Skip
   const sorts = {
-    park: (a, b) => a.park - b.park || a.land.localeCompare(b.land),
+    land: (a, b) => a.land.localeCompare(b.land),
     name: (a, b) => a.name.localeCompare(b.name),
     priority: (a, b) => rank[priorityOf(a)] - rank[priorityOf(b)],
     low: (a, b) => a.min - b.min,
@@ -244,7 +282,6 @@
 
   function render(edited, heights = plan.heights) {
     const words = normalize(byId('search').value.trim()).split(/\s+/);
-    const park = byId('park').value;
     const type = byId('type').value;
     const priority = byId('priority').value;
     const history = byId('history').value;
@@ -255,13 +292,15 @@
     byId('active').textContent = active ? ` (${active} on)` : '';
     const visible = [];
     const previous = edited && [...list.children].indexOf(edited.closest('article'));
-    let musts = 0;
+    const musts = parks.map(() => 0);
+    let parkTotal = 0;
     for (const ride of rides) {
       const row = rows.get(ride.id);
       const p = priorityOf(ride);
       const h = historyOf(ride);
-      if (p === 1) musts++;
-      if ((park && ride.park !== Number(park)) || (type && ride.type !== types[type]) ||
+      if (p === 1) musts[ride.park]++;
+      if (ride.park === park) parkTotal++;
+      if (ride.park !== park || (type && ride.type !== types[type]) ||
           (priority && p !== Number(priority)) || (history && h !== Number(history)) ||
           (fresh && !ride.fresh) || !words.every(word => row.words.includes(word))) {
         row.card.remove();
@@ -293,10 +332,15 @@
       cursor = card.nextElementSibling;
     }
     const count = byId('count');
-    count.textContent = `${visible.length} / ${rides.length}`;
-    count.append(el('span', 'sr', ' attractions shown'));
+    count.textContent = `${visible.length} / ${parkTotal}`;
+    count.append(el('span', 'sr', ` attractions shown at ${parks[park]}`));
     byId('empty').hidden = visible.length !== 0;
-    byId('totals').textContent = `${parks.length} parks · ${rides.length} attractions · Must: ${musts}`;
+    counts.forEach((badge, i) => {
+      badge.textContent = `Must: ${musts[i]}`;
+      tabs[i].setAttribute('aria-label', `${parks[i]}, ${badge.textContent}`);
+    });
+    const totalMusts = musts.reduce((sum, n) => sum + n, 0);
+    byId('totals').textContent = `${parks.length} parks · ${rides.length} attractions · Must: ${totalMusts}`;
     if (edited) {
       const next = visible[Math.min(previous, visible.length - 1)];
       const target = edited.isConnected ? edited : next ? rows.get(next.id)[edited.className] : byId('clear');
@@ -320,18 +364,22 @@
   });
   byId('back').addEventListener('click', () => {
     byId('search').focus({ preventScroll: true });
-    filters.scrollIntoView({ block: 'start' });
+    byId('parks').scrollIntoView({ block: 'start' });
   });
 
+  function shareUrl() {
+    return tabs[park].href + '#' + encode(plan);
+  }
+
   byId('copy').addEventListener('click', async () => {
-    const snapshot = encode(plan);
-    const url = location.href.split(/[?#]/)[0] + '#' + snapshot;
+    const url = shareUrl();
     byId('manual').hidden = true;
     try {
       await navigator.clipboard.writeText(url);
+      if (url !== shareUrl()) return;
       byId('feedback').textContent = 'Share link copied. Edits after this point need a new link.';
     } catch {
-      if (snapshot !== encode(plan)) return;
+      if (url !== shareUrl()) return;
       byId('feedback').textContent = 'Automatic copy unavailable.';
       byId('manual').hidden = false;
       byId('link').value = url;
@@ -371,7 +419,7 @@
     pending = null;
   });
   window.addEventListener('hashchange', offer);
-  showPlan();
+  showPark();
   document.querySelector('main').hidden = false;
   document.querySelector('.sharing').hidden = false;
   document.querySelector('main').dataset.hydrated = 'rides';
