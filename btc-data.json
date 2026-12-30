@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-12-29T23:29:45.396Z",
+  "fetchedAt": "2026-12-30T06:07:37.080Z",
   "price": {
-    "usd": 48066,
-    "time": 1798586725
+    "usd": 48629,
+    "time": 1798610410
   },
   "moves": {
-    "d1": -1.8837202781652684,
-    "d7": 0.09108954666201541,
-    "d30": -19.83995177656831
+    "d1": 1.2270516997208603,
+    "d7": 3.454225713985104,
+    "d30": -18.34157971959408
   },
   "history90d": [
-    {
-      "date": "2026-10-01",
-      "close": 83576.13460018387
-    },
     {
       "date": "2026-10-02",
       "close": 84841.66634358242
@@ -371,61 +367,85 @@
       "close": 48988.812189241035
     },
     {
-      "date": "2026-12-29",
-      "close": 48075.254786981226
+      "date": "2026-12-30",
+      "close": 48039.53012901402
+    },
+    {
+      "date": "2026-12-30",
+      "close": 48772.01146805405
     }
   ],
   "blocks": [
     {
-      "height": 982222,
-      "id": "00000000000000000001118ef9a6c9a6c2b6cda9a7125e07ea601d37e42b5c83",
-      "timestamp": 1798586879,
-      "txCount": 3632
+      "height": 982268,
+      "id": "000000000000000000014da4c4a2dd76d95c2f36f62a0de2d0527ed20b5df673",
+      "timestamp": 1798610782,
+      "txCount": 1664
     },
     {
-      "height": 982221,
-      "id": "0000000000000000000222ef1ff147a072ec9e0c02a2b18863aa6db75c293bd6",
-      "timestamp": 1798586168,
-      "txCount": 8889
+      "height": 982267,
+      "id": "000000000000000000006874dbfd2eab53f14c9c4c64467cf42f8ae0a7d2d252",
+      "timestamp": 1798610311,
+      "txCount": 125
     },
     {
-      "height": 982220,
-      "id": "00000000000000000000d49f8396e2eef46b91809ee94783a4691ec9fe12f641",
-      "timestamp": 1798586154,
-      "txCount": 3452
+      "height": 982266,
+      "id": "0000000000000000000128f939c60d0a7ba7b3caa448c7276aa6d5364bbffdf8",
+      "timestamp": 1798610251,
+      "txCount": 2269
     },
     {
-      "height": 982219,
-      "id": "000000000000000000003ba2fb1f7a691915e594d39140a7558ebfc5c316eff8",
-      "timestamp": 1798584613,
-      "txCount": 3858
+      "height": 982265,
+      "id": "00000000000000000000a69d848dab08ec738abc78e8fbe41841291af2bfc99f",
+      "timestamp": 1798609502,
+      "txCount": 3022
     },
     {
-      "height": 982218,
-      "id": "000000000000000000022c3dc3720a786f26b31bbbc224f9ec16025e3938e17e",
-      "timestamp": 1798584119,
-      "txCount": 2816
+      "height": 982264,
+      "id": "0000000000000000000198020ae3994f69aab2488f4ba03fc137234e5cc75fcf",
+      "timestamp": 1798607713,
+      "txCount": 1759
     },
     {
-      "height": 982217,
-      "id": "0000000000000000000075c3acc75ddb1198ddd69312f863e5b493e3d4d6e44c",
-      "timestamp": 1798583478,
-      "txCount": 2960
+      "height": 982263,
+      "id": "000000000000000000016bf52d510fe011a5e615a5f2f36e427dbcb82baafeea",
+      "timestamp": 1798607490,
+      "txCount": 4579
     },
     {
-      "height": 982216,
-      "id": "00000000000000000000f34db61e5e30461d3490c93afb7460366d56338355e1",
-      "timestamp": 1798582506,
-      "txCount": 3214
+      "height": 982262,
+      "id": "00000000000000000001897ee6683ddf8312127ae3e6bc5060f9846418a261ad",
+      "timestamp": 1798606716,
+      "txCount": 3224
     },
     {
-      "height": 982215,
-      "id": "0000000000000000000192ac2732a0b1761daa70d454ba1860e299f930613909",
-      "timestamp": 1798582364,
-      "txCount": 3984
+      "height": 982261,
+      "id": "0000000000000000000075b54be3ea822aefbaecf4e40ff2de14a1425fd1105f",
+      "timestamp": 1798606371,
+      "txCount": 2982
     }
   ],
   "news": [
+    {
+      "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
+      "link": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
+      "pubDate": "Wed, 30 Dec 2026 06:01:00 +0000"
+    },
+    {
+      "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
+      "link": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
+      "pubDate": "Wed, 30 Dec 2026 05:47:16 +0000"
+    },
+    {
+      "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+      "link": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+      "pubDate": "Wed, 30 Dec 2026 05:04:37 +0000"
+    },
+    {
+      "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+      "link": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+      "pubDate": "Wed, 30 Dec 2026 04:50:01 +0000"
+    },
     {
       "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
       "link": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
@@ -465,26 +485,6 @@
       "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
       "link": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
       "pubDate": "Tue, 29 Dec 2026 04:52:00 +0000"
-    },
-    {
-      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
-      "link": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
-      "pubDate": "Mon, 28 Dec 2026 20:34:24 +0000"
-    },
-    {
-      "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
-      "link": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
-      "pubDate": "Mon, 28 Dec 2026 10:20:49 +0000"
-    },
-    {
-      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
-      "link": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
-      "pubDate": "Mon, 28 Dec 2026 08:35:30 +0000"
-    },
-    {
-      "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
-      "link": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
-      "pubDate": "Mon, 28 Dec 2026 07:54:30 +0000"
     }
   ]
 }
