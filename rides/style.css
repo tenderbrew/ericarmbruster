@@ -37,6 +37,17 @@ summary:hover { text-decoration: underline; text-underline-offset: 3px; }
 #share-help { margin-top: 6px; font-size: 13px; }
 #failure:not(:empty), #feedback:not(:empty), #manual { margin: 12px 0; border-left: 6px solid var(--sunset); padding: 4px 10px; }
 #feedback:not(:empty) { border-color: var(--pool); }
+#live { margin-top: 16px; padding: 12px; border: 2px solid var(--ink); font-size: 14px; }
+.live-bar { display: flex; gap: 8px 12px; align-items: center; flex-wrap: wrap; }
+.live-bar > :first-child { flex: 1 1 220px; overflow-wrap: anywhere; }
+.live-bar h2 { margin: 0; font-size: 18px; }
+#live button { font-size: 15px; padding-inline: 10px; }
+#invite-help, #merge, #sync-warning:not(:empty) { margin-top: 8px; }
+#merge-panel[open] { margin-bottom: 8px; }
+#conflicts .live-bar { margin-top: 12px; border-top: 2px solid var(--ink); padding-top: 12px; }
+#sync-warning, #sync-state.problem { color: var(--sunset-text); font-weight: bold; }
+#sync-state { display: block; min-height: 26px; padding: 2px 0; border: none; color: var(--link); background: none; font: bold 13px/1.3 var(--font-body); text-decoration: underline; }
+button:disabled, [inert] { cursor: wait; opacity: .55; }
 .crew { display: flex; align-items: center; gap: 32px; margin: 18px 0 14px; padding: 16px 20px 12px; }
 .crew::before {
   content: ''; position: absolute; inset: 0 0 auto; height: 6px;
@@ -174,6 +185,8 @@ dialog form { display: flex; flex-wrap: wrap; gap: 12px; }
   .basic > :first-child { grid-column: 1 / -1; }
 }
 @media (max-width: 540px) {
+  .live-bar > :first-child { flex-basis: 100%; }
+  #live button { flex: 1 1 105px; font-size: 14px; padding-inline: 6px; }
   .masthead .px-art { width: 96px; }
   .masthead { gap: 10px 12px; }
   .masthead h1 { font-size: 24px; letter-spacing: 0; }

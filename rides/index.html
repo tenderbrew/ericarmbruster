@@ -10,10 +10,11 @@
   <title>Ride planner</title>
   <link rel="icon" type="image/png" href="../images/hector-favicon.png">
   <link rel="stylesheet" href="../css/pixel-base.css?v=12">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
   <script>try{if(window.self!==window.top)document.documentElement.classList.add("framed");var m=sessionStorage.roost_mode;if(!m&&!navigator.webdriver){var h=+new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",hour:"numeric",hour12:false}).format(new Date());m=(h>=21||h<6)?"night":(h<8||h>=19)?"dusk":"day"}if(m==="night"||m==="dusk")document.documentElement.classList.add(m)}catch(e){}</script>
   <script defer src="catalog.js"></script>
-  <script defer src="planner.js"></script>
+  <script defer src="live.js?v=1"></script>
+  <script defer src="planner.js?v=2"></script>
 </head>
 <body>
   <header class="masthead">
@@ -60,15 +61,35 @@
       <p id="totals"></p>
     </div>
     <div class="sharing" hidden>
-      <button class="primary" type="button" id="copy" aria-describedby="share-help">Copy share link</button>
-      <p id="share-help">Auto-saves in this browser. Anyone with the link can see a snapshot of heights, priorities &amp; 2022 history. No live sync.</p>
+      <button class="primary" type="button" id="copy" aria-describedby="share-help">Copy snapshot</button>
+      <p id="share-help"><span id="solo">Auto-saves in this browser only. </span>Anyone with the snapshot can see heights, priorities &amp; 2022 history. It won’t sync.</p>
     </div>
   </header>
   <noscript>Turn on JavaScript to load the attraction list and edit your plan.</noscript>
+  <section hidden id="live" aria-label="Live plan" tabindex="-1">
+    <div class="live-bar">
+      <div>
+        <h2>Live plan</h2>
+        <strong id="connection" role="status"></strong>
+      </div>
+      <button hidden id="retry" type="button">Retry now</button>
+      <button id="invite" type="button" aria-describedby="invite-help">Copy live invite</button>
+      <button id="leave" type="button">Leave live plan</button>
+    </div>
+    <p id="invite-help">Anyone with the invitation link can edit. Share it privately. This browser reconnects until you leave.</p>
+    <details id="merge-panel">
+      <summary>Bring in local picks</summary>
+      <p>Your local plan stays separate. Fill only empty priorities and unknown 2022 history across all parks. Heights won’t change.</p>
+      <button id="merge" type="button">Merge local picks</button>
+    </details>
+    <p id="merge-result" role="status"></p>
+    <p id="sync-warning" role="alert"></p>
+    <div id="conflicts"></div>
+  </section>
   <p role="alert" id="failure"></p>
   <p role="status" id="feedback"></p>
-  <label hidden id="manual">Copy this snapshot link manually
-    <input id="link" type="text" readonly>
+  <label hidden id="manual"><span id="manual-label">Copy this snapshot link manually</span>
+    <input id="link" type="text" autocomplete="off" spellcheck="false" readonly>
   </label>
   <main hidden>
     <section class="px-panel crew" aria-labelledby="rider-heading">
@@ -121,7 +142,7 @@
       </details>
     </form>
     <div id="toolbar">
-      <h2 class="results"><span id="count" role="status" aria-atomic="true"></span><span id="unsaved">Not saved</span></h2>
+      <h2 class="results"><span id="count" role="status" aria-atomic="true"></span><span id="unsaved">Not saved</span><button hidden type="button" id="sync-state"></button></h2>
       <button type="button" id="clear">Clear filters</button>
       <button type="button" id="back">Filters ↑</button>
     </div>
@@ -134,7 +155,7 @@
     <p id="replace">This replaces all heights, priorities and 2022 history in this browser, including choices not marked in the link. Later edits won’t sync.</p>
     <form method="dialog">
       <button type="submit" value="decline" autofocus>Decline</button>
-      <button class="primary" type="submit" value="apply">Apply plan</button>
+      <button class="primary" id="apply" type="submit" value="apply">Apply plan</button>
     </form>
   </dialog>
 </body>

@@ -2,9 +2,23 @@
   'use strict';
 
   const byId = id => document.getElementById(id);
+  // Consume invitation fragments even if the catalog fails to initialize.
+  function takeFragment() {
+    const hash = location.hash;
+    if (hash) {
+      try { window.history.replaceState(null, '', location.href.split('#')[0]); } catch {
+        if (hash.startsWith('#live=')) {
+          byId('feedback').textContent = 'Could not clear the invitation from the address bar. Open it in a new tab.';
+          return '';
+        }
+      }
+    }
+    return hash;
+  }
   const parks = window.PARKS;
   const rides = window.RIDES;
   if (!Array.isArray(rides) || !rides.length || !Array.isArray(parks) || !Array.isArray(window.SOURCES)) {
+    takeFragment();
     byId('failure').textContent = 'The attraction catalog didn’t load. Reload to try again. Your saved plan hasn’t changed.';
     return;
   }
@@ -53,7 +67,7 @@
     return { heights, choices };
   }
 
-  const storageWarning = 'Browser storage unavailable. Changes are temporary. Copy a share link to keep your plan.';
+  const storageWarning = 'Browser storage unavailable. Changes are temporary. Copy a snapshot to keep your plan.';
   let saved;
   try {
     saved = localStorage.getItem(storageKey);
@@ -66,16 +80,22 @@
     byId('failure').textContent = storageWarning;
   }
 
-  function save() {
+  let solo = plan;
+  function clearShare() {
     byId('manual').hidden = true;
+    byId('link').value = '';
     byId('feedback').textContent = '';
+  }
+
+  function save() {
+    clearShare();
     try {
       // An old tab must not write its entire plan over a more recent import.
       if (localStorage.getItem(storageKey) !== saved) {
         byId('failure').textContent = 'Another tab changed the saved plan. Edits here are temporary. Copy a link to keep this version, then reload for the saved plan.';
         return false;
       }
-      const next = encode(plan);
+      const next = encode(solo);
       localStorage.setItem(storageKey, next);
       saved = next;
       byId('failure').textContent = '';
@@ -142,8 +162,7 @@
     });
     document.title = `${parks[park]} · Ride planner`;
     byId('park-name').textContent = parks[park];
-    byId('manual').hidden = true;
-    byId('feedback').textContent = '';
+    clearShare();
     // Back/Forward can leave a height focused. Finish that edit before refilling the fields.
     if (fields.includes(document.activeElement)) document.activeElement.blur();
     showPlan();
@@ -174,6 +193,7 @@
     return { eligible: true, kind: 'yes', label: 'Yes', supervised };
   }
 
+  const drafts = new Map();
   children.forEach((name, index) => {
     const label = el('label', 'height', name);
     const input = el('input');
@@ -183,12 +203,13 @@
     input.max = '99';
     input.step = '1';
     input.required = true;
+    input.autocomplete = 'off';
     input.setAttribute('aria-label', `${name} height in whole inches, 1 to 99`);
     // Preview each keystroke, but never save a partial number as the fallback
     // for a rejected edit (e.g. 10 while typing 100).
     input.addEventListener('input', () => {
-      byId('manual').hidden = true;
-      byId('feedback').textContent = '';
+      clearShare();
+      if (!drafts.has(input)) drafts.set(input, plan.heights[index]);
       const preview = plan.heights.slice();
       if (!input.validity.valid) {
         byId('feedback').textContent = `Enter 1–99 whole inches. Using ${plan.heights[index]}″ for ${name} until then.`;
@@ -198,14 +219,28 @@
       render(null, preview);
     });
     function commitHeight() {
-      if (!input.validity.valid || plan.heights[index] === input.valueAsNumber) return;
-      plan.heights[index] = input.valueAsNumber;
-      save();
+      if (!drafts.has(input) || !input.validity.valid) return;
+      const before = drafts.get(input);
+      drafts.delete(input);
+      const value = input.valueAsNumber;
+      if (before !== value) {
+        if (sync?.active) sync.edit(`h${index}`, before, value);
+        else {
+          plan.heights[index] = value;
+          save();
+        }
+      }
+      input.value = plan.heights[index];
+      render();
     }
     input.addEventListener('change', commitHeight);
     window.addEventListener('pagehide', commitHeight);
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden && sync?.active) commitHeight();
+    });
     input.addEventListener('blur', () => {
       commitHeight();
+      drafts.delete(input);
       if (!input.validity.valid) byId('feedback').textContent = `Kept ${name} at ${plan.heights[index]}″. Use 1–99 whole inches.`;
       input.value = plan.heights[index];
     });
@@ -217,11 +252,26 @@
   function picker(ride, caption, labels, key) {
     const label = el('label', '', caption);
     const select = el('select', key);
+    select.autocomplete = 'off';
     select.setAttribute('aria-label', `${caption} for ${ride.name} at ${parks[ride.park]}`);
     options(select, labels);
+    // Native pickers can stay open while a poll completes. Compare with the
+    // field the user saw, never re-submit the other half of the packed code.
+    const priority = key === 'priority';
+    let opened;
+    select.addEventListener('pointerdown', () => { opened = Number(select.value); });
+    select.addEventListener('keydown', () => { opened ??= Number(select.value); });
+    select.addEventListener('blur', () => { opened = undefined; });
     select.addEventListener('change', () => {
-      const { priority, history } = rows.get(ride.id);
-      const value = 3 * Number(priority.value) + Number(history.value);
+      const before = opened ?? (priority ? priorityOf(ride) : historyOf(ride));
+      opened = undefined;
+      const next = Number(select.value);
+      if (sync?.active) {
+        clearShare();
+        sync.edit((priority ? 'p' : 's') + ride.id, before, next, select);
+        return;
+      }
+      const value = priority ? 3 * next + historyOf(ride) : 3 * priorityOf(ride) + next;
       if (value) plan.choices.set(ride.id, value);
       else plan.choices.delete(ride.id);
       save();
@@ -317,9 +367,9 @@
         if (badge.children[1].textContent !== label) badge.children[1].textContent = label;
         badge.children[2].hidden = !supervised;
       });
-      row.priority.value = p;
+      if (Number(row.priority.value) !== p) row.priority.value = p;
       row.priority.dataset.level = priorities[p];
-      row.history.value = h;
+      if (Number(row.history.value) !== h) row.history.value = h;
       visible.push(ride);
     }
     visible.sort((a, b) => sort(a, b) || sorts.name(a, b));
@@ -349,9 +399,14 @@
     }
   }
 
-  function showPlan() {
-    fields.forEach((field, i) => { field.value = plan.heights[i]; });
-    render();
+  function showPlan(edited) {
+    const preview = plan.heights.slice();
+    fields.forEach((field, i) => {
+      if (drafts.has(field)) {
+        if (field.validity.valid) preview[i] = field.valueAsNumber;
+      } else if (field.valueAsNumber !== preview[i]) field.value = preview[i];
+    });
+    render(edited, preview);
   }
 
   filters.addEventListener('submit', event => event.preventDefault());
@@ -367,54 +422,93 @@
     byId('parks').scrollIntoView({ block: 'start' });
   });
 
-  function shareUrl() {
-    return tabs[park].href + '#' + encode(plan);
+  const sync = window.createRideSync?.({
+    rides, children, priorities, histories, parks,
+    localPicks() {
+      // Another tab may have changed the local plan since joining.
+      if (localStorage.getItem(storageKey) !== saved) return null;
+      return solo.choices;
+    },
+    display(next, edited) {
+      if (!next || plan === solo) drafts.clear();
+      plan = next || solo;
+      showPlan(edited);
+    },
+    clearShare
+  });
+  if (!sync) byId('failure').textContent = 'Live sync didn’t load. Showing your local plan. Reload to retry.';
+
+  function shareUrl(invite) {
+    if (!invite) return tabs[park].href + '#' + encode(plan);
+    const token = sync?.invitation();
+    return token ? tabs[park].href + '#live=' + token : null;
   }
 
-  byId('copy').addEventListener('click', async () => {
-    const url = shareUrl();
-    byId('manual').hidden = true;
+  async function copy(invite) {
+    clearShare();
+    const url = shareUrl(invite);
+    if (!url) return;
     try {
       await navigator.clipboard.writeText(url);
-      if (url !== shareUrl()) return;
-      byId('feedback').textContent = 'Share link copied. Edits after this point need a new link.';
+      if (url !== shareUrl(invite)) return;
+      byId('feedback').textContent = invite ? 'Live invite copied. Anyone with this link can edit.' :
+        'Snapshot copied. Edits after this point need a new link.';
     } catch {
-      if (url !== shareUrl()) return;
+      if (url !== shareUrl(invite)) return;
       byId('feedback').textContent = 'Automatic copy unavailable.';
+      byId('manual-label').textContent = invite ? 'Copy this private invitation manually' : 'Copy this snapshot link manually';
       byId('manual').hidden = false;
       byId('link').value = url;
       byId('link').focus();
       byId('link').select();
     }
-  });
+  }
+  byId('copy').addEventListener('click', () => copy(false));
+  byId('invite').addEventListener('click', () => copy(true));
 
   let pending;
   function offer() {
-    const hash = location.hash;
+    const hash = takeFragment();
     if (dialog.open) dialog.close('decline');
     pending = null;
     if (!hash) return;
-    const incoming = decode(hash.slice(1));
-    try { window.history.replaceState(null, '', location.href.split('#')[0]); } catch { /* file previews */ }
+    const invitation = /^#live=([a-f0-9]{64})$/.exec(hash);
+    const incoming = invitation ? invitation[1] : decode(hash.slice(1));
     if (!incoming) {
       byId('feedback').textContent = 'Invalid or incompatible share link. Your plan hasn’t changed.';
       return;
     }
-    const preview = incoming.heights.map((height, i) => `${children[i]} ${height}″`).join(', ');
-    byId('preview').textContent = `${preview}. Attractions with choices: ${incoming.choices.size}.`;
+    if (invitation) {
+      if (!sync) return;
+      byId('prompt').textContent = 'Join live plan?';
+      byId('preview').textContent = 'Anyone with the invitation link can see and edit heights, priorities and 2022 history across all parks.';
+      byId('replace').textContent = 'Your local plan stays separate. This browser will remember the invitation and reconnect automatically until you leave.';
+      byId('apply').textContent = 'Join live plan';
+    } else {
+      const preview = incoming.heights.map((height, i) => `${children[i]} ${height}″`).join(', ');
+      byId('prompt').textContent = 'Apply shared plan?';
+      byId('preview').textContent = `${preview}. Attractions with choices: ${incoming.choices.size}.`;
+      byId('replace').textContent = 'This replaces all heights, priorities and 2022 history in your local plan, including choices not marked in the link. It won’t change a live plan.';
+      byId('apply').textContent = sync?.active ? 'Apply to local plan' : 'Apply plan';
+    }
     pending = incoming;
     dialog.returnValue = 'decline';
     dialog.showModal();
   }
   dialog.addEventListener('close', () => {
     if (!pending || dialog.open) return;
-    if (dialog.returnValue === 'apply') {
-      plan = pending;
-      const persisted = save();
-      showPlan();
-      byId('feedback').textContent = persisted ? 'Shared plan applied in this browser.' : 'Shared plan applied only in this tab.';
-    } else {
+    if (dialog.returnValue !== 'apply') {
       byId('feedback').textContent = 'Shared plan declined. Your plan hasn’t changed.';
+    } else if (typeof pending === 'string') {
+      sync.connect(pending);
+    } else {
+      solo = pending;
+      const persisted = save();
+      if (!sync?.active) {
+        plan = solo;
+        showPlan();
+      }
+      byId('feedback').textContent = persisted ? 'Snapshot applied to your local plan.' : 'Snapshot applied only in this tab.';
     }
     pending = null;
   });
@@ -424,4 +518,7 @@
   document.querySelector('.sharing').hidden = false;
   document.querySelector('main').dataset.hydrated = 'rides';
   offer();
+  // Declining a new invitation must not disconnect an existing membership.
+  // Without an argument, connect only uses previously accepted access.
+  sync?.connect();
 })();
