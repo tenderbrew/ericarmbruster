@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+  <meta name="theme-color" content="#F3EEDF">
+  <title>Ride planner</title>
+  <link rel="icon" type="image/png" href="../images/hector-favicon.png">
+  <link rel="stylesheet" href="../css/pixel-base.css?v=12">
+  <link rel="stylesheet" href="style.css">
+  <script>try{if(window.self!==window.top)document.documentElement.classList.add("framed");var m=sessionStorage.roost_mode;if(!m&&!navigator.webdriver){var h=+new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",hour:"numeric",hour12:false}).format(new Date());m=(h>=21||h<6)?"night":(h<8||h>=19)?"dusk":"day"}if(m==="night"||m==="dusk")document.documentElement.classList.add(m)}catch(e){}</script>
+  <script defer src="catalog.js"></script>
+  <script defer src="planner.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <svg class="px-art" width="256" height="144" viewBox="0 0 32 18" shape-rendering="crispEdges" aria-hidden="true">
+      <!-- Afternoon at the crest of the lift hill. -->
+      <g fill="var(--sunset)">
+        <rect x="22" y="1" width="4" height="1"/><rect x="21" y="2" width="6" height="1"/>
+        <rect x="20" y="3" width="8" height="4"/><rect x="21" y="7" width="6" height="1"/>
+        <rect x="22" y="8" width="4" height="1"/>
+      </g>
+      <g fill="var(--pool)">
+        <rect x="3" y="3" width="2" height="1"/><rect x="2" y="4" width="5" height="1"/>
+        <rect x="0" y="5" width="8" height="1"/><rect x="26" y="7" width="3" height="1"/>
+        <rect x="24" y="8" width="7" height="1"/><rect x="4" y="13" width="1" height="4"/>
+        <rect x="8" y="9" width="1" height="8"/><rect x="12" y="7" width="1" height="10"/>
+        <rect x="16" y="7" width="1" height="10"/><rect x="20" y="11" width="1" height="6"/>
+        <rect x="24" y="15" width="1" height="2"/><rect x="28" y="14" width="1" height="3"/>
+        <rect x="9" y="13" width="1" height="1"/><rect x="10" y="12" width="1" height="1"/>
+        <rect x="11" y="11" width="1" height="1"/><rect x="13" y="11" width="1" height="1"/>
+        <rect x="14" y="12" width="1" height="1"/><rect x="15" y="13" width="1" height="1"/>
+        <rect x="17" y="13" width="1" height="1"/><rect x="18" y="12" width="1" height="1"/>
+        <rect x="19" y="11" width="1" height="1"/>
+      </g>
+      <g fill="var(--ink)">
+        <rect x="0" y="14" width="4" height="1"/><rect x="3" y="13" width="2" height="1"/>
+        <rect x="4" y="12" width="2" height="1"/><rect x="5" y="11" width="2" height="1"/>
+        <rect x="6" y="10" width="2" height="1"/><rect x="7" y="9" width="2" height="1"/>
+        <rect x="8" y="8" width="2" height="1"/><rect x="9" y="7" width="2" height="1"/>
+        <rect x="10" y="6" width="7" height="1"/><rect x="16" y="7" width="2" height="1"/>
+        <rect x="17" y="8" width="2" height="1"/><rect x="18" y="9" width="2" height="1"/>
+        <rect x="19" y="10" width="2" height="1"/><rect x="20" y="11" width="2" height="1"/>
+        <rect x="21" y="12" width="2" height="1"/><rect x="22" y="13" width="2" height="1"/>
+        <rect x="23" y="14" width="5" height="1"/><rect x="27" y="13" width="2" height="1"/>
+        <rect x="28" y="12" width="2" height="1"/><rect x="29" y="11" width="3" height="1"/>
+        <rect x="0" y="17" width="32" height="1"/><rect x="11" y="1" width="2" height="2"/>
+        <rect x="14" y="1" width="2" height="2"/><rect x="9" y="1" width="1" height="2"/>
+        <rect x="17" y="1" width="1" height="2"/><rect x="10" y="3" width="7" height="2"/>
+        <rect x="11" y="5" width="1" height="1"/><rect x="15" y="5" width="1" height="1"/>
+      </g>
+      <g fill="var(--sunset)"><rect x="10" y="3" width="3" height="1"/><rect x="14" y="3" width="3" height="1"/></g>
+    </svg>
+    <div class="title">
+      <h1>Ride planner</h1>
+      <p id="totals"></p>
+    </div>
+    <div class="sharing" hidden>
+      <button class="primary" type="button" id="copy" aria-describedby="share-help">Copy share link</button>
+      <p id="share-help">Auto-saves in this browser. Anyone with the link can see a snapshot of heights, priorities &amp; 2022 history. No live sync.</p>
+    </div>
+  </header>
+  <noscript>Turn on JavaScript to load the attraction list and edit your plan.</noscript>
+  <p role="alert" id="failure"></p>
+  <p role="status" id="feedback"></p>
+  <label hidden id="manual">Copy this snapshot link manually
+    <input id="link" type="text" readonly>
+  </label>
+  <main hidden>
+    <section class="px-panel crew" aria-labelledby="rider-heading">
+      <div>
+        <h2 id="rider-heading">Heights</h2>
+        <span>Whole inches</span>
+      </div>
+      <div id="heights"></div>
+    </section>
+    <div class="rules">
+      <p><b>Exact</b> meets the cutoff on paper. Recheck at the ride. Height alone doesn’t guarantee entry.</p>
+      <details>
+        <summary>Supervision &amp; sources</summary>
+        <p><strong>Universal:</strong> Where required, a supervising companion must be at least 14 and meet the attraction’s restrictions. <strong>Disney:</strong> Children under 7 must ride with someone 14 or older.</p>
+        <p>Check current operation, posted safety rules and measurements at the park. “All three” checks ordinary rider heights only, not supervision, age or availability.</p>
+        <p>“New since 2022” includes new shows, rides and major new versions of older attractions. History starts unknown. Mark what you did or missed, then filter by 2022 status and sort by priority.</p>
+        <p>Winter closures to check first: Popeye’s barges, Fyre Drill, Pirates of the Caribbean and Carousel of Progress. Confirm Jurassic Park River Adventure’s reopening in Universal’s hours calendar.</p>
+        <ul id="sources" class="px-bullets"></ul>
+      </details>
+    </div>
+    <form id="filters" aria-label="Filter and sort attractions" autocomplete="off">
+      <div class="basic">
+        <label>Search<input type="search" id="search" placeholder="Ride, land or keyword"></label>
+        <label>Park<select id="park"><option value="">All parks</option></select></label>
+        <label>Sort by<select id="sort">
+          <option value="park">Park &amp; land</option>
+          <option value="name">Name A–Z</option>
+          <option value="priority">Priority</option>
+          <option value="low">Height ↑</option>
+          <option value="high">Height ↓</option>
+        </select></label>
+        <label class="check"><input type="checkbox" id="all">All three eligible</label>
+      </div>
+      <details id="more">
+        <summary>More filters<span id="active"></span></summary>
+        <div class="extra">
+          <label>Type<select id="type"><option value="">All types</option></select></label>
+          <label>Priority<select id="priority"><option value="">Any priority</option></select></label>
+          <label>2022 status<select id="history"><option value="">Any status</option></select></label>
+          <label class="check"><input type="checkbox" id="fresh">New since 2022</label>
+        </div>
+      </details>
+    </form>
+    <div id="toolbar">
+      <h2 class="results"><span id="count" role="status" aria-atomic="true"></span><span id="unsaved">Not saved</span></h2>
+      <button type="button" id="clear">Clear filters</button>
+      <button type="button" id="back">Filters ↑</button>
+    </div>
+    <section id="list" aria-label="Attractions"></section>
+    <p id="empty" hidden>No matches. Try a different search or clear the filters.</p>
+  </main>
+  <dialog id="import" aria-labelledby="prompt" aria-describedby="preview replace">
+    <h2 id="prompt">Apply shared plan?</h2>
+    <p id="preview"></p>
+    <p id="replace">This replaces all heights, priorities and 2022 history in this browser, including choices not marked in the link. Later edits won’t sync.</p>
+    <form method="dialog">
+      <button type="submit" value="decline" autofocus>Decline</button>
+      <button class="primary" type="submit" value="apply">Apply plan</button>
+    </form>
+  </dialog>
+</body>
+</html>
