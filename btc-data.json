@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-30T14:08:45.259Z",
+  "fetchedAt": "2026-12-30T21:16:50.911Z",
   "price": {
-    "usd": 48760,
-    "time": 1798639209
+    "usd": 48214,
+    "time": 1798665020
   },
   "moves": {
-    "d1": 1.4997437923541357,
-    "d7": 3.732917514526579,
-    "d30": -18.12160289389886
+    "d1": 0.36317980321087795,
+    "d7": 2.571347109216271,
+    "d30": -19.038452869697288
   },
   "history90d": [
     {
@@ -372,60 +372,80 @@
     },
     {
       "date": "2026-12-30",
-      "close": 48763.7438155839
+      "close": 48363.20851669733
     }
   ],
   "blocks": [
     {
-      "height": 982315,
-      "id": "000000000000000000019b72c4f20bd593eff85252ca899b91707321fb6cdaf4",
-      "timestamp": 1798639584,
-      "txCount": 3504
+      "height": 982359,
+      "id": "0000000000000000000038e204b4d11226441a80f7e4957388d1c05854971b75",
+      "timestamp": 1798665082,
+      "txCount": 6404
     },
     {
-      "height": 982314,
-      "id": "00000000000000000000fea2e1169d14bfe661180f1a76cd78f4a17de344350e",
-      "timestamp": 1798638234,
-      "txCount": 3046
+      "height": 982358,
+      "id": "00000000000000000000c4970b8cf94cc940cee65985ff5edb681b13d983c515",
+      "timestamp": 1798665362,
+      "txCount": 936
     },
     {
-      "height": 982313,
-      "id": "00000000000000000000d135ed39c145098adf5f9601fa395a64ddb8f099fa81",
-      "timestamp": 1798637268,
-      "txCount": 6100
+      "height": 982357,
+      "id": "00000000000000000002185366e8e2e7dd9bafea47e55eeaffd921e536b51da6",
+      "timestamp": 1798664998,
+      "txCount": 5758
     },
     {
-      "height": 982312,
-      "id": "0000000000000000000167991526ad78ef13c557151ae4b0c798ddb4daee3958",
-      "timestamp": 1798636945,
-      "txCount": 5094
+      "height": 982356,
+      "id": "000000000000000000014001812b4f894910fedd16fe21a16a3d2ae9e57c7986",
+      "timestamp": 1798664394,
+      "txCount": 2467
     },
     {
-      "height": 982311,
-      "id": "000000000000000000015e55138a40abff33aa4bf95a2a0f41ddc88d96fe5c14",
-      "timestamp": 1798636551,
-      "txCount": 5921
+      "height": 982355,
+      "id": "00000000000000000001c1204ea554f95ad499ab0d197800dbb55427e8081ec9",
+      "timestamp": 1798663817,
+      "txCount": 5373
     },
     {
-      "height": 982310,
-      "id": "000000000000000000004ca838f0d322af3e4e7f7233987be97d669c4a5f3752",
-      "timestamp": 1798636060,
-      "txCount": 3002
+      "height": 982354,
+      "id": "0000000000000000000068076e018e5ed44dce428d2a8dc58088340f7c5ce9da",
+      "timestamp": 1798663427,
+      "txCount": 3372
     },
     {
-      "height": 982309,
-      "id": "000000000000000000013bcca2155c8a049bae46a22383faaabf053f3f33f7d7",
-      "timestamp": 1798635294,
-      "txCount": 4644
+      "height": 982353,
+      "id": "000000000000000000004b20288871150a47a916872b7e36b697d9e8d4b397cd",
+      "timestamp": 1798663421,
+      "txCount": 3492
     },
     {
-      "height": 982308,
-      "id": "000000000000000000019853c27bfca929f78ff08a35c6088ccffff71ed8610c",
-      "timestamp": 1798634606,
-      "txCount": 9220
+      "height": 982352,
+      "id": "00000000000000000001b2d176e01d7a35f0354e73f8472291a0e29e8ec02cdb",
+      "timestamp": 1798663168,
+      "txCount": 2832
     }
   ],
   "news": [
+    {
+      "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+      "link": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
+      "pubDate": "Wed, 30 Dec 2026 19:32:04 +0000"
+    },
+    {
+      "title": "New York says new stablecoin regime meets GENIUS Act standards",
+      "link": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+      "pubDate": "Wed, 30 Dec 2026 16:47:55 +0000"
+    },
+    {
+      "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+      "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+      "pubDate": "Wed, 30 Dec 2026 15:11:40 +0000"
+    },
+    {
+      "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
+      "link": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
+      "pubDate": "Wed, 30 Dec 2026 15:00:53 +0000"
+    },
     {
       "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
       "link": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
@@ -465,26 +485,6 @@
       "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
       "link": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
       "pubDate": "Wed, 30 Dec 2026 05:04:37 +0000"
-    },
-    {
-      "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-      "link": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
-      "pubDate": "Wed, 30 Dec 2026 04:50:01 +0000"
-    },
-    {
-      "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
-      "link": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
-      "pubDate": "Tue, 29 Dec 2026 19:11:41 +0000"
-    },
-    {
-      "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
-      "link": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
-      "pubDate": "Tue, 29 Dec 2026 15:36:05 +0000"
-    },
-    {
-      "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
-      "link": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
-      "pubDate": "Tue, 29 Dec 2026 12:58:52 +0000"
     }
   ]
 }
