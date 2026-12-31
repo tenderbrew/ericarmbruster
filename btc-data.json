@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-31T06:06:20.622Z",
+  "fetchedAt": "2026-12-31T14:22:09.637Z",
   "price": {
-    "usd": 51299,
-    "time": 1798697118
+    "usd": 50875,
+    "time": 1798726819
   },
   "moves": {
-    "d1": 2.6759769693998736,
-    "d7": 4.26211194053161,
-    "d30": -13.975229424560354
+    "d1": 1.8273324688243164,
+    "d7": 3.40035760881392,
+    "d30": -14.686247236291305
   },
   "history90d": [
     {
@@ -372,60 +372,65 @@
     },
     {
       "date": "2026-12-31",
-      "close": 51331.15477489101
+      "close": 50866.82206927581
     }
   ],
   "blocks": [
     {
-      "height": 982403,
-      "id": "00000000000000000001c9ed04b7d745247743fa53019c4bf7f97c5038b91c46",
-      "timestamp": 1798694747,
-      "txCount": 1846
+      "height": 982475,
+      "id": "00000000000000000000f1d8f9f8a1be169c5ef61bdee313973df71b3c76c5ba",
+      "timestamp": 1798726876,
+      "txCount": 4239
     },
     {
-      "height": 982402,
-      "id": "00000000000000000001b1474d2fd74dee4ceb533d74d519e8a8744ca9a45787",
-      "timestamp": 1798692961,
-      "txCount": 1384
+      "height": 982474,
+      "id": "000000000000000000019a1168964915b882f79188ccad00141a69fb1cf63687",
+      "timestamp": 1798725962,
+      "txCount": 3547
     },
     {
-      "height": 982401,
-      "id": "0000000000000000000215000e2c92a30b211ae7e46a8d2bcad199569fca40b1",
-      "timestamp": 1798692350,
-      "txCount": 7036
+      "height": 982473,
+      "id": "00000000000000000001a9c3ae6b30ae0397f37d98143419c77dc33bf36f485e",
+      "timestamp": 1798725104,
+      "txCount": 5577
     },
     {
-      "height": 982400,
-      "id": "000000000000000000006be893cbc9fc3284db19d178ab25e2381f4b54b7547f",
-      "timestamp": 1798691954,
-      "txCount": 2842
+      "height": 982472,
+      "id": "000000000000000000011145e028c6d2a9cb1335ec427f92f6db957f3ae79c53",
+      "timestamp": 1798724500,
+      "txCount": 5899
     },
     {
-      "height": 982399,
-      "id": "000000000000000000007e424bef7f399dfd8c15da61e0d4386e6481436540e1",
-      "timestamp": 1798690801,
-      "txCount": 2322
+      "height": 982471,
+      "id": "000000000000000000017e6432eaae566f826cbc8ccb17c225c326f382d9021c",
+      "timestamp": 1798724216,
+      "txCount": 646
     },
     {
-      "height": 982398,
-      "id": "00000000000000000000c9d8f847b1a0cc51eb6d3233a118a53c1f226bceb8f7",
-      "timestamp": 1798690098,
-      "txCount": 2520
+      "height": 982470,
+      "id": "00000000000000000001d5de2bddcfff7fdc2de7877e0c8ac33ee17863f6aadf",
+      "timestamp": 1798723985,
+      "txCount": 10929
     },
     {
-      "height": 982397,
-      "id": "000000000000000000016e683393c81a0050187516ee86dd6b156919e8c14f62",
-      "timestamp": 1798688832,
-      "txCount": 8479
+      "height": 982469,
+      "id": "00000000000000000001bfaa80c84b31d91865ee1bc61937ab260e80735a306b",
+      "timestamp": 1798723934,
+      "txCount": 7451
     },
     {
-      "height": 982396,
-      "id": "000000000000000000011ac0044c08a12eb21ac858344bde763ab05dc90b0246",
-      "timestamp": 1798688576,
-      "txCount": 10882
+      "height": 982468,
+      "id": "0000000000000000000116de6c4bbbab6e6bfed4bc11080347b9845fb4d9760e",
+      "timestamp": 1798723712,
+      "txCount": 11242
     }
   ],
   "news": [
+    {
+      "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+      "link": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+      "pubDate": "Thu, 31 Dec 2026 07:29:15 +0000"
+    },
     {
       "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
       "link": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
@@ -480,11 +485,6 @@
       "title": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
       "link": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps",
       "pubDate": "Wed, 30 Dec 2026 09:18:02 +0000"
-    },
-    {
-      "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
-      "link": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
-      "pubDate": "Wed, 30 Dec 2026 06:01:00 +0000"
     }
   ]
 }
