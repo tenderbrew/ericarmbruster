@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-12-30T21:16:50.911Z",
+  "fetchedAt": "2026-12-31T06:06:20.622Z",
   "price": {
-    "usd": 48214,
-    "time": 1798665020
+    "usd": 51299,
+    "time": 1798697118
   },
   "moves": {
-    "d1": 0.36317980321087795,
-    "d7": 2.571347109216271,
-    "d30": -19.038452869697288
+    "d1": 2.6759769693998736,
+    "d7": 4.26211194053161,
+    "d30": -13.975229424560354
   },
   "history90d": [
-    {
-      "date": "2026-10-02",
-      "close": 84841.66634358242
-    },
     {
       "date": "2026-10-03",
       "close": 84506.46895963937
@@ -371,61 +367,75 @@
       "close": 48039.53012901402
     },
     {
-      "date": "2026-12-30",
-      "close": 48363.20851669733
+      "date": "2026-12-31",
+      "close": 49962.02764672835
+    },
+    {
+      "date": "2026-12-31",
+      "close": 51331.15477489101
     }
   ],
   "blocks": [
     {
-      "height": 982359,
-      "id": "0000000000000000000038e204b4d11226441a80f7e4957388d1c05854971b75",
-      "timestamp": 1798665082,
-      "txCount": 6404
+      "height": 982403,
+      "id": "00000000000000000001c9ed04b7d745247743fa53019c4bf7f97c5038b91c46",
+      "timestamp": 1798694747,
+      "txCount": 1846
     },
     {
-      "height": 982358,
-      "id": "00000000000000000000c4970b8cf94cc940cee65985ff5edb681b13d983c515",
-      "timestamp": 1798665362,
-      "txCount": 936
+      "height": 982402,
+      "id": "00000000000000000001b1474d2fd74dee4ceb533d74d519e8a8744ca9a45787",
+      "timestamp": 1798692961,
+      "txCount": 1384
     },
     {
-      "height": 982357,
-      "id": "00000000000000000002185366e8e2e7dd9bafea47e55eeaffd921e536b51da6",
-      "timestamp": 1798664998,
-      "txCount": 5758
+      "height": 982401,
+      "id": "0000000000000000000215000e2c92a30b211ae7e46a8d2bcad199569fca40b1",
+      "timestamp": 1798692350,
+      "txCount": 7036
     },
     {
-      "height": 982356,
-      "id": "000000000000000000014001812b4f894910fedd16fe21a16a3d2ae9e57c7986",
-      "timestamp": 1798664394,
-      "txCount": 2467
+      "height": 982400,
+      "id": "000000000000000000006be893cbc9fc3284db19d178ab25e2381f4b54b7547f",
+      "timestamp": 1798691954,
+      "txCount": 2842
     },
     {
-      "height": 982355,
-      "id": "00000000000000000001c1204ea554f95ad499ab0d197800dbb55427e8081ec9",
-      "timestamp": 1798663817,
-      "txCount": 5373
+      "height": 982399,
+      "id": "000000000000000000007e424bef7f399dfd8c15da61e0d4386e6481436540e1",
+      "timestamp": 1798690801,
+      "txCount": 2322
     },
     {
-      "height": 982354,
-      "id": "0000000000000000000068076e018e5ed44dce428d2a8dc58088340f7c5ce9da",
-      "timestamp": 1798663427,
-      "txCount": 3372
+      "height": 982398,
+      "id": "00000000000000000000c9d8f847b1a0cc51eb6d3233a118a53c1f226bceb8f7",
+      "timestamp": 1798690098,
+      "txCount": 2520
     },
     {
-      "height": 982353,
-      "id": "000000000000000000004b20288871150a47a916872b7e36b697d9e8d4b397cd",
-      "timestamp": 1798663421,
-      "txCount": 3492
+      "height": 982397,
+      "id": "000000000000000000016e683393c81a0050187516ee86dd6b156919e8c14f62",
+      "timestamp": 1798688832,
+      "txCount": 8479
     },
     {
-      "height": 982352,
-      "id": "00000000000000000001b2d176e01d7a35f0354e73f8472291a0e29e8ec02cdb",
-      "timestamp": 1798663168,
-      "txCount": 2832
+      "height": 982396,
+      "id": "000000000000000000011ac0044c08a12eb21ac858344bde763ab05dc90b0246",
+      "timestamp": 1798688576,
+      "txCount": 10882
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+      "link": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+      "pubDate": "Thu, 31 Dec 2026 04:39:51 +0000"
+    },
+    {
+      "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+      "link": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+      "pubDate": "Wed, 30 Dec 2026 21:43:03 +0000"
+    },
     {
       "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
       "link": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
@@ -475,16 +485,6 @@
       "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
       "link": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
       "pubDate": "Wed, 30 Dec 2026 06:01:00 +0000"
-    },
-    {
-      "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
-      "link": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
-      "pubDate": "Wed, 30 Dec 2026 05:47:16 +0000"
-    },
-    {
-      "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-      "link": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
-      "pubDate": "Wed, 30 Dec 2026 05:04:37 +0000"
     }
   ]
 }
