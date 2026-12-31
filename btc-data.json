@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-31T14:22:09.637Z",
+  "fetchedAt": "2026-12-31T21:20:37.337Z",
   "price": {
-    "usd": 50875,
-    "time": 1798726819
+    "usd": 49241,
+    "time": 1798752009
   },
   "moves": {
-    "d1": 1.8273324688243164,
-    "d7": 3.40035760881392,
-    "d30": -14.686247236291305
+    "d1": -1.4431512904692134,
+    "d7": 0.07935152856228811,
+    "d30": -17.4263488975375
   },
   "history90d": [
     {
@@ -372,60 +372,75 @@
     },
     {
       "date": "2026-12-31",
-      "close": 50866.82206927581
+      "close": 49253.83178365188
     }
   ],
   "blocks": [
     {
-      "height": 982475,
-      "id": "00000000000000000000f1d8f9f8a1be169c5ef61bdee313973df71b3c76c5ba",
-      "timestamp": 1798726876,
-      "txCount": 4239
+      "height": 982518,
+      "id": "00000000000000000000a6e54558e4f27d614dbc69fe8f1192bc0d9b756999f3",
+      "timestamp": 1798751836,
+      "txCount": 6384
     },
     {
-      "height": 982474,
-      "id": "000000000000000000019a1168964915b882f79188ccad00141a69fb1cf63687",
-      "timestamp": 1798725962,
-      "txCount": 3547
+      "height": 982517,
+      "id": "00000000000000000000718ccab5276af16bbecb877392a133cf7c14f5dee155",
+      "timestamp": 1798751471,
+      "txCount": 7354
     },
     {
-      "height": 982473,
-      "id": "00000000000000000001a9c3ae6b30ae0397f37d98143419c77dc33bf36f485e",
-      "timestamp": 1798725104,
-      "txCount": 5577
+      "height": 982516,
+      "id": "00000000000000000000d849debc0455ae534a4c4101fd4a62907ec2cfa29002",
+      "timestamp": 1798751369,
+      "txCount": 5752
     },
     {
-      "height": 982472,
-      "id": "000000000000000000011145e028c6d2a9cb1335ec427f92f6db957f3ae79c53",
-      "timestamp": 1798724500,
-      "txCount": 5899
+      "height": 982515,
+      "id": "000000000000000000022d27f2ebe41dfff2c14ef897f655bb341aa413a9e567",
+      "timestamp": 1798750916,
+      "txCount": 6009
     },
     {
-      "height": 982471,
-      "id": "000000000000000000017e6432eaae566f826cbc8ccb17c225c326f382d9021c",
-      "timestamp": 1798724216,
-      "txCount": 646
+      "height": 982514,
+      "id": "00000000000000000001a8541a96e371cb259613659c9bfad1e59b37ca719ebc",
+      "timestamp": 1798750786,
+      "txCount": 7445
     },
     {
-      "height": 982470,
-      "id": "00000000000000000001d5de2bddcfff7fdc2de7877e0c8ac33ee17863f6aadf",
-      "timestamp": 1798723985,
-      "txCount": 10929
+      "height": 982513,
+      "id": "00000000000000000000665dbfae449c836a28e547fe32de182d6d045eebc8d8",
+      "timestamp": 1798750948,
+      "txCount": 9245
     },
     {
-      "height": 982469,
-      "id": "00000000000000000001bfaa80c84b31d91865ee1bc61937ab260e80735a306b",
-      "timestamp": 1798723934,
-      "txCount": 7451
+      "height": 982512,
+      "id": "00000000000000000001c486baf2e13546616803e0b6e73040d1daeabfbd6833",
+      "timestamp": 1798750414,
+      "txCount": 7169
     },
     {
-      "height": 982468,
-      "id": "0000000000000000000116de6c4bbbab6e6bfed4bc11080347b9845fb4d9760e",
-      "timestamp": 1798723712,
-      "txCount": 11242
+      "height": 982511,
+      "id": "00000000000000000000f6390bf6dfa9861b388ac575be46e479dce7c5001f8b",
+      "timestamp": 1798749978,
+      "txCount": 4329
     }
   ],
   "news": [
+    {
+      "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+      "link": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
+      "pubDate": "Thu, 31 Dec 2026 16:02:46 +0000"
+    },
+    {
+      "title": "Crypto for Advisors: Crypto is about to get boring, and that's a good thing",
+      "link": "https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing",
+      "pubDate": "Thu, 31 Dec 2026 16:02:11 +0000"
+    },
+    {
+      "title": "Crypto's center of gravity moves to New York",
+      "link": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york",
+      "pubDate": "Thu, 31 Dec 2026 15:00:00 +0000"
+    },
     {
       "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
       "link": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
@@ -470,21 +485,6 @@
       "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
       "link": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
       "pubDate": "Wed, 30 Dec 2026 11:55:26 +0000"
-    },
-    {
-      "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
-      "link": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
-      "pubDate": "Wed, 30 Dec 2026 10:15:47 +0000"
-    },
-    {
-      "title": "Venice’s AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks",
-      "link": "https://www.coindesk.com/markets/2026/12/30/venice-s-ai-token-vvv-extends-december-gains-to-nearly-60-as-ai-sales-fund-buybacks",
-      "pubDate": "Wed, 30 Dec 2026 10:14:59 +0000"
-    },
-    {
-      "title": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
-      "link": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps",
-      "pubDate": "Wed, 30 Dec 2026 09:18:02 +0000"
     }
   ]
 }
