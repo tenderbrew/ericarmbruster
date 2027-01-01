@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T12:10:01.280Z",
+  "fetchedAt": "2027-01-01T06:10:02.051Z",
   "note": "main services only; databases/caches/workers are filtered as implementation detail",
   "services": [
     {
@@ -121,6 +121,10 @@
     {
       "name": "komodo-periphery-1",
       "project": "komodo"
+    },
+    {
+      "name": "kometa",
+      "project": "media"
     },
     {
       "name": "metube",
