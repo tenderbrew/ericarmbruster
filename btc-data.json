@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2027-01-01T06:41:31.309Z",
+  "fetchedAt": "2027-01-01T17:18:07.586Z",
   "price": {
-    "usd": 49367,
-    "time": 1798785327
+    "usd": 49329,
+    "time": 1798823717
   },
   "moves": {
-    "d1": 0.07390350727756179,
-    "d7": -0.9905227164784813,
-    "d30": -16.171520879798905
+    "d1": -0.0031278767092413062,
+    "d7": -1.0667347637321911,
+    "d30": -16.236047430056523
   },
   "history90d": [
     {
@@ -372,60 +372,70 @@
     },
     {
       "date": "2027-01-01",
-      "close": 49350.38383691356
+      "close": 49282.98527338937
     }
   ],
   "blocks": [
     {
-      "height": 982590,
-      "id": "00000000000000000001ea9881e5ae1adea5643569619c70f48c5dd077ef7833",
-      "timestamp": 1798785608,
-      "txCount": 7081
+      "height": 982640,
+      "id": "00000000000000000000414115af5657abad255747bf7888b59c7a673a547d3b",
+      "timestamp": 1798821063,
+      "txCount": 5559
     },
     {
-      "height": 982589,
-      "id": "0000000000000000000019ece19db9e2954ec6527d48c64c9b44649a63afdb74",
-      "timestamp": 1798785389,
-      "txCount": 5605
+      "height": 982639,
+      "id": "00000000000000000000291dcbbdba007afff1e3284140e317b334e4359d5262",
+      "timestamp": 1798820876,
+      "txCount": 6214
     },
     {
-      "height": 982588,
-      "id": "00000000000000000001d296bbbb1586fd1eca9f6eff79070ac4b4630d8e905d",
-      "timestamp": 1798784689,
-      "txCount": 7702
+      "height": 982638,
+      "id": "00000000000000000000d94527ab566b07165b3a827487059738786c6c04b161",
+      "timestamp": 1798820866,
+      "txCount": 6079
     },
     {
-      "height": 982587,
-      "id": "000000000000000000009b24001e5b9bd4d08750a42b6a35809f4f16a6befe9e",
-      "timestamp": 1798784640,
-      "txCount": 6743
+      "height": 982637,
+      "id": "0000000000000000000159d8ecd99a415f0fac1f94b30c5c776e3c5f966549c1",
+      "timestamp": 1798820329,
+      "txCount": 2862
     },
     {
-      "height": 982586,
-      "id": "0000000000000000000198e45c607af545d7efc5febd04e61d9b8b1ab71edcf5",
-      "timestamp": 1798784293,
-      "txCount": 6134
+      "height": 982636,
+      "id": "00000000000000000000dd86cf1d1c485fc2b3d0a1b04ce55c10b6645b05ad9e",
+      "timestamp": 1798820048,
+      "txCount": 3720
     },
     {
-      "height": 982585,
-      "id": "000000000000000000018f42c931dc15e25c860d33f9d4c57934ea00cb148e6c",
-      "timestamp": 1798783754,
-      "txCount": 7336
+      "height": 982635,
+      "id": "00000000000000000001d953978e01b95d47f07a2bdf37d60184d2ac930dcf24",
+      "timestamp": 1798817925,
+      "txCount": 3756
     },
     {
-      "height": 982584,
-      "id": "00000000000000000001569e319b9e30841b839d6669b430d8f3557b8e5f9002",
-      "timestamp": 1798783527,
-      "txCount": 5288
+      "height": 982634,
+      "id": "000000000000000000007ad0130c16ef4a99593e3a89fbc1b90c106c4a40454a",
+      "timestamp": 1798816340,
+      "txCount": 7828
     },
     {
-      "height": 982583,
-      "id": "00000000000000000000f7b8780172175cf9c2be5a1c6f3bb359318fa0e4b54f",
-      "timestamp": 1798782421,
-      "txCount": 7902
+      "height": 982633,
+      "id": "00000000000000000000804cdb695756afbe63e487f72f9ec6ea3758b6013608",
+      "timestamp": 1798816329,
+      "txCount": 6168
     }
   ],
   "news": [
+    {
+      "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+      "link": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+      "pubDate": "Fri, 01 Jan 2027 16:13:16 +0000"
+    },
+    {
+      "title": "10 outrageous forecasts for 2027",
+      "link": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
+      "pubDate": "Fri, 01 Jan 2027 15:46:53 +0000"
+    },
     {
       "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
       "link": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
@@ -475,16 +485,6 @@
       "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
       "link": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
       "pubDate": "Wed, 30 Dec 2026 15:00:53 +0000"
-    },
-    {
-      "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
-      "link": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
-      "pubDate": "Wed, 30 Dec 2026 13:01:01 +0000"
-    },
-    {
-      "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
-      "link": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
-      "pubDate": "Wed, 30 Dec 2026 11:55:26 +0000"
     }
   ]
 }
